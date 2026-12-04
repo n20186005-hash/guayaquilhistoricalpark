@@ -18,19 +18,25 @@ export const visitLabels = {
 };
 
 export const kinds = {
-  en: { parish: "Historic church", cemetery: "Heritage cemetery", market: "Craft market", racecourse: "Racecourse", library: "Library", rail: "Heritage railway station", reservoir: "Reservoir recreation area", forest: "Protected forest", zoo: "Zoo", cable: "Cable-car station", riverfront: "Waterfront promenade", monument: "Historic monument", ride: "Observation wheel", garden: "Public park or garden", square: "Public square", museum: "Museum", district: "Historic streetscape", hill: "Hill and stairway", viewpoint: "Lighthouse and viewpoint", church: "Cathedral", civic: "Civic building", sports: "Sports and recreation park", wetland: "Protected wetland", theatre: "Performing arts venue" },
-  es: { parish: "Iglesia histórica", cemetery: "Cementerio patrimonial", market: "Mercado artesanal", racecourse: "Hipódromo", library: "Biblioteca", rail: "Estación ferroviaria patrimonial", reservoir: "Área recreativa de embalse", forest: "Bosque protector", zoo: "Zoológico", cable: "Estación de teleférico", riverfront: "Paseo ribereño", monument: "Monumento histórico", ride: "Noria panorámica", garden: "Parque o jardín público", square: "Plaza pública", museum: "Museo", district: "Entorno urbano histórico", hill: "Cerro y escalinata", viewpoint: "Faro y mirador", church: "Catedral", civic: "Edificio cívico", sports: "Parque deportivo y recreativo", wetland: "Humedal protegido", theatre: "Recinto de artes escénicas" },
-  zh: { parish: "历史教堂", cemetery: "历史公墓", market: "手工艺市场", racecourse: "赛马场", library: "公共图书馆", rail: "历史铁路车站", reservoir: "水库游憩区", forest: "保护林", zoo: "动物园", cable: "空中缆车站", riverfront: "滨水步道", monument: "历史纪念建筑", ride: "观景摩天轮", garden: "公共公园或园林", square: "公共广场", museum: "博物馆", district: "历史街区", hill: "山丘与登山阶梯", viewpoint: "灯塔与观景台", church: "主教座堂", civic: "市政建筑", sports: "运动休闲公园", wetland: "受保护湿地", theatre: "表演艺术场馆" },
+  en: { shrine: "Catholic shrine", parish: "Historic church", cemetery: "Heritage cemetery", foodmarket: "Municipal food market", market: "Craft market", racecourse: "Racecourse", library: "Library", rail: "Heritage railway station", reservoir: "Reservoir recreation area", forest: "Protected forest", zoo: "Zoo", cable: "Cable-car station", riverfront: "Waterfront promenade", monument: "Historic monument", ride: "Observation wheel", garden: "Public park or garden", square: "Public square", museum: "Museum", district: "Historic streetscape", hill: "Hill and stairway", viewpoint: "Lighthouse and viewpoint", church: "Cathedral", civic: "Civic building", sports: "Sports and recreation park", wetland: "Protected wetland", theatre: "Performing arts venue" },
+  es: { shrine: "Santuario católico", parish: "Iglesia histórica", cemetery: "Cementerio patrimonial", foodmarket: "Mercado municipal de abastos", market: "Mercado artesanal", racecourse: "Hipódromo", library: "Biblioteca", rail: "Estación ferroviaria patrimonial", reservoir: "Área recreativa de embalse", forest: "Bosque protector", zoo: "Zoológico", cable: "Estación de teleférico", riverfront: "Paseo ribereño", monument: "Monumento histórico", ride: "Noria panorámica", garden: "Parque o jardín público", square: "Plaza pública", museum: "Museo", district: "Entorno urbano histórico", hill: "Cerro y escalinata", viewpoint: "Faro y mirador", church: "Catedral", civic: "Edificio cívico", sports: "Parque deportivo y recreativo", wetland: "Humedal protegido", theatre: "Recinto de artes escénicas" },
+  zh: { shrine: "天主教圣堂", parish: "历史教堂", cemetery: "历史公墓", foodmarket: "市政食品市场", market: "手工艺市场", racecourse: "赛马场", library: "公共图书馆", rail: "历史铁路车站", reservoir: "水库游憩区", forest: "保护林", zoo: "动物园", cable: "空中缆车站", riverfront: "滨水步道", monument: "历史纪念建筑", ride: "观景摩天轮", garden: "公共公园或园林", square: "公共广场", museum: "博物馆", district: "历史街区", hill: "山丘与登山阶梯", viewpoint: "灯塔与观景台", church: "主教座堂", civic: "市政建筑", sports: "运动休闲公园", wetland: "受保护湿地", theatre: "表演艺术场馆" },
 };
 
 export const areas = {
-  en: { sambocenter: ["Samborondón cantonal centre", "For an early visit to the town centre, compare the road journey from La Puntilla and the return options before booking."], duran: ["Durán", "Stay near your other planned stops and compare the journey to the rail station before booking. The cable-car and railway stations are separate."], historic: ["Central Guayaquil and the Guayas riverfront", "Stay in central Guayaquil to link museums and the waterfront on foot. Choose Puerto Santa Ana for a riverfront base close to Las Peñas."], west: ["Estero Salado", "Consider the 9 de Octubre corridor for the estuary and central museums. If ending the evening at Guayarte, check the journey back before booking."], south: ["Southern Guayaquil and the Guayas", "A central Guayaquil base works for a daytime visit. Compare travel time to the south-side entrance and allow time for the return."], north: ["Northern Guayaquil", "For an early start, look in northern Guayaquil and compare the drive to the Paseo del Parque entrance."], puntilla: ["La Puntilla, Samborondón", "Look in La Puntilla if attending an evening show or visiting Historical Park the next morning. If staying in Guayaquil, plan for traffic and arrange the return journey."] },
-  es: { sambocenter: ["Cabecera cantonal de Samborondón", "Si quieres visitar temprano el centro cantonal, compara el traslado desde La Puntilla y las opciones de regreso."], duran: ["Durán", "Elige alojamiento según tus otras paradas y calcula el viaje a la estación ferroviaria. El teleférico llega a otra estación."], historic: ["Centro de Guayaquil y ribera del Guayas", "Alojarte en el centro facilita enlazar los museos y el malecón a pie. Puerto Santa Ana conviene si priorizas la ribera y Las Peñas."], west: ["Estero Salado", "El corredor de la avenida 9 de Octubre sirve de base para el estero y los museos céntricos. Si terminas en Guayarte por la noche, verifica el regreso."], south: ["Sur de Guayaquil y río Guayas", "El centro funciona como base para una salida diurna. Calcula el traslado al acceso del sur y deja margen para regresar."], north: ["Norte de Guayaquil", "Si quieres empezar temprano, compara alojamientos del norte por su conexión con la entrada de Paseo del Parque."], puntilla: ["La Puntilla, Samborondón", "Busca alojamiento en La Puntilla si vas al teatro por la noche o al Parque Histórico por la mañana. Desde Guayaquil, prevé el tráfico y organiza el regreso."] },
-  zh: { sambocenter: ["桑博龙东镇中心", "计划一早参观镇中心时，订房前可比较从拉蓬蒂利亚到镇中心的车程和回程安排。"], duran: ["杜兰", "住宿可按其他行程安排，订房前核对到铁路站的车程。空中缆车站与铁路站分开。"], historic: ["瓜亚基尔市中心与瓜亚斯河岸", "住市中心可步行串联博物馆和长廊；想靠近拉斯佩尼亚斯和河岸，可考虑圣安娜港一带。"], west: ["萨拉多河口", "住十月九日大道沿线便于往返河口和市中心博物馆；若晚间在瓜亚尔特结束行程，订房时先核对回程。"], south: ["瓜亚基尔南部与瓜亚斯河", "白天可从市中心出发，选住宿时比较前往城南入口的车程，并留足回程时间。"], north: ["瓜亚基尔北部", "若计划一早到公园，可比较瓜亚基尔北部住宿到 Paseo del Parque 入口的距离。"], puntilla: ["桑博龙东拉蓬蒂利亚", "看晚间演出或隔天逛历史公园，可考虑住拉蓬蒂利亚；若住瓜亚基尔，记得预留过桥通勤时间并安排返程。"] },
+  en: { sambocenter: ["Samborondón cantonal centre", "For an early visit to the town centre, compare the road journey from La Puntilla and the return options before booking."], duran: ["Durán", "Stay near your other planned stops and compare the journey to the rail station before booking. The cable-car and railway stations are separate."], historic: ["Central Guayaquil and the Guayas riverfront", "Stay in central Guayaquil to link museums and the waterfront on foot. Choose Puerto Santa Ana for a riverfront base close to Las Peñas."], west: ["Estero Salado", "Consider the 9 de Octubre corridor for the estuary and central museums. If ending the evening at Guayarte, check the journey back before booking."], south: ["Southern Guayaquil and the Guayas", "A central Guayaquil base works for a daytime visit. Compare travel time to the south-side entrance and allow time for the return."], north: ["Northern Guayaquil", "For an early start, look in northern Guayaquil and compare the drive to the entrance listed below."], puntilla: ["La Puntilla, Samborondón", "Look in La Puntilla if planning several stops in Samborondón or visiting Historical Park the next morning. If staying in Guayaquil, plan for traffic and arrange the return journey."] },
+  es: { sambocenter: ["Cabecera cantonal de Samborondón", "Si quieres visitar temprano el centro cantonal, compara el traslado desde La Puntilla y las opciones de regreso."], duran: ["Durán", "Elige alojamiento según tus otras paradas y calcula el viaje a la estación ferroviaria. El teleférico llega a otra estación."], historic: ["Centro de Guayaquil y ribera del Guayas", "Alojarte en el centro facilita enlazar los museos y el malecón a pie. Puerto Santa Ana conviene si priorizas la ribera y Las Peñas."], west: ["Estero Salado", "El corredor de la avenida 9 de Octubre sirve de base para el estero y los museos céntricos. Si terminas en Guayarte por la noche, verifica el regreso."], south: ["Sur de Guayaquil y río Guayas", "El centro funciona como base para una salida diurna. Calcula el traslado al acceso del sur y deja margen para regresar."], north: ["Norte de Guayaquil", "Si quieres empezar temprano, compara alojamientos del norte por su conexión con la entrada indicada abajo."], puntilla: ["La Puntilla, Samborondón", "Busca alojamiento en La Puntilla si planeas varias paradas en Samborondón o visitas el Parque Histórico por la mañana. Desde Guayaquil, prevé el tráfico y organiza el regreso."] },
+  zh: { sambocenter: ["桑博龙东镇中心", "计划一早参观镇中心时，订房前可比较从拉蓬蒂利亚到镇中心的车程和回程安排。"], duran: ["杜兰", "住宿可按其他行程安排，订房前核对到铁路站的车程。空中缆车站与铁路站分开。"], historic: ["瓜亚基尔市中心与瓜亚斯河岸", "住市中心可步行串联博物馆和长廊；想靠近拉斯佩尼亚斯和河岸，可考虑圣安娜港一带。"], west: ["萨拉多河口", "住十月九日大道沿线便于往返河口和市中心博物馆；若晚间在瓜亚尔特结束行程，订房时先核对回程。"], south: ["瓜亚基尔南部与瓜亚斯河", "白天可从市中心出发，选住宿时比较前往城南入口的车程，并留足回程时间。"], north: ["瓜亚基尔北部", "若计划一早到公园，可比较瓜亚基尔北部住宿到下方景点入口的距离。"], puntilla: ["桑博龙东拉蓬蒂利亚", "计划在桑博龙东多处游览或隔天逛历史公园，可考虑住拉蓬蒂利亚；若住瓜亚基尔，记得预留过桥通勤时间并安排返程。"] },
 };
 
 const access = {
   en: {
+    bicentenario: ["The opening announcement listed daily hours of 06:00–22:00. Check the park operator for holiday changes.", "Free entry to the public park."],
+    shrine: ["Mass at 08:00 on most mornings and at 09:00 on Tuesday. See the shrine calendar for the additional celebrations on the 18th.", "Contact the shrine about access between Masses or during special events."],
+    dase: ["Use DASE’s current activities schedule for access to the pool, classes and sports facilities.", "The city reports free pool access. Ask DASE about registration for classes."],
+    chile: ["Daily 10:00–21:00, according to municipal visitor information.", "Free entry to the public park."],
+    foodmarket: ["Check the market’s active hours before heading out.", "Free entry. Pay each vendor for purchases."],
+    sauces: ["The city lists 06:00–15:30.", "Free entry. Pay each vendor for purchases."],
     river: ["Malecón 2000 promenade: daily 07:00–00:00. Individual venues may differ.", "The public promenade is free to enter. Separate attractions may charge."],
     perla: ["Monday–Thursday 12:30–20:00; Friday–Sunday 10:00–22:30.", "US$3.50 Monday–Friday; US$5 Saturdays, Sundays and holidays."],
     separate: ["Daily and public holidays, 10:00–18:00.", "US$2 per person."],
@@ -50,6 +56,12 @@ const access = {
     theatre: ["Opening and entry depend on the performance schedule.", "Prices vary by performance and seating. Check the theatre’s programme."],
   },
   es: {
+    bicentenario: ["El anuncio de apertura indicaba un horario diario de 06:00 a 22:00. Consulta al operador por los cambios en feriados.", "Entrada libre al parque público."],
+    shrine: ["Misa a las 08:00 la mayoría de las mañanas y a las 09:00 los martes. Consulta el calendario para las celebraciones del día 18.", "Consulta con el santuario el acceso entre misas o durante actos especiales."],
+    dase: ["Consulta la programación de DASE para el acceso a piscina, talleres y canchas.", "El Municipio informa que la piscina es gratuita. Consulta con DASE la inscripción a talleres."],
+    chile: ["De lunes a domingo, de 10:00 a 21:00, según la información municipal.", "Entrada libre al parque público."],
+    foodmarket: ["Consulta el horario vigente del mercado antes de salir.", "Entrada libre. Las compras se pagan en cada puesto."],
+    sauces: ["El Municipio publica el horario de 06:00 a 15:30.", "Entrada libre. Las compras se pagan en cada puesto."],
     river: ["Paseo Malecón 2000: todos los días de 07:00 a 00:00. Cada recinto puede tener otro horario.", "Entrada libre al paseo público. Algunas atracciones tienen tarifa propia."],
     perla: ["Lunes a jueves de 12:30 a 20:00; viernes a domingo de 10:00 a 22:30.", "USD 3,50 de lunes a viernes; USD 5 los sábados, domingos y feriados."],
     separate: ["Todos los días y feriados de 10:00 a 18:00.", "USD 2 por persona."],
@@ -69,6 +81,12 @@ const access = {
     theatre: ["El acceso depende de la cartelera de cada función.", "El precio varía por espectáculo y localidad. Consulta la cartelera del teatro."],
   },
   zh: {
+    bicentenario: ["公园开放公告列出的时段为每日 06:00–22:00，节假日调整请查看管理方公告。", "公共公园免费入场。"],
+    shrine: ["多数日期的晨间弥撒为 08:00，周二为 09:00。每月十八日的特别礼拜请查圣堂日历。", "弥撒之间或特别活动期间的参观安排可咨询圣堂。"],
+    dase: ["戏水池、工作坊和运动场的开放按 DASE 当期安排。", "市政府公布戏水池免费开放，工作坊报名请咨询 DASE。"],
+    chile: ["市政府公布的时间为每日 10:00–21:00。", "公共公园免费入场。"],
+    foodmarket: ["出发前请查看市场当日营业时段。", "免费入场，商品在各摊位结账。"],
+    sauces: ["市政府公布的营业时段为 06:00–15:30。", "免费入场，商品在各摊位结账。"],
     river: ["马雷孔 2000 公共长廊每天 07:00–午夜开放，各场馆时间另计。", "公共长廊可免费进入，个别游乐和文化项目另行收费。"],
     perla: ["周一至周四 12:30–20:00，周五至周日 10:00–22:30。", "周一至周五 3.50 美元，周末和节假日 5 美元。"],
     separate: ["每天及节假日 10:00–18:00。", "每人 2 美元。"],
@@ -84,7 +102,7 @@ const access = {
     waterfront: ["请查看运营方公告，确认开放区段与入口。", "公共步道通行与付费活动分别安排。"],
     events: ["向瓜亚基尔市公园机构查询广场及当天活动的开放时间。", "餐饮、商户和特别活动按各自公布的价格收费。"],
     park: ["园门及场地开放时间请查瓜亚基尔市公园机构公告。", "场地预约及活动费用请向公园管理方咨询。"],
-    nature: ["保护区指南列出 08:00–17:00；桥梁与步道通行需另行核实。", "请向保护区管理方核实登记与入场要求，船程另行安排。"],
+    nature: ["保护区指南列出 08:00–17:00；桥梁与步道通行以管理方公告为准。", "登记与入场要求请查保护区管理方公告，船程另行安排。"],
     theatre: ["开放和入场时间按演出场次安排。", "票价随演出和座位而异，请查看剧院节目单。"],
   },
 };
@@ -137,6 +155,7 @@ export function visitNotice(locale: Locale, kind: keyof typeof kinds.en) {
     case "forest":
     case "riverfront":
     case "wetland": return text.water;
+    case "shrine":
     case "parish":
     case "cemetery":
     case "church":
@@ -155,27 +174,27 @@ export const areaTransit = {
     duran: "Confirm the final street approach rather than relying on a general Durán drop-off.",
     historic: "If you are already in the city centre, walk from the nearest named street crossing in the route below. For a taxi, use the attraction’s individual entrance rather than the general waterfront or historic district.",
     west: "For an estuary visit, use the named bridge or avenue as your drop-off point. Check the pedestrian connection before adding another stop on the opposite bank.",
-    south: "Ask the driver for the visitor access on the El Oro side when approaching from central Guayaquil. Check the return connection before continuing away from the main road.",
-    north: "Use Paseo del Parque to identify the correct approach. A ride to the park boundary may leave a long walk to your chosen sports area.",
-    puntilla: "If combining this with the Historical Park, use the two entrances as separate destinations. Check the theatre drop-off point if your performance is in the evening.",
+    south: "From central Guayaquil, use the address below for the last leg. Check the return connection before leaving the main road.",
+    north: "In northern Guayaquil, give the driver the entrance or street crossing listed below so you can avoid a long walk from the main road.",
+    puntilla: "If combining this stop with the Historical Park, set each visitor entrance as a separate destination.",
   },
   es: {
     sambocenter: "La cabecera cantonal queda aparte de La Puntilla. Usa el parque central como referencia y enlaza los edificios a pie.",
     duran: "Verifica el acceso por calle en lugar de marcar solo Durán como destino.",
     historic: "Si ya estás en el centro, camina desde el cruce señalado en el recorrido. Para un taxi, usa el acceso concreto del atractivo en lugar de indicar solo el malecón o el barrio histórico.",
     west: "Usa el puente o la avenida indicados como punto de bajada. Comprueba la conexión peatonal antes de añadir una parada en la otra orilla.",
-    south: "Desde el centro, pide el acceso de visitantes por el sector de El Oro. Verifica cómo regresar antes de alejarte de la vía principal.",
-    north: "Usa Paseo del Parque para identificar el acceso correcto. Si te dejan en el límite del parque, puede quedar un tramo largo a pie hasta las canchas.",
-    puntilla: "Si combinas esta visita con el Parque Histórico, utiliza las dos entradas como destinos distintos. Verifica el punto de bajada si vas al teatro por la noche.",
+    south: "Desde el centro, usa la dirección indicada abajo para el último tramo. Verifica cómo regresar antes de alejarte de la vía principal.",
+    north: "En el norte de Guayaquil, usa el acceso o el cruce indicado abajo para evitar un tramo largo a pie desde la vía principal.",
+    puntilla: "Si combinas esta visita con el Parque Histórico, marca cada entrada como destino independiente.",
   },
   zh: {
     sambocenter: "镇中心与拉蓬蒂利亚分开定位，可先到中央公园，再步行串联附近公共建筑。",
-    duran: "请以车站所在道路为终点，避免只输入杜兰市名。",
+    duran: "在杜兰请把景点入口所在的道路设为终点。",
     historic: "已在市中心时，可从下方路线标出的路口步行。搭出租车时直接提供本景点的入口，方便司机找到正确下车点。",
     west: "前往萨拉多河口时，以下文列出的桥梁或大道为下车点。若想走到对岸，再确认当天步行通道。",
-    south: "从市中心乘车，可请司机到埃尔奥罗街一侧的访客入口。离开主路前先核对返程接驳。",
-    north: "以 Paseo del Parque 辨认入口。公园范围较大，在边界下车后可能还要步行一段才能到运动区。",
-    puntilla: "若同一天去历史公园和剧院，请分别导航至各自入口。晚间观演可先查看剧院的乘车下客点。",
+    south: "从市中心出发，最后一段按下方地址导航。离开主路前可先查看返程接驳。",
+    north: "前往瓜亚基尔北部时，按下方的入口或路口下车，可缩短从主路步行的距离。",
+    puntilla: "若同一天游览这里和历史公园，请分别导航到两处访客入口。",
   },
 };
 

@@ -40,7 +40,7 @@ export const translations: Record<Locale, Translations> = {
         { period: "2004年: 历史建筑区落成", description: "包括朱利安·科罗内尔故居（Casa Julián Coronel）在内的多座19世纪末木制建筑，被编号拆解后在园内成功异地复原。" },
         { period: "2010年代至今: 管理权移交与现代化", description: "公园管理权移交至政府公共空间管理部门，并引入了高端精品酒店与餐饮，以可持续的模式维护这片文化遗产。" }
       ]},
-      management: { title: "公园的管理与官方机构", content: "瓜亚基尔历史公园由瓜亚斯省政府和桑博龙东市政府共同支持和管理。公园内设有游客服务中心，提供园区地图、导游服务和基本咨询服务。" }
+      management: { title: "公园的管理与官方机构", content: "自 2022 年 7 月起，瓜亚基尔历史公园由桑博龙东市政公园公共企业管理。公园内设有游客服务中心，提供园区地图、导游服务和基本咨询服务。" }
     },
     history: {
       title: "历史背景与文化记忆",
@@ -121,7 +121,7 @@ export const translations: Record<Locale, Translations> = {
         { period: "2004: Historical Zone Completion", description: "Multiple late 19th-century wooden buildings, including Casa Julián Coronel, were carefully dismantled, relocated, and successfully reconstructed in the park." },
         { period: "2010s - Present: Management Transfer & Modernization", description: "Management transferred to public space authorities, introducing a boutique hotel and dining to sustainably maintain this cultural heritage." }
       ]},
-      management: { title: "Park Management and Official Authorities", content: "Guayaquil Historical Park is jointly supported and managed by the Guayas Provincial Government and the Samborondon Municipal Government. The park has a visitor service center that provides park maps and consulting services." }
+      management: { title: "Park Management and Official Authorities", content: "The Municipal Public Parks Company of Samborondón has managed Guayaquil Historical Park since July 2022. The park has a visitor service center that provides park maps and consulting services." }
     },
     history: {
       title: "Historical Background & Cultural Memory",
@@ -202,7 +202,7 @@ export const translations: Record<Locale, Translations> = {
         { period: "2004: Finalización de la Zona Histórica", description: "Múltiples edificios de madera de finales del siglo XIX, incluida la Casa Julián Coronel, fueron desmontados, trasladados y reconstruidos con éxito." },
         { period: "Años 2010 - Actualidad: Transferencia y Modernización", description: "Transferido a la gestión de espacios públicos, se introdujeron hoteles y restaurantes para mantener de manera sostenible este patrimonio." }
       ]},
-      management: { title: "Gestión del Parque", content: "El Parque Histórico de Guayaquil es gestionado conjuntamente por el Gobierno Provincial del Guayas y el Gobierno Municipal de Samborondón. El parque tiene un centro de servicio al visitante que proporciona mapas del parque y servicios de consulta." }
+      management: { title: "Gestión del Parque", content: "La Empresa Pública Municipal de Parques de Samborondón administra el Parque Histórico de Guayaquil desde julio de 2022. El parque tiene un centro de servicio al visitante que proporciona mapas del parque y servicios de consulta." }
     },
     history: {
       title: "Antecedentes Históricos y Memoria Cultural",

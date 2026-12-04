@@ -7,6 +7,12 @@ import { nearby, nearbyLabels, nearbyLanguages, nearbyPath, placeAuthority, plac
 import { areaTransit, areas, getVisit, kinds, operatorNotes, practicalLabels, visitAccess, visitLabels, visitNotice } from "@/content/nearby-visit";
 import { locales, siteUrl } from "@/i18n/guides";
 
+const faqPrompts = {
+  en: { heading: "Frequently asked questions", time: "How much time should I set aside?", route: "How should I plan my route?", photo: "Where can I take a photo?" },
+  es: { heading: "Preguntas frecuentes", time: "¿Cuánto tiempo conviene reservar?", route: "¿Cómo organizo el recorrido?", photo: "¿Desde dónde puedo tomar una foto?" },
+  zh: { heading: "常见问题", time: "建议留多少时间？", route: "怎样安排游览顺序？", photo: "在哪里拍照合适？" },
+};
+
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
 async function resolve(params: Props["params"]) {
@@ -47,6 +53,7 @@ export default async function NearbyAttraction({ params }: Props) {
   const copy = visitLabels[lang];
   const visit = getVisit(place.slug);
   const practical = practicalLabels[lang];
+  const faq = faqPrompts[lang];
   const operatorNote = operatorNotes[place.slug]?.[lang];
   const visitText = visit.text[lang];
   const tagline = "tagline" in visitText ? visitText.tagline : text.history;
@@ -55,6 +62,7 @@ export default async function NearbyAttraction({ params }: Props) {
   const { hours, price, operator } = visitAccess(lang, visit.access);
   const accessSource = operator ?? source;
   const city = placeCity(place);
+  const relatedPlaces = nearby.filter(({ slug, related }) => place.related.includes(slug) || related.includes(place.slug));
   const address = `${place.address}, ${city}, ${copy.countryName}`;
   const directions = new URL("https://www.google.com/maps/dir/");
   directions.search = new URLSearchParams({
@@ -70,6 +78,7 @@ export default async function NearbyAttraction({ params }: Props) {
     url,
     description: text.history,
     hasMap: map,
+    inLanguage: lang,
     address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: city, addressCountry: "EC" },
     ...(photo && { image: siteUrl + photo.src }),
   };
@@ -92,8 +101,15 @@ export default async function NearbyAttraction({ params }: Props) {
         <a href="#opening-hours">{copy.hour}</a>
         <a href="#admission">{copy.ticket}</a>
         <a href="#walking-route">{labels.route}</a>
+        <a href="#reviews">{labels.reviews}</a>
       </nav>
       <div className="travel-shell guide-body travel-body">
+        <section>
+          <h2>{labels.about} · {name}</h2>
+          <p>{labels.authority} · <a href={manager.url}>{manager.name}</a></p>
+          {operatorNote && <p>{operatorNote}</p>}
+          <p><a href={accessSource}>{practical.source}</a></p>
+        </section>
         <section>
           <h2>{copy.intro} · {name}</h2>
           <p>{text.history}</p>
@@ -107,12 +123,6 @@ export default async function NearbyAttraction({ params }: Props) {
           <p>{visit.text[lang].tip}</p>
           <h3>{copy.highlights}</h3>
           <ul>{visit.route.slice(1).map((stop) => <li key={stop}><RouteStop label={stop} locale={lang} /></li>)}</ul>
-        </section>
-        <section>
-          <h2>{labels.about} · {name}</h2>
-          <p>{labels.authority} · <a href={manager.url}>{manager.name}</a></p>
-          {operatorNote && <p>{operatorNote}</p>}
-          <p><a href={accessSource}>{practical.source}</a></p>
         </section>
         <section className="travel-panel" id="basics">
           <h2>{labels.facts}</h2>
@@ -137,7 +147,7 @@ export default async function NearbyAttraction({ params }: Props) {
         <section id="opening-hours"><h2>{copy.hour}</h2><p>{hours}</p><p>{copy.info} <a href={accessSource}>{labels.source}</a></p></section>
         <section id="admission"><h2>{copy.ticket}</h2><p>{price}</p><a href={accessSource}>{labels.source}</a></section>
         </div>
-        <section><h2>{labels.transport}</h2><p>{placeTransit(lang, place)}</p><p>{areaTransit[lang][visit.area]}</p><a href={map}>{labels.map}</a></section>
+        <section><h2>{labels.transport}</h2><p>{placeTransit(lang, place)}</p><p>{areaTransit[lang][visit.area]}</p><a href={directions.href}>{practical.route}</a></section>
         <section>
           <h2>{copy.discovery}</h2>
           <p>{visitText.detail}</p>
@@ -152,7 +162,13 @@ export default async function NearbyAttraction({ params }: Props) {
         <section>
           <h2>{copy.notice}</h2>
           <p>{visitNotice(lang, visit.kind)}</p>
-          <h3>{copy.faq}</h3><p><strong>{text.question}</strong> {text.answer}</p>
+        </section>
+        <section id="faq">
+          <h2>{faq.heading}</h2>
+          <h3>{text.question}</h3><p>{text.answer}</p>
+          <h3>{faq.time}</h3><p>{visit.duration} {copy.minutes}. {copy.editorial}</p>
+          <h3>{faq.route}</h3><p>{text.walk}</p>
+          <h3>{faq.photo}</h3><p>{text.photo}</p>
         </section>
         <section>
           <h2>{labels.photo}</h2><p>{text.photo}</p>
@@ -165,13 +181,13 @@ export default async function NearbyAttraction({ params }: Props) {
           )}
         </section>
         <section><h2>{copy.stay}</h2><p>{area[1]}</p></section>
-        <section><h2>{labels.reviews}</h2><p><a href={map}>{labels.reviewLink}</a></p></section>
+        <section id="reviews"><h2>{labels.reviews}</h2><p><a href={map}>{labels.reviewLink}</a></p></section>
         <section><h2>{copy.directions}</h2><p>{address}</p><ul><li><a href={map}>{labels.map}</a></li><li><a href={directions.href}>{practical.route}</a></li></ul></section>
-        {place.related.length > 0 && (
+        {relatedPlaces.length > 0 && (
           <section>
             <h2>{labels.title}</h2>
             <ul className="nearby-cards">
-              {nearby.filter(({ slug }) => place.related.includes(slug)).map((related) => (
+              {relatedPlaces.map((related) => (
                 <li key={related.slug}>
                   <Link className="info-card nearby-card" href={nearbyPath(lang, related.slug)}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}

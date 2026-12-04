@@ -2366,5 +2366,349 @@
         "answer": "从桥附近接萨拉多河口开放步道，遇活动时先核对临时封闭情况。"
       }
     }
+  },
+  {
+    "slug": "parque-jerusalen",
+    "names": {
+      "en": "Jerusalem Park",
+      "es": "Parque Jerusalén",
+      "zh": "耶路撒冷公园"
+    },
+    "address": "Av. Víctor Emilio Estrada y Circunvalación Norte, Urdesa",
+    "manager": "city",
+    "source": "https://www.consuladodeisrael.com/israel-en-guayaquil/se-inagura-el-primer-parque-interactivo-de-guayaquil/",
+    "related": [
+      "parque-lineal",
+      "plaza-guayarte"
+    ],
+    "text": {
+      "en": {
+        "history": "Urdesa’s interactive municipal park pairs a relief model of first-century Jerusalem with bronze panels tracing the city’s history.",
+        "walk": "Start at the Circunvalación Norte corner, study the scale model, then follow the bronze panels up toward the candelabrum.",
+        "photo": "Frame the candelabrum and the ascending line of panels from the garden path.",
+        "question": "What should I see if I have only twenty minutes?",
+        "answer": "Go straight to the scale model and find Damascus Gate and the hill of Golgotha before looking at the panels."
+      },
+      "es": {
+        "history": "El parque municipal interactivo de Urdesa reúne una maqueta de Jerusalén del siglo I y placas de bronce que cuentan la historia de la ciudad.",
+        "walk": "Entra por la esquina de Circunvalación Norte, visita la maqueta y sigue las placas de bronce hasta el candelabro.",
+        "photo": "Encuadra el candelabro y la línea ascendente de placas desde el sendero.",
+        "question": "¿Qué veo si solo tengo veinte minutos?",
+        "answer": "Busca primero la Puerta de Damasco y el Gólgota en la maqueta, y luego acércate a las placas."
+      },
+      "zh": {
+        "history": "乌尔德萨的这座互动式市政公园，用公元一世纪耶路撒冷的立体模型和铜牌讲述城市历史。",
+        "walk": "从北环路拐角进入，先看城市模型，再沿铜牌走向烛台雕塑。",
+        "photo": "站在花园步道上，把烛台和逐级抬升的铜牌拍在一起。",
+        "question": "只有二十分钟，先看哪里？",
+        "answer": "先在模型上找大马士革门和各各他山，再转去看铜牌。"
+      }
+    }
+  },
+  {
+    "slug": "parque-bellavista",
+    "names": {
+      "en": "Bellavista Park",
+      "es": "Parque de Bellavista",
+      "zh": "贝亚维斯塔公园"
+    },
+    "address": "Av. José María Velasco Ibarra y Av. Barcelona",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-bellavista-recibe-intervencion-integral-municipio-guayaquil/",
+    "related": [
+      "estadio-monumental",
+      "cerro-paraiso"
+    ],
+    "text": {
+      "en": {
+        "history": "A neighbourhood park at Avenida Barcelona with a pavilion, play equipment and outdoor exercise stations.",
+        "walk": "Use the avenue junction to find the park. Circle the pavilion and continue to the exercise and play areas.",
+        "photo": "Use the pavilion as the main subject, with nearby trees framing the roof.",
+        "question": "Can I combine it with a stadium visit?",
+        "answer": "Use the park as a short daylight stop and check the stadium’s event access separately."
+      },
+      "es": {
+        "history": "Parque de barrio en la avenida Barcelona, con glorieta, juegos infantiles y máquinas de ejercicio al aire libre.",
+        "walk": "Localiza el parque en el cruce de las avenidas. Rodea la glorieta y sigue a las zonas de ejercicio y juegos.",
+        "photo": "Encuadra la glorieta con los árboles cercanos alrededor del techo.",
+        "question": "¿Puedo combinarlo con una visita al estadio?",
+        "answer": "Úsalo como parada breve de día y consulta por separado el acceso al estadio cuando hay eventos."
+      },
+      "zh": {
+        "history": "这座社区公园坐落在巴塞罗那大道旁，有凉亭、儿童游乐区和户外健身器材。",
+        "walk": "在两条大道交会处找公园，绕过凉亭，再走到健身区和游乐区。",
+        "photo": "以凉亭为主体，用旁边的树冠给屋顶构图。",
+        "question": "适合与球场排在一起吗？",
+        "answer": "可把公园安排为白天的短暂停留，球场遇活动时的入场方式另行查看。"
+      }
+    }
+  },
+  {
+    "slug": "parque-chile",
+    "names": {
+      "en": "Chile Park",
+      "es": "Parque Chile",
+      "zh": "智利公园"
+    },
+    "address": "Capitán Nájera y Noguchi",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/jornada-aseo-mejora-areas-recreativas-parque-chile/",
+    "related": [
+      "parque-forestal",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "Chile Park is a fenced neighbourhood green space with planters, benches and a children’s play area.",
+        "walk": "Head to the Noguchi and Capitán Nájera side, then follow the inner path from the planters to the play area.",
+        "photo": "Frame the rows of planters and the park path from an unobstructed corner.",
+        "question": "Can I take children to play here?",
+        "answer": "There is a dedicated playground. Set a meeting point by the benches before the children spread out."
+      },
+      "es": {
+        "history": "El parque Chile es un espacio verde de barrio con cerramiento, jardineras, bancas y juegos infantiles.",
+        "walk": "Acércate por Noguchi y Capitán Nájera y sigue el sendero interior desde las jardineras hasta los juegos.",
+        "photo": "Encuadra la hilera de jardineras y el sendero desde un rincón despejado.",
+        "question": "¿Puedo llevar a los niños a jugar?",
+        "answer": "Hay juegos infantiles. Acuerda un punto de encuentro junto a las bancas antes de que se separen."
+      },
+      "zh": {
+        "history": "智利公园是有围栏的社区绿地，里面分布着花池、长椅和儿童游乐区。",
+        "walk": "从诺古奇街与纳赫拉上尉街一侧前往，沿内部步道由花池走到儿童区。",
+        "photo": "在不挡路的角落，把成排花池和园路一并纳入画面。",
+        "question": "能带小孩来玩吗？",
+        "answer": "园内有专门的游乐区。孩子分头玩之前，可以约好在长椅旁会合。"
+      }
+    }
+  },
+  {
+    "slug": "parque-central-los-ceibos",
+    "names": {
+      "en": "Los Ceibos Central Park",
+      "es": "Parque Central de Los Ceibos",
+      "zh": "洛斯塞沃斯中央公园"
+    },
+    "address": "Jaime Aspiazu Seminario y Séptima, Los Ceibos",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/direccion-ambiente-preservacion-areas-verdes-dio-mantenimiento-parque-ceibos/",
+    "related": [
+      "cerro-paraiso",
+      "parque-lineal"
+    ],
+    "text": {
+      "en": {
+        "history": "The central park of Los Ceibos has a jogging track, outdoor exercise machines and children’s equipment among its trees.",
+        "walk": "Use the Jaime Aspiazu Seminario and Séptima corner, loop around the jogging track, then stop by the exercise and play areas.",
+        "photo": "Stand outside the track to photograph its curve with the trees behind it.",
+        "question": "Can one person jog while the others take a break?",
+        "answer": "Agree to meet by the children’s area so the runner can complete a loop while everyone else stays nearby."
+      },
+      "es": {
+        "history": "El parque central de Los Ceibos reúne una pista de trote, máquinas de ejercicio y juegos infantiles entre arbolado.",
+        "walk": "Entra por el cruce de Jaime Aspiazu Seminario y Séptima, recorre la pista y detente junto a los juegos y las máquinas.",
+        "photo": "Ponte fuera de la pista para fotografiar la curva con los árboles detrás.",
+        "question": "¿Se puede trotar mientras el resto del grupo descansa?",
+        "answer": "Acordad un punto de encuentro junto a los juegos para que quien corre pueda dar una vuelta sin alejarse."
+      },
+      "zh": {
+        "history": "洛斯塞沃斯中央公园的树荫间设有慢跑道、户外健身器材和儿童游具。",
+        "walk": "从海梅·阿斯皮亚苏·塞米纳里奥街和第七街的交叉口前往，沿慢跑道绕一圈，再到游乐和健身区。",
+        "photo": "站在跑道外侧，以树木为背景拍下跑道的弧线。",
+        "question": "能让一个人跑步、其他人休息吗？",
+        "answer": "可约好在儿童区旁会合，让跑步的人沿慢跑道绕一圈。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-central",
+    "names": {
+      "en": "Guayaquil Central Market",
+      "es": "Mercado Central de Guayaquil",
+      "zh": "瓜亚基尔中央市场"
+    },
+    "address": "Lorenzo de Garaicoa y 10 de Agosto",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/tradicionales-mercados-central-artesanal-cumplen-anos-durante-fiestas-julianas/",
+    "related": [
+      "parque-centenario",
+      "museo-municipal"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil’s century-old Central Market brings together everyday shopping, traditional food stalls and a dedicated confectionery section.",
+        "walk": "Enter from Lorenzo de Garaicoa and 10 de Agosto. Browse the market aisles, then look for the confectionery and traditional food stalls.",
+        "photo": "Photograph the street frontage from the pavement or ask the stallholder before taking a close-up inside.",
+        "question": "Where should I go for a snack?",
+        "answer": "Look for the confectionery section first for sweets or end the visit at the prepared-food stalls for something savoury."
+      },
+      "es": {
+        "history": "El centenario Mercado Central de Guayaquil reúne compras del día a día, puestos de comida típica y un área de confitería.",
+        "walk": "Entra por Lorenzo de Garaicoa y 10 de Agosto. Recorre los pasillos y busca después la confitería y los puestos de comida típica.",
+        "photo": "Fotografía la fachada desde la acera o pide permiso al vendedor antes de hacer un primer plano.",
+        "question": "¿Dónde encuentro algo para picar?",
+        "answer": "Empieza por la confitería si buscas dulces o termina en los puestos de comida preparada si prefieres algo salado."
+      },
+      "zh": {
+        "history": "这座百年中央市场把居民日常采购、传统熟食摊和糖果专区集中在一栋建筑里。",
+        "walk": "从洛伦索·德·加赖科阿街和八月十日街一带进去，先逛市场通道，再找糖果专区和传统熟食摊。",
+        "photo": "在街边人行道上拍市场外立面。入内拍摊位特写前，先征得摊主同意。",
+        "question": "想吃点小食，去哪个区？",
+        "answer": "想吃甜的先找糖果专区，想吃咸的可以把熟食摊留到最后。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-sauces-9",
+    "names": {
+      "en": "Sauces 9 Municipal Market",
+      "es": "Mercado Municipal de Sauces 9",
+      "zh": "绍塞斯九区市政市场"
+    },
+    "address": "Sauces 9, manzana 548",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/limpieza-permanente-mercado-sauces-9-fortalece-confianza-ciudadana/",
+    "related": [
+      "parque-samanes",
+      "jardin-botanico"
+    ],
+    "text": {
+      "en": {
+        "history": "This north Guayaquil market serves neighbourhood shoppers, with produce, flowers, seafood and prepared meals under one roof.",
+        "walk": "Choose a market doorway in Sauces 9, browse the produce and flower aisles, then head to the prepared-food stalls.",
+        "photo": "Ask a seller whether you can photograph a flower or fruit display, and keep clear of the entrances.",
+        "question": "What makes this a useful morning stop?",
+        "answer": "The market opens at 06:00 according to the city, and you can buy fresh fruit or find prepared food before heading north."
+      },
+      "es": {
+        "history": "El mercado del norte de Guayaquil reúne frutas y verduras, flores, mariscos y comida preparada para los vecinos de Sauces 9.",
+        "walk": "Elige un acceso, pasa por los puestos de frutas y flores y termina en los locales de comida preparada.",
+        "photo": "Pide permiso antes de fotografiar un puesto de flores o frutas y deja libres los accesos.",
+        "question": "¿Por qué conviene ir por la mañana?",
+        "answer": "El Municipio publica apertura a las 06:00. Puedes comprar fruta fresca o buscar comida preparada antes de seguir hacia el norte."
+      },
+      "zh": {
+        "history": "这座北瓜亚基尔社区市场集中出售蔬果、鲜花、海鲜和熟食，服务绍塞斯九区居民。",
+        "walk": "任选一个入口进去，先逛水果和鲜花摊，再到熟食区。",
+        "photo": "拍摄水果或鲜花陈列前先问摊主，并给入口留出通道。",
+        "question": "为什么适合早上来？",
+        "answer": "市政府公布市场早上六点开放，往北继续游览前，可先采购水果或找点熟食。"
+      }
+    }
+  },
+  {
+    "slug": "polifuncional-viernes-santo",
+    "names": {
+      "en": "Viernes Santo Community Recreation Centre",
+      "es": "Polifuncional DASE Viernes Santo",
+      "zh": "圣周五社区休闲中心"
+    },
+    "address": "Guasmo Oeste, sector Los Esteros",
+    "manager": "dase",
+    "source": "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/",
+    "related": [
+      "parque-forestal",
+      "parque-chile"
+    ],
+    "text": {
+      "en": {
+        "history": "A reopened south Guayaquil community centre with a children’s pool, sports areas and municipal workshops.",
+        "walk": "Start at the community centre entrance, check the activities board, then choose the sports area or the children’s pool.",
+        "photo": "From the dry edge of the recreation area, take a wide shot of the colourful water-play structures when the space is clear.",
+        "question": "What should I check before bringing swimwear?",
+        "answer": "Ask DASE which pool sessions are running and whether space is available for children on your planned day."
+      },
+      "es": {
+        "history": "Centro comunitario reabierto en el sur de Guayaquil, con piscina infantil, zonas deportivas y talleres municipales.",
+        "walk": "Empieza en la entrada, consulta la programación y elige entre la zona deportiva y la piscina infantil.",
+        "photo": "Desde el borde seco, toma una vista amplia de los juegos de agua cuando la zona esté despejada.",
+        "question": "¿Qué conviene preguntar antes de llevar el traje de baño?",
+        "answer": "Consulta a DASE qué turnos de piscina se ofrecen y si hay cupo infantil el día de tu visita."
+      },
+      "zh": {
+        "history": "这座重新开放的瓜亚基尔南部社区中心设有儿童戏水池、运动区，并举办市政工作坊。",
+        "walk": "先到社区中心入口看当天安排，再前往运动区或儿童戏水池。",
+        "photo": "等戏水区空出来后，从干燥的步道边拍摄彩色戏水设施的全景。",
+        "question": "带泳衣出发前要查什么？",
+        "answer": "先向 DASE 询问当天开放的戏水场次和儿童名额。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-schoenstatt-ciudad-celeste",
+    "names": {
+      "en": "Ciudad Celeste Schoenstatt Shrine",
+      "es": "Santuario de Schoenstatt Ciudad Celeste",
+      "zh": "蔚蓝城圣雄斯塔特圣堂"
+    },
+    "address": "Ciudad Celeste, sector La Dorada",
+    "city": "Samborondón",
+    "manager": "schoenstatt",
+    "source": "https://schoenstatt.ec/santuarios",
+    "related": [
+      "teatro-sanchez-aguilar",
+      "buijo"
+    ],
+    "text": {
+      "en": {
+        "history": "The Ciudad Celeste shrine is a small place of worship in La Dorada, Samborondón, with a regular morning Mass programme.",
+        "walk": "Use the shrine’s La Dorada pin, walk along the approach toward the façade, then enter quietly if the chapel is open.",
+        "photo": "Photograph the gabled façade from the outside approach, leaving the doorway clear for worshippers.",
+        "question": "Can I visit between services?",
+        "answer": "Ask the shrine office about chapel access outside Mass. The posted Mass times are useful for attending a service."
+      },
+      "es": {
+        "history": "El santuario de Ciudad Celeste es un pequeño lugar de culto en La Dorada, Samborondón, con misas por la mañana.",
+        "walk": "Usa el punto de La Dorada indicado por el santuario, recorre el acceso hacia la fachada y entra en silencio si la capilla está abierta.",
+        "photo": "Fotografía la fachada a dos aguas desde el acceso, dejando libre la puerta para los fieles.",
+        "question": "¿Puedo visitar la capilla entre misas?",
+        "answer": "Pregunta al equipo pastoral por el acceso fuera del culto. Los horarios publicados sirven para asistir a misa."
+      },
+      "zh": {
+        "history": "这座小圣堂位于桑博龙东蔚蓝城拉多拉达片区，平时设有清晨弥撒。",
+        "walk": "按圣堂公布的拉多拉达定位抵达，先沿外部通道走到正立面，圣堂开门时可安静进入。",
+        "photo": "从外部通道拍摄山墙正立面，给进出的礼拜者留出门口。",
+        "question": "两场礼拜之间能参观吗？",
+        "answer": "可向圣堂牧灵团队咨询弥撒以外的开放安排。若想参加弥撒，按公布场次到达。"
+      }
+    }
+  },
+  {
+    "slug": "parque-bicentenario-samborondon",
+    "names": {
+      "en": "Samborondón Bicentennial Park",
+      "es": "Parque Bicentenario de Samborondón",
+      "zh": "桑博龙东二百周年公园"
+    },
+    "address": "Av. León Febres Cordero, primer redondel de Ciudad Celeste, km 9,5 vía a Samborondón",
+    "city": "Samborondón",
+    "manager": "parksSambo",
+    "source": "https://www.eltelegrafo.com.ec/noticias/locales/189/nuevo-parque-bicentenario-horarios-samborondon",
+    "related": [
+      "santuario-schoenstatt-ciudad-celeste",
+      "teatro-sanchez-aguilar"
+    ],
+    "text": {
+      "en": {
+        "history": "At the entrance to Ciudad Celeste, this public park offers a landscaped break around an artificial lagoon and children’s play areas.",
+        "walk": "From the Ciudad Celeste turning, take Avenida León Febres Cordero and turn left at the first roundabout. Walk from the park entrance toward the lagoon and finish by the playground.",
+        "photo": "Keep to the path and frame the lagoon with the planted shoreline in the foreground.",
+        "question": "Can we visit the shrine and park on the same outing?",
+        "answer": "Yes. Both are in the Ciudad Celeste area. Use the first roundabout for the park and the La Dorada pin for the shrine."
+      },
+      "es": {
+        "history": "A la entrada de Ciudad Celeste, este parque público ofrece una pausa entre zonas verdes, una laguna artificial y juegos infantiles.",
+        "walk": "Desde el desvío a Ciudad Celeste, toma la avenida León Febres Cordero y gira a la izquierda en el primer redondel. Camina desde el acceso hasta la laguna y termina en los juegos.",
+        "photo": "Desde el sendero, encuadra la laguna con la orilla ajardinada en primer plano.",
+        "question": "¿Puedo visitar el santuario y el parque en la misma salida?",
+        "answer": "Sí. Ambos quedan en el sector Ciudad Celeste. Usa el primer redondel para el parque y el punto de La Dorada para el santuario."
+      },
+      "zh": {
+        "history": "公园位于蔚蓝城入口，人工湖、绿地与儿童游乐区适合安排一段户外休息。",
+        "walk": "从蔚蓝城岔口进入莱昂·费夫雷斯·科尔德罗大道，在第一个环岛左转。入园后先到人工湖，最后到儿童区。",
+        "photo": "留在湖边步道上，以栽有植物的岸边作前景拍摄水面。",
+        "question": "可以把公园和圣堂排在同一天吗？",
+        "answer": "可以，两处同在蔚蓝城片区。去公园使用第一个环岛定位，去圣堂使用拉多拉达的景点定位。"
+      }
+    }
   }
 ]

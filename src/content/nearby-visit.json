@@ -1828,5 +1828,257 @@
         "experience": "先在广场一侧集合，再走往大桥；返程可把引桥作为明显的辨向点。"
       }
     }
+  },
+  "parque-jerusalen": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Esquina de acceso",
+      "Maqueta",
+      "Placas de bronce"
+    ],
+    "text": {
+      "en": {
+        "tip": "The monument and the model are the two main stops. Allow time to look at both from different sides.",
+        "detail": "The consulate commissioned the monument and donated it to Guayaquil. The model shows the city at a scale of 1:150.",
+        "experience": "Look for the differences in height between the model’s walled streets and its major landmarks."
+      },
+      "es": {
+        "tip": "El monumento y la maqueta son las dos paradas principales. Reserva tiempo para verlos desde distintos lados.",
+        "detail": "El consulado encargó el monumento y lo donó a Guayaquil. La maqueta está hecha a escala 1:150.",
+        "experience": "Fíjate en los desniveles entre las calles amuralladas de la maqueta y sus edificios principales."
+      },
+      "zh": {
+        "tip": "纪念碑和模型是两处主要看点，各留一点时间从不同方向观察。",
+        "detail": "纪念碑由领事馆委托制作并捐赠给瓜亚基尔。模型比例为 1:150。",
+        "experience": "留意模型中城墙内的街道与主要建筑之间的高差。"
+      }
+    }
+  },
+  "parque-bellavista": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Cruce con avenida Barcelona",
+      "Glorieta",
+      "Zona de ejercicio"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a short break if the family is heading to the Avenida Barcelona sports district.",
+        "detail": "Guayaquil’s green-spaces department has carried out maintenance on the pavilion, play equipment and exercise stations.",
+        "experience": "Look for the distinct play and exercise areas before settling on a spot to rest."
+      },
+      "es": {
+        "tip": "Deja tiempo para una pausa si vas con niños al sector deportivo de la avenida Barcelona.",
+        "detail": "La dirección municipal de áreas verdes ha mantenido la glorieta, los juegos y las máquinas de ejercicio.",
+        "experience": "Ubica primero las zonas de juego y de ejercicio para elegir dónde descansar."
+      },
+      "zh": {
+        "tip": "带孩子去巴塞罗那大道一带的体育场馆时，可以在这里留一段休息时间。",
+        "detail": "瓜亚基尔市绿化部门曾维护园内凉亭、儿童游具和健身器材。",
+        "experience": "先分辨儿童游乐区和健身区，再选合适的休息位置。"
+      }
+    }
+  },
+  "parque-chile": {
+    "kind": "garden",
+    "area": "south",
+    "access": "chile",
+    "duration": "20–30",
+    "route": [
+      "Noguchi y Capitán Nájera",
+      "Jardineras y bancas",
+      "Juegos infantiles"
+    ],
+    "text": {
+      "en": {
+        "tip": "The city’s published hours begin at 10:00. Schedule this stop after breakfast.",
+        "detail": "The park fills a block bounded by Cacique Álvarez, Febres Cordero, Capitán Nájera and Noguchi.",
+        "experience": "Use the park as a pause between city stops. The planted edge is a good place to look for a bench."
+      },
+      "es": {
+        "tip": "El horario publicado por el Municipio empieza a las 10:00. Programa esta parada después del desayuno.",
+        "detail": "El parque ocupa la manzana delimitada por Cacique Álvarez, Febres Cordero, Capitán Nájera y Noguchi.",
+        "experience": "Aprovecha el parque para hacer una pausa entre recorridos. Busca una banca junto a las jardineras."
+      },
+      "zh": {
+        "tip": "市政府公布的开放时间从上午十点开始，可安排在早餐后。",
+        "detail": "公园占据由卡西克·阿尔瓦雷斯街、费夫雷斯·科尔德罗街、纳赫拉上尉街与诺古奇街围成的街块。",
+        "experience": "适合在市区行程之间停一停。想坐下休息时，可以先到花池旁找长椅。"
+      }
+    }
+  },
+  "parque-central-los-ceibos": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–40",
+    "route": [
+      "Esquina de acceso",
+      "Pista de trote",
+      "Juegos y máquinas"
+    ],
+    "text": {
+      "en": {
+        "tip": "Take water if you plan to use the outdoor track, and leave space for runners when stopping for photos.",
+        "detail": "The city’s green-spaces department has maintained both the sporting equipment and the park’s mature trees.",
+        "experience": "Walk a lap before deciding where to pause. The track is a simple way to orient yourself on arrival."
+      },
+      "es": {
+        "tip": "Lleva agua si vas a usar la pista y deja paso a los corredores al detenerte para tomar fotos.",
+        "detail": "La dirección municipal de áreas verdes ha mantenido el equipamiento deportivo y los árboles del parque.",
+        "experience": "Da una vuelta antes de decidir dónde descansar. La pista ayuda a orientarse al llegar."
+      },
+      "zh": {
+        "tip": "准备跑步时带上水，停下拍照时让出跑道。",
+        "detail": "市绿化部门曾维护运动器材，并养护园内树木。",
+        "experience": "先沿跑道走一圈，再选休息位置。刚到时，利用环形跑道就能辨认方向。"
+      }
+    }
+  },
+  "mercado-central": {
+    "kind": "foodmarket",
+    "area": "historic",
+    "access": "foodmarket",
+    "duration": "30–50",
+    "route": [
+      "Acceso de 10 de Agosto",
+      "Pasillos del mercado",
+      "Confitería y comida"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit earlier in the day if food is the priority. Carry small bills for individual purchases.",
+        "detail": "The city treats the market building as cultural heritage. It has maintained the structure and added dedicated confectionery stalls.",
+        "experience": "Compare what is cooked for immediate sale with the pantry goods sold in the other aisles."
+      },
+      "es": {
+        "tip": "Ve temprano si quieres comer en el mercado y lleva billetes pequeños para las compras.",
+        "detail": "El Municipio considera patrimonial el edificio, ha mantenido su estructura y habilitó puestos dedicados a la confitería.",
+        "experience": "Compara los alimentos cocinados para comer allí con los productos de despensa de los otros pasillos."
+      },
+      "zh": {
+        "tip": "以用餐为主时尽量早到，带些小额现金方便在不同摊位结账。",
+        "detail": "市政府将市场建筑视为城市文化遗产，对建筑做过维护，并增设了专门的糖果摊位。",
+        "experience": "可以留意现场烹制的熟食与其他通道里出售的干货有何不同。"
+      }
+    }
+  },
+  "mercado-sauces-9": {
+    "kind": "foodmarket",
+    "area": "north",
+    "access": "sauces",
+    "duration": "25–45",
+    "route": [
+      "Acceso al mercado",
+      "Frutas y flores",
+      "Comida preparada"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pick an entrance to meet at if the group splits up. The market has eleven access points.",
+        "detail": "Guayaquil’s markets department supervises daily cleaning and upkeep. The market also has buyer parking.",
+        "experience": "A visit can be as short as a fruit stop or long enough to compare the seafood, flower and produce aisles."
+      },
+      "es": {
+        "tip": "Acuerda un acceso para reencontrarte con tu grupo. El mercado tiene once entradas.",
+        "detail": "La dirección municipal de mercados supervisa el aseo y mantenimiento diarios. Hay estacionamiento para compradores.",
+        "experience": "Haz una parada corta para comprar fruta o recorre también los pasillos de mariscos, flores y verduras."
+      },
+      "zh": {
+        "tip": "同行人分头采购时，先约好在哪个入口会合。市场共有十一处出入口。",
+        "detail": "瓜亚基尔市市场部门监督日常清洁和维护，市场设有顾客停车区。",
+        "experience": "可只买水果短暂停留，也可花点时间比较海鲜、鲜花和蔬菜区。"
+      }
+    }
+  },
+  "polifuncional-viernes-santo": {
+    "kind": "sports",
+    "area": "south",
+    "access": "dase",
+    "duration": "45–90",
+    "route": [
+      "Entrada al centro comunitario",
+      "Zonas deportivas",
+      "Piscina infantil"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose a visit time around the activity you want. The sports facilities, pool and workshops follow their own schedules.",
+        "detail": "The former Viernes Santo park reopened as a DASE centre in November 2025 after rehabilitation of its recreation and sports areas.",
+        "experience": "The space works for a short family outing or a longer visit around a booked activity. Use the entrance as a meeting point."
+      },
+      "es": {
+        "tip": "Elige el horario según tu actividad. Las canchas, la piscina y los talleres tienen su propia programación.",
+        "detail": "El antiguo parque Viernes Santo reabrió como centro DASE en noviembre de 2025 tras la rehabilitación de sus zonas recreativas y deportivas.",
+        "experience": "Puedes hacer una visita familiar breve o quedarte más tiempo para una actividad programada. Usa la entrada como punto de encuentro."
+      },
+      "zh": {
+        "tip": "按最想参加的项目安排时间，运动场地、戏水池和工作坊各有自己的时段。",
+        "detail": "原圣周五公园的休闲与运动设施经整修，于 2025 年 11 月以 DASE 社区中心的形式重新开放。",
+        "experience": "可以带家人短停，也可以围绕一项预约活动安排稍长的游览，把入口设为会合点。"
+      }
+    }
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "kind": "shrine",
+    "area": "puntilla",
+    "access": "shrine",
+    "duration": "20–40",
+    "route": [
+      "Acceso desde La Dorada",
+      "Fachada de la capilla",
+      "Puerta de la capilla"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow travel time along Vía a Samborondón and check the official calendar if your visit falls on the eighteenth of the month.",
+        "detail": "Schoenstatt Ecuador lists the chapel as its Ciudad Celeste shrine and publishes the local pastoral contact and service times.",
+        "experience": "Take time to notice the compact chapel façade and the approach through the grounds before or after worship."
+      },
+      "es": {
+        "tip": "Calcula el traslado por la vía a Samborondón y consulta el calendario si vas el día 18 del mes.",
+        "detail": "Schoenstatt Ecuador identifica el recinto como santuario de Ciudad Celeste y publica el contacto pastoral y el horario de las celebraciones.",
+        "experience": "Observa la fachada compacta de la capilla y el recorrido exterior antes o después de la celebración."
+      },
+      "zh": {
+        "tip": "沿桑博龙东大道出行时预留车程，每月十八日到访可先看当天礼拜日程。",
+        "detail": "厄瓜多尔圣雄斯塔特机构将其列为蔚蓝城圣堂，并公布牧灵联络方式和弥撒场次。",
+        "experience": "可在礼拜前后观察小圣堂紧凑的立面和通往入口的室外路径。"
+      }
+    }
+  },
+  "parque-bicentenario-samborondon": {
+    "kind": "garden",
+    "area": "puntilla",
+    "access": "bicentenario",
+    "duration": "35–60",
+    "route": [
+      "Redondel de Ciudad Celeste",
+      "Laguna",
+      "Zona infantil"
+    ],
+    "text": {
+      "en": {
+        "tip": "If travelling with children, put the lagoon first and leave time for the playground. Bring water for the open sections.",
+        "detail": "The park opened in June 2024. The public parks company of Samborondón administers this site as well as the Historical Park.",
+        "experience": "At the lagoon, pause to see how the planted banks and open lawn frame the water before walking over to the play area."
+      },
+      "es": {
+        "tip": "Si vas con niños, empieza por la laguna y deja tiempo para los juegos. Lleva agua para los tramos abiertos.",
+        "detail": "El parque abrió en junio de 2024. La empresa pública de parques de Samborondón administra tanto este lugar como el Parque Histórico.",
+        "experience": "En la laguna, observa cómo las orillas plantadas y el césped enmarcan el agua antes de acercarte a los juegos."
+      },
+      "zh": {
+        "tip": "带孩子可先看人工湖，并留时间在游乐区停留。开阔步道日晒时可带水。",
+        "detail": "公园于 2024 年 6 月开放，与瓜亚基尔历史公园同由桑博龙东市政公园公共企业管理。",
+        "experience": "走到湖边，可先观察栽有植物的湖岸和开阔草坪怎样围住水面，再转去游乐区。"
+      }
+    }
   }
 }

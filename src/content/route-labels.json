@@ -402,5 +402,109 @@
   "Paseo del Salado": {
     "en": "Salado waterfront walkway",
     "zh": "萨拉多河口步道"
+  },
+  "Esquina de acceso": {
+    "en": "Street corner",
+    "zh": "入口街角"
+  },
+  "Maqueta": {
+    "en": "Scale model",
+    "zh": "城市模型"
+  },
+  "Placas de bronce": {
+    "en": "Bronze panels",
+    "zh": "铜牌"
+  },
+  "Cruce con avenida Barcelona": {
+    "en": "Avenida Barcelona junction",
+    "zh": "巴塞罗那大道交会处"
+  },
+  "Glorieta": {
+    "en": "Pavilion",
+    "zh": "凉亭"
+  },
+  "Zona de ejercicio": {
+    "en": "Exercise area",
+    "zh": "健身区"
+  },
+  "Noguchi y Capitán Nájera": {
+    "en": "Noguchi and Capitán Nájera",
+    "zh": "诺古奇街与纳赫拉上尉街"
+  },
+  "Jardineras y bancas": {
+    "en": "Planters and benches",
+    "zh": "花池与长椅"
+  },
+  "Juegos infantiles": {
+    "en": "Playground",
+    "zh": "儿童游乐区"
+  },
+  "Pista de trote": {
+    "en": "Jogging track",
+    "zh": "慢跑道"
+  },
+  "Juegos y máquinas": {
+    "en": "Play and exercise area",
+    "zh": "游乐与健身区"
+  },
+  "Acceso de 10 de Agosto": {
+    "en": "10 de Agosto entrance",
+    "zh": "八月十日街入口"
+  },
+  "Pasillos del mercado": {
+    "en": "Market aisles",
+    "zh": "市场通道"
+  },
+  "Confitería y comida": {
+    "en": "Confectionery and food",
+    "zh": "糖果和熟食区"
+  },
+  "Acceso al mercado": {
+    "en": "Market entrance",
+    "zh": "市场入口"
+  },
+  "Frutas y flores": {
+    "en": "Fruit and flowers",
+    "zh": "水果和鲜花区"
+  },
+  "Comida preparada": {
+    "en": "Prepared food",
+    "zh": "熟食区"
+  },
+  "Entrada al centro comunitario": {
+    "en": "Community centre entrance",
+    "zh": "社区中心入口"
+  },
+  "Zonas deportivas": {
+    "en": "Sports facilities",
+    "zh": "运动场地"
+  },
+  "Piscina infantil": {
+    "en": "Children’s pool",
+    "zh": "儿童戏水池"
+  },
+  "Acceso desde La Dorada": {
+    "en": "La Dorada approach",
+    "zh": "拉多拉达通道"
+  },
+  "Fachada de la capilla": {
+    "en": "Chapel frontage",
+    "zh": "圣堂正立面"
+  },
+  "Puerta de la capilla": {
+    "en": "Chapel entrance",
+    "zh": "圣堂入口"
+  },
+  "Redondel de Ciudad Celeste": {
+    "en": "Ciudad Celeste roundabout",
+    "zh": "蔚蓝城环岛"
+  },
+  "Laguna": {
+    "en": "Lagoon",
+    "zh": "人工湖"
+  },
+  "Zona infantil": {
+    "en": "Children’s playground",
+    "zh": "儿童游乐区"
   }
 }

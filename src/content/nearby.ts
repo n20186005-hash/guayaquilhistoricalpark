@@ -23,6 +23,9 @@ export const placeMap = (place: NearbyPlace) => {
 };
 
 const authorities: Record<string, { name: string; url: string }> = {
+  parksSambo: { name: "Empresa Pública Municipal de Parques de Samborondón", url: "https://epmpsamborondon.gob.ec/" },
+  dase: { name: "Empresa Pública de Desarrollo, Acción Social y Educación (DASE EP)", url: "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/" },
+  schoenstatt: { name: "Schoenstatt Ecuador", url: "https://schoenstatt.ec/santuarios" },
   sambo: { name: "Municipio de Samborondón", url: "https://www.samborondon.gob.ec/" },
   samboparish: { name: "Parroquia Santa Ana de Samborondón", url: "https://www.samborondon.gob.ec/lugares-que-visitar-en-ciudad-samborondon/" },
   uees: { name: "Universidad Espíritu Santo (UEES)", url: "https://uees.edu.ec/" },
@@ -96,7 +99,7 @@ const sources: Record<string, string> = {
 };
 
 export const placeAuthority = (place: NearbyPlace) => authorities[place.manager];
-export const placeSource = (place: NearbyPlace) => sources[place.source];
+export const placeSource = (place: NearbyPlace) => sources[place.source] ?? place.source;
 
 type Photo = { src: string; source: string };
 export const placePhoto = (slug: string): Photo | undefined => (photos as Record<string, Photo>)[slug];
@@ -110,7 +113,7 @@ export const nearbyLabels = {
 const santayTransit = {
   en: "From La Puntilla, head toward the Guayaquil bridge entrance by Calle El Oro. Verify whether the bridge is open. For a boat alternative, check Guayas river departures with the protected-area administration before travelling to a pier.",
   es: "Desde La Puntilla, dirígete al acceso del puente en el sector de la calle El Oro. Confirma que el paso esté abierto. Si prefieres ir en lancha, consulta las salidas con la administración del área protegida antes de ir al muelle.",
-  zh: "从拉蓬蒂利亚出发，可先前往瓜亚基尔埃尔奥罗街一带的跨河步行桥入口，出发前核实通行情况。若考虑乘船，先向保护区管理方询问班次，再前往码头。",
+  zh: "从拉蓬蒂利亚出发，可先前往瓜亚基尔埃尔奥罗街一带的跨河步行桥入口，出发前查看通行公告。若考虑乘船，先向保护区管理方询问班次，再前往码头。",
 };
 
 export function placeTransit(locale: Locale, place: NearbyPlace) {
@@ -122,7 +125,7 @@ export function placeTransit(locale: Locale, place: NearbyPlace) {
 }
 
 const cantonTransit = {
-  en: { samborondon: "From Historical Park, use the exact Samborondón destination and visitor entrance. Allow for traffic along Vía a Samborondón and check the return connection.", duran: "From Historical Park, set Durán Railway Station as the destination. If using Aerovía, check the onward connection from the Durán cable-car station; the stations are separate." },
-  es: { samborondon: "Desde el Parque Histórico, marca el nombre y acceso del atractivo en Samborondón. Prevé tráfico en la vía y confirma el regreso.", duran: "Desde el Parque Histórico, marca la estación ferroviaria de Durán. Si usas la Aerovía, comprueba la conexión terrestre desde la estación del teleférico." },
-  zh: { samborondon: "从历史公园出发，请按具体景点与访客入口导航，预留桑博龙东大道的通勤时间，并提前核对回程。", duran: "从历史公园出发，请定位杜兰铁路站。若乘空中缆车到杜兰，还需另查缆车站到铁路站的地面接驳。" },
+  en: { samborondon: "From Historical Park, use the exact Samborondón destination and visitor entrance. Allow for traffic along Vía a Samborondón and check the return connection.", duran: "From Historical Park, set the attraction’s own address as the destination. If using Aerovía, check the onward connection from the Durán cable-car station; the stations are separate." },
+  es: { samborondon: "Desde el Parque Histórico, marca el nombre y acceso del atractivo en Samborondón. Prevé tráfico en la vía y confirma el regreso.", duran: "Desde el Parque Histórico, marca la dirección exacta del atractivo. Si usas la Aerovía, comprueba la conexión terrestre desde la estación del teleférico." },
+  zh: { samborondon: "从历史公园出发，请按具体景点与访客入口导航，预留桑博龙东大道的通勤时间，并提前核对回程。", duran: "从历史公园出发，请定位景点的具体入口。若乘空中缆车到杜兰，请另查缆车站到景点的地面接驳。" },
 };

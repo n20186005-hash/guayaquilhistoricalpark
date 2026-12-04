@@ -246,5 +246,41 @@
   "jardin-botanico": {
     "src": "/nearby/jardin-botanico.webp",
     "source": "https://repositorio.ecotec.edu.ec/server/api/core/bitstreams/bec7079d-097a-400e-bdf4-b8f385399249/content#page=47"
+  },
+  "parque-jerusalen": {
+    "src": "/nearby/parque-jerusalen.webp",
+    "source": "https://www.consuladodeisrael.com/israel-en-guayaquil/se-inagura-el-primer-parque-interactivo-de-guayaquil/"
+  },
+  "parque-bellavista": {
+    "src": "/nearby/parque-bellavista.webp",
+    "source": "https://guayaquil.gob.ec/parque-bellavista-recibe-intervencion-integral-municipio-guayaquil/"
+  },
+  "parque-chile": {
+    "src": "/nearby/parque-chile.webp",
+    "source": "https://guayaquil.gob.ec/jornada-aseo-mejora-areas-recreativas-parque-chile/"
+  },
+  "parque-central-los-ceibos": {
+    "src": "/nearby/parque-central-los-ceibos.webp",
+    "source": "https://guayaquil.gob.ec/direccion-ambiente-preservacion-areas-verdes-dio-mantenimiento-parque-ceibos/"
+  },
+  "mercado-central": {
+    "src": "/nearby/mercado-central.webp",
+    "source": "https://guayaquil.gob.ec/edificio-patrimonial-mercado-central-cumple-anos-existencia/"
+  },
+  "mercado-sauces-9": {
+    "src": "/nearby/mercado-sauces-9.webp",
+    "source": "https://guayaquil.gob.ec/limpieza-permanente-mercado-sauces-9-fortalece-confianza-ciudadana/"
+  },
+  "polifuncional-viernes-santo": {
+    "src": "/nearby/polifuncional-viernes-santo.webp",
+    "source": "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/"
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "src": "/nearby/santuario-schoenstatt-ciudad-celeste.webp",
+    "source": "https://schoenstatt.ec/santuarios"
+  },
+  "parque-bicentenario-samborondon": {
+    "src": "/nearby/parque-bicentenario-samborondon.webp",
+    "source": "https://www.eluniverso.com/guayaquil/comunidad/asi-es-el-parque-bicentenario-de-samborondon-este-el-horario-y-areas-que-dispone-nota/"
   }
 }
