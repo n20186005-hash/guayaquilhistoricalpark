@@ -16,11 +16,11 @@ export const nearbyLanguages = (slug?: string) => ({
 export const placeCity = (place: NearbyPlace) =>
   ("city" in place ? place.city : undefined) ?? (place.slug === "teatro-sanchez-aguilar" ? "Samborondón" : "Guayaquil");
 
-export const placeMap = (place: NearbyPlace) => {
-  const city = placeCity(place);
-  const query = [place.names.es, place.address, city, "Ecuador"].join(", ");
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
-};
+export const placeMapQuery = (place: NearbyPlace) =>
+  [place.names.es, place.address, placeCity(place), "Ecuador"].join(", ");
+
+export const placeMap = (place: NearbyPlace) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeMapQuery(place))}`;
 
 const authorities: Record<string, { name: string; url: string }> = {
   carmel: { name: "Carmelitas Descalzos · Parroquia Nuestra Señora del Carmen", url: "https://ocdcolombia.org/nuestras-casas/conventos/" },

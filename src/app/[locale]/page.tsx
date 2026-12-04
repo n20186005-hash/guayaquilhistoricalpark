@@ -529,6 +529,12 @@ function Location() {
 
 const nearbyHomeSlugs = ["teatro-sanchez-aguilar", "puerto-santa-ana", "las-penas", "malecon-2000", "museo-cacao", "parque-seminario"];
 
+const newNearbyHomeSlugs = [
+  "parque-bicentenario-samborondon", "santuario-schoenstatt-ciudad-celeste", "biblioteca-de-las-artes",
+  "centro-cultural-mz14", "palacio-de-cristal", "malecon-roberto-gilbert",
+];
+const newNearbyHeading = { en: "New visitor guides", es: "Nuevas guías de visita", zh: "新增景点攻略" };
+
 function Nearby() {
   const { locale } = useLang();
   const labels = nearbyLabels[locale];
@@ -540,6 +546,14 @@ function Nearby() {
         <div className="section-divider" />
         <div className="footer-links-grid">
           {nearby.filter(({ slug }) => nearbyHomeSlugs.includes(slug)).map((place) => (
+            <Link className="info-card" key={place.slug} href={nearbyPath(locale, place.slug)}>
+              <span className="info-card-title">{place.names[locale]}</span>
+            </Link>
+          ))}
+        </div>
+        <h3>{newNearbyHeading[locale]}</h3>
+        <div className="footer-links-grid">
+          {nearby.filter(({ slug }) => newNearbyHomeSlugs.includes(slug)).map((place) => (
             <Link className="info-card" key={place.slug} href={nearbyPath(locale, place.slug)}>
               <span className="info-card-title">{place.names[locale]}</span>
             </Link>

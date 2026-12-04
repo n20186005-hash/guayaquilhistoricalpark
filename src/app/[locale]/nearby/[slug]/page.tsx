@@ -1,9 +1,10 @@
+import guidanceData from "@/content/nearby-guidance.json";
 import { TravelFacts, TravelHero } from "@/components/TravelHero";
 import routeLabels from "@/content/route-labels.json";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { nearby, nearbyLabels, nearbyLanguages, nearbyPath, placeAuthority, placeCity, placeMap, placePhoto, placeSource, placeTransit } from "@/content/nearby";
+import { nearby, nearbyLabels, nearbyLanguages, nearbyPath, placeAuthority, placeCity, placeMap, placeMapQuery, placePhoto, placeSource, placeTransit } from "@/content/nearby";
 import { areaTransit, areas, getVisit, kinds, operatorNotes, practicalLabels, visitAccess, visitLabels, visitNotice } from "@/content/nearby-visit";
 import { locales, siteUrl } from "@/i18n/guides";
 
@@ -41,6 +42,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const guidance: Partial<Record<string, Record<"en" | "es" | "zh", {
+  management: string;
+  question: string;
+  answer: string;
+}>>> = guidanceData;
+
+const sectionCopy = {
+  en: { about: (name: string) => `About ${name}`, history: "History and features", observe: "What to look for" },
+  es: { about: (name: string) => `Acerca de ${name}`, history: "Historia y características", observe: "En qué fijarse" },
+  zh: { about: (name: string) => `关于${name}`, history: "历史与特色", observe: "现场观察重点" },
+};
+
 export default async function NearbyAttraction({ params }: Props) {
   const { lang, place } = await resolve(params);
   const labels = nearbyLabels[lang];
@@ -55,6 +68,8 @@ export default async function NearbyAttraction({ params }: Props) {
   const practical = practicalLabels[lang];
   const faq = faqPrompts[lang];
   const operatorNote = operatorNotes[place.slug]?.[lang];
+  const extra = guidance[place.slug]?.[lang];
+  const sections = sectionCopy[lang];
   const visitText = visit.text[lang];
   const tagline = "tagline" in visitText ? visitText.tagline : text.history;
   const area = areas[lang][visit.area];
@@ -68,7 +83,7 @@ export default async function NearbyAttraction({ params }: Props) {
   directions.search = new URLSearchParams({
     api: "1",
     origin: "Parque Histórico de Guayaquil, Av. Río Esmeraldas, Samborondón, Ecuador",
-    destination: [place.names.es, place.address, city, "Ecuador"].join(", "),
+    destination: placeMapQuery(place),
   }).toString();
   const url = siteUrl + nearbyPath(lang, place.slug);
   const details = {
@@ -104,8 +119,9 @@ export default async function NearbyAttraction({ params }: Props) {
         <a href="#reviews">{labels.reviews}</a>
       </nav>
       <div className="travel-shell guide-body travel-body">
-        <section>
-          <h2>{labels.about} · {name}</h2>
+        <section id="about-attraction" className={extra ? "travel-panel" : undefined}>
+          <h2>{extra ? sections.about(name) : `${labels.about} · ${name}`}</h2>
+          {extra && <p>{extra.management}</p>}
           <p>{labels.authority} · <a href={manager.url}>{manager.name}</a></p>
           {operatorNote && <p>{operatorNote}</p>}
           <p><a href={accessSource}>{practical.source}</a></p>
@@ -150,7 +166,9 @@ export default async function NearbyAttraction({ params }: Props) {
         <section><h2>{labels.transport}</h2><p>{placeTransit(lang, place)}</p><p>{areaTransit[lang][visit.area]}</p><a href={directions.href}>{practical.route}</a></section>
         <section>
           <h2>{copy.discovery}</h2>
+          {extra && <h3>{sections.history}</h3>}
           <p>{visitText.detail}</p>
+          {extra && <h3>{sections.observe}</h3>}
           <p>{visitText.experience}</p>
           <p><a href={source}>{labels.source}</a></p>
         </section>
@@ -166,6 +184,7 @@ export default async function NearbyAttraction({ params }: Props) {
         <section id="faq">
           <h2>{faq.heading}</h2>
           <h3>{text.question}</h3><p>{text.answer}</p>
+          {extra && <><h3>{extra.question}</h3><p>{extra.answer}</p></>}
           <h3>{faq.hours}</h3><p>{hours}</p>
           <h3>{faq.time}</h3><p>{visit.duration} {copy.minutes}. {copy.editorial}</p>
           <h3>{faq.route}</h3><p>{text.walk}</p>
