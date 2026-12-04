@@ -330,5 +330,17 @@
   "parque-espana": {
     "src": "/nearby/parque-espana.webp",
     "source": "https://www.expreso.ec/guayaquil/aquiles-alvarez-anuncia-que-se-retiraran-las-rejas-del-parque-espana-257915.html"
+  },
+  "centro-cultural-mz14": {
+    "src": "/nearby/centro-cultural-mz14.webp",
+    "source": "https://www.eluniverso.com/entretenimiento/cultura/en-guayaquil-se-realiza-el-primer-mercado-de-las-artes-un-encuentro-de-networking-nota/"
+  },
+  "plaza-de-los-teatros": {
+    "src": "/nearby/plaza-de-los-teatros.webp",
+    "source": "https://lanotaenlinea.com/intensa-actividad-cultural-en-guayaquil/"
+  },
+  "polifuncional-puerto-lisa": {
+    "src": "/nearby/polifuncional-puerto-lisa.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2018/05/22/nota/6771773/parque-acuatico-cerrado-21-dias/"
   }
 }

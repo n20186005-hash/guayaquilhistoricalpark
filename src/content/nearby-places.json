@@ -3169,5 +3169,119 @@
         "answer": "西班牙公园在波尔特特街与智利街交会处。智利公园则在纳赫拉上尉街与诺古奇街附近。"
       }
     }
+  },
+  {
+    "slug": "centro-cultural-mz14",
+    "names": {
+      "en": "MZ14 Cultural Centre",
+      "es": "Centro Cultural MZ14",
+      "zh": "MZ14 文化中心"
+    },
+    "address": "Av. 9 de Octubre y Panamá",
+    "manager": "uartes",
+    "source": "https://mz14.uartes.edu.ec/inicio/el-centro/el-edificio/",
+    "related": [
+      "calle-panama",
+      "plaza-san-francisco"
+    ],
+    "text": {
+      "en": {
+        "history": "The Universidad de las Artes uses this 1936 heritage building for exhibitions, screenings and performances. The main entrance is on the corner of Avenida 9 de Octubre and Calle Panamá.",
+        "walk": "Start on the 9 de Octubre corner to see the exterior. Go to the entrance listed for your event and find the room or gallery by name inside.",
+        "photo": "From across Calle Panamá, use the corner perspective to show both street elevations. Leave room for people entering the building.",
+        "question": "Which entrance should I use for an event?",
+        "answer": "Start at 9 de Octubre and Panamá unless the listing directs you to the alternate entrance at José de Paula Ycaza and Malecón Simón Bolívar."
+      },
+      "es": {
+        "history": "La Universidad de las Artes utiliza este edificio patrimonial de 1936 para exposiciones, proyecciones y funciones. La entrada principal queda en la esquina de 9 de Octubre y Panamá.",
+        "walk": "Empieza en la esquina de 9 de Octubre para ver el exterior. Usa la entrada indicada para tu actividad y busca la sala o galería por su nombre.",
+        "photo": "Desde el otro lado de Panamá, encuadra la esquina de modo que se vean los dos frentes y deja libre el acceso.",
+        "question": "¿Por qué entrada se llega a un evento?",
+        "answer": "Usa 9 de Octubre y Panamá, salvo que la ficha indique el ingreso alterno por José de Paula Ycaza y Malecón Simón Bolívar."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术大学把这栋建于 1936 年的历史建筑改作文化中心，举办展览、放映和现场演出。正门位于十月九日大道与巴拿马街交叉口。",
+        "walk": "先在十月九日大道的街角看外观，再按活动告示从指定入口进入，按名称找展厅或放映室。",
+        "photo": "站在巴拿马街对面，让街角两侧的立面都入镜，给出入的人留出通道。",
+        "question": "参加活动应该从哪个入口进去？",
+        "answer": "通常从十月九日大道与巴拿马街交叉口走。若活动页指定备用入口，就从何塞·德保拉·伊卡萨街与西蒙·玻利瓦尔滨河大道交会处进入。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-de-los-teatros",
+    "names": {
+      "en": "Theatres Square",
+      "es": "Plaza de los Teatros",
+      "zh": "剧院广场"
+    },
+    "address": "Calle Panamá, entre Imbabura y Tomás Martínez",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/arte-musica-teatro-tomaron-plaza-teatros-festival-guayaco/",
+    "related": [
+      "calle-panama",
+      "museo-cacao"
+    ],
+    "text": {
+      "en": {
+        "history": "Theatres Square is an outdoor cultural venue on Calle Panamá. The city has used the plaza for local theatre, music and dance, including Festival Guayaco.",
+        "walk": "From the Imbabura corner, walk to the open area between Imbabura and Tomás Martínez. During a programme, approach from the pedestrian edge and follow the event layout.",
+        "photo": "Use the edge of the plaza for a wide shot showing the performers and public space when an event is underway.",
+        "question": "Is there always a performance in the plaza?",
+        "answer": "Use Guayaquil’s cultural announcements to find scheduled events. On other days, make it a short outdoor stop on the Calle Panamá walk."
+      },
+      "es": {
+        "history": "La Plaza de los Teatros es un espacio cultural al aire libre sobre Panamá. El Municipio la ha usado para teatro, música y danza, como en el Festival Guayaco.",
+        "walk": "Desde Imbabura, camina hasta el espacio abierto entre esa calle y Tomás Martínez. Durante un evento, entra por el borde peatonal y sigue la distribución señalada.",
+        "photo": "Desde un lateral, encuadra a los artistas y la plaza cuando se realice una actividad.",
+        "question": "¿La plaza siempre tiene funciones?",
+        "answer": "Consulta las convocatorias culturales de Guayaquil. Los demás días, úsala como parada breve al recorrer la calle Panamá."
+      },
+      "zh": {
+        "history": "剧院广场是巴拿马街上的露天文化空间。瓜亚基尔市曾在这里举办瓜亚科节等活动，安排戏剧、音乐和舞蹈表演。",
+        "walk": "从因巴布拉街口走到它与托马斯·马丁内斯街之间的开阔地。遇到活动时，可从人行区域进入，按现场布置选位置。",
+        "photo": "有表演时，从广场侧面向内取景，可把演员和开放的广场空间一起拍下来。",
+        "question": "这里每天都有演出吗？",
+        "answer": "演出日期请查瓜亚基尔市的文化活动公告。没有节目时，可把广场当作巴拿马街步行路线上的短暂停留点。"
+      }
+    }
+  },
+  {
+    "slug": "polifuncional-puerto-lisa",
+    "names": {
+      "en": "Puerto Lisa Community and Water Park",
+      "es": "Polifuncional Puerto Lisa",
+      "zh": "利萨港社区水上乐园"
+    },
+    "address": "Calle Octava y Venezuela, Suburbio de Guayaquil",
+    "manager": "dase",
+    "source": "https://guayaquil.gob.ec/terapias-talleres-capacitacion-servicios-ofrece-polifuncional-puerto-lisa/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "Puerto Lisa combines an aquatic play area and sports space with municipal community programmes in Guayaquil’s Suburbio neighbourhood.",
+        "walk": "Enter at Octava and Venezuela, ask which recreation areas are operating, then follow the signed route to the aquatic or sports area.",
+        "photo": "Frame the pool and play structures from a dry public area, keeping walkways clear and avoiding close-ups of children.",
+        "question": "Do the playground, pool and courses share a schedule?",
+        "answer": "Each has a distinct schedule. Consult the municipal notice for the pool and ask the centre about class registration and sports facilities."
+      },
+      "es": {
+        "history": "El Polifuncional Puerto Lisa combina juegos acuáticos y espacios deportivos con servicios comunitarios municipales en el Suburbio de Guayaquil.",
+        "walk": "Entra por Octava y Venezuela, pregunta qué áreas de recreación están habilitadas y sigue el acceso señalado hacia la zona acuática o deportiva.",
+        "photo": "Encuadra la piscina y los juegos desde una zona seca de paso público, sin obstruir la circulación ni hacer primeros planos de menores.",
+        "question": "¿Los juegos, la piscina y los cursos tienen el mismo horario?",
+        "answer": "Cada servicio tiene su horario. Revisa el aviso municipal para la piscina y pregunta en el centro por los cursos y las áreas deportivas."
+      },
+      "zh": {
+        "history": "利萨港社区活动中心位于瓜亚基尔苏布尔维奥街区，汇集儿童戏水区、运动场和市政社区服务。",
+        "walk": "从第八街与委内瑞拉街交叉口进入，先问当天开放哪些区域，再按指示走到戏水区或运动区。",
+        "photo": "从干燥的公共区域拍摄泳池和戏水设施，给通道留出空间，避免拍摄儿童特写。",
+        "question": "游乐区、泳池和课程用的是同一张时刻表吗？",
+        "answer": "各项服务分开安排。泳池请查看市政公告，课程报名和场地安排可到中心咨询。"
+      }
+    }
   }
 ]

@@ -2416,5 +2416,89 @@
         "experience": "从智利街和钦博拉索街两侧观察，可以看出公园如何在连续的城市街块之间留出绿地。"
       }
     }
+  },
+  "centro-cultural-mz14": {
+    "kind": "museum",
+    "area": "historic",
+    "access": "mz14",
+    "duration": "35–75",
+    "route": [
+      "Esquina de 9 de Octubre",
+      "Entrada de MZ14",
+      "Sala indicada para la actividad"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the programme to choose a visit. Leave time before a screening or performance to find the correct room and check in if it requires registration.",
+        "detail": "MZ14 is a cultural centre of the Universidad de las Artes. It brings exhibitions and live programmes into a former commercial building in the historic centre.",
+        "experience": "Compare the corner elevation with the side facing Calle Panamá, then see how the active cultural programme makes use of rooms in the heritage building."
+      },
+      "es": {
+        "tip": "Elige la visita según la programación. Reserva tiempo para encontrar la sala y registrarte si la función o proyección lo requiere.",
+        "detail": "MZ14 es un centro cultural de la Universidad de las Artes. Combina exposiciones y actividades en vivo en un antiguo edificio comercial del centro histórico.",
+        "experience": "Compara la esquina con el frente de calle Panamá y fíjate en cómo las salas del edificio se usan para la programación cultural actual."
+      },
+      "zh": {
+        "tip": "先查活动日程。看演出或放映时预留找场地及办理预约签到的时间。",
+        "detail": "MZ14 由瓜亚基尔艺术大学管理，这栋历史城区内的原商业建筑如今用于展览和现场活动。",
+        "experience": "对照街角与巴拿马街一侧的外立面，再看看历史建筑内部如何布置当代展览和活动。"
+      }
+    }
+  },
+  "plaza-de-los-teatros": {
+    "kind": "square",
+    "area": "historic",
+    "access": "public",
+    "duration": "15–35",
+    "route": [
+      "Esquina de Imbabura",
+      "Espacio abierto para funciones",
+      "Lado de Tomás Martínez"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair the square with the cacao museum if you have a spare hour and check the museum’s own access separately.",
+        "detail": "Municipal cultural heritage staff organise public programmes here, and Parques EP lists the square among the central spaces it maintains.",
+        "experience": "Pause in the square to see how a street-scale public space becomes an outdoor stage during city festivals."
+      },
+      "es": {
+        "tip": "Combínala con el Museo Nacional del Cacao si tienes una hora libre y consulta aparte el acceso del museo.",
+        "detail": "La Dirección de Patrimonio Cultural ha organizado actividades públicas en la plaza y Parques EP la incluye entre los espacios céntricos que mantiene.",
+        "experience": "Observa cómo el espacio abierto de la calle se convierte en escenario durante los festivales de la ciudad."
+      },
+      "zh": {
+        "tip": "手头有一小时，可连同国家可可博物馆一起安排，博物馆的入场时间单独查看。",
+        "detail": "市文化遗产部门在此组织过公共文化活动，市公园机构 Parques EP 将广场列入日常维护范围。",
+        "experience": "留意街道间的开阔空间及周边步行区域，节庆时这一段会布置成露天舞台。"
+      }
+    }
+  },
+  "polifuncional-puerto-lisa": {
+    "kind": "sports",
+    "area": "south",
+    "access": "lisa",
+    "duration": "45–90",
+    "route": [
+      "Entrada por Octava y Venezuela",
+      "Área recreativa",
+      "Zona acuática"
+    ],
+    "text": {
+      "en": {
+        "tip": "If the family wants to swim, check pool hours and bring a change of clothes. Allow time to get back to the main road after the visit.",
+        "detail": "The Municipality of Guayaquil offers recreational and community services at the complex through its municipal departments, including DASE.",
+        "experience": "The complex links water play, sports and community services on one site. Decide which area your group wants to use before setting a meeting point by the entrance."
+      },
+      "es": {
+        "tip": "Si vas en familia a nadar, consulta el horario de piscina y lleva ropa de cambio. Calcula tiempo para regresar a la vía principal.",
+        "detail": "El Municipio de Guayaquil presta servicios comunitarios y recreativos en el recinto a través de sus dependencias, entre ellas DASE.",
+        "experience": "El recinto reúne juegos acuáticos, deporte y servicios de barrio. Elige con tu grupo el área que visitarás y acuerda un punto de encuentro cerca de la entrada."
+      },
+      "zh": {
+        "tip": "带孩子下水前先看开放时段，并带一套干衣服。结束后给返回主路留点时间。",
+        "detail": "瓜亚基尔市政府通过 DASE 等部门在这里提供休闲设施和社区服务。",
+        "experience": "园区把水上游乐、运动和社区服务集中在一起。同行人分开活动时，可先选好区域，再约在入口附近会合。"
+      }
+    }
   }
 }

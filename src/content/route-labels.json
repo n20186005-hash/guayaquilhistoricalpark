@@ -646,5 +646,37 @@
   "Borde de General Gómez": {
     "en": "General Gómez edge",
     "zh": "戈麦斯将军街一侧"
+  },
+  "Esquina de 9 de Octubre": {
+    "en": "9 de Octubre corner",
+    "zh": "十月九日大道街角"
+  },
+  "Entrada de MZ14": {
+    "en": "MZ14 entrance",
+    "zh": "MZ14 入口"
+  },
+  "Sala indicada para la actividad": {
+    "en": "Room listed for the event",
+    "zh": "活动指定场地"
+  },
+  "Esquina de Imbabura": {
+    "en": "Imbabura corner",
+    "zh": "因巴布拉街角"
+  },
+  "Espacio abierto para funciones": {
+    "en": "Open performance area",
+    "zh": "露天表演区"
+  },
+  "Lado de Tomás Martínez": {
+    "en": "Tomás Martínez side",
+    "zh": "托马斯·马丁内斯街一侧"
+  },
+  "Entrada por Octava y Venezuela": {
+    "en": "Octava and Venezuela entrance",
+    "zh": "第八街与委内瑞拉街入口"
+  },
+  "Zona acuática": {
+    "en": "Aquatic zone",
+    "zh": "戏水区"
   }
 }
