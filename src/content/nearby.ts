@@ -23,6 +23,7 @@ export const placeMap = (place: NearbyPlace) => {
 };
 
 const authorities: Record<string, { name: string; url: string }> = {
+  orchestra: { name: "Orquesta Sinfónica de Guayaquil", url: "https://osg.gob.ec/eventos/" },
   augustine: { name: "Orden de San Agustín Ecuador", url: "https://agustinos.ec/parroquia-san-agustin-guayaquil/" },
   sanAlejo: { name: "Parroquia San Alejo · Arquidiócesis de Guayaquil", url: "https://communio.arquidiocesisdeguayaquil.org.ec/info/directorio/" },
   sanJacinto: { name: "Diócesis de San Jacinto", url: "https://diocesisdesanjacinto.org/directorio-de-sacerdotes/" },

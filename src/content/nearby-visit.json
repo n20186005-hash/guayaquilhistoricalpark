@@ -2332,5 +2332,89 @@
         "experience": "在这里可从河东岸眺望瓜亚斯河。缆车站附近还可看见通往桑泰岛的桥，滨河散步路线沿东岸折返。"
       }
     }
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "kind": "theatre",
+    "area": "south",
+    "access": "civico",
+    "duration": "75–150",
+    "route": [
+      "Acceso al Parque Forestal",
+      "Explanada del teatro",
+      "Entrada señalizada"
+    ],
+    "text": {
+      "en": {
+        "tip": "A park visit fits before an evening show. Check when doors open and reserve enough time to cross the park and find the correct entrance.",
+        "detail": "The Guayaquil Symphony Orchestra publishes concerts at this venue. The theatre belongs to the cultural complex within Parque Forestal.",
+        "experience": "Notice how the low entrance canopy opens onto the forecourt while the main theatre volume rises behind it."
+      },
+      "es": {
+        "tip": "Puedes pasear por el parque antes de una función nocturna. Revisa la apertura de puertas y reserva tiempo para llegar al ingreso correcto.",
+        "detail": "La Orquesta Sinfónica de Guayaquil publica conciertos en este recinto, que forma parte del conjunto cultural del Parque Forestal.",
+        "experience": "Observa cómo la marquesina baja conecta la explanada con el acceso y el volumen principal se eleva detrás."
+      },
+      "zh": {
+        "tip": "晚场前可以先逛森林公园。提前查看开门时刻，给步行和找入口留出时间。",
+        "detail": "瓜亚基尔交响乐团通过官方节目单发布在此举办的演出，剧院位于森林公园的文化建筑群内。",
+        "experience": "站在广场上，可观察低矮的入口雨棚如何连向门厅，以及后方抬高的剧场主体。"
+      }
+    }
+  },
+  "iglesia-san-jose": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "20–35",
+    "route": [
+      "Acera de Eloy Alfaro",
+      "Fachada junto a Manabí",
+      "Lateral de la nave"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit by daylight if architecture is the focus. Keep the entrance clear when people gather for worship.",
+        "detail": "The Jesuits commissioned the church. The Archdiocese of Guayaquil took responsibility for its care in 2020.",
+        "experience": "The nave dates to 1903–1905 and the façade to 1925–1926. Following the pavement makes it easier to see how the separate phases meet."
+      },
+      "es": {
+        "tip": "Ve de día si tu prioridad es la arquitectura. Deja libre el acceso cuando se congreguen los fieles.",
+        "detail": "La Compañía de Jesús impulsó el templo. La Arquidiócesis de Guayaquil asumió su cuidado en 2020.",
+        "experience": "La nave se construyó entre 1903 y 1905 y la fachada entre 1925 y 1926. Desde la acera se distingue dónde se encuentran ambas etapas."
+      },
+      "zh": {
+        "tip": "主要看建筑时，可安排白天到访。信众聚集时，请留出入口通道。",
+        "detail": "教堂由耶稣会主持兴建，瓜亚基尔总教区于 2020 年接管照管工作。",
+        "experience": "中殿建于 1903 至 1905 年，正立面建于 1925 至 1926 年。沿人行道走一段，更容易看清两期建筑的衔接。"
+      }
+    }
+  },
+  "parque-espana": {
+    "kind": "garden",
+    "area": "south",
+    "access": "park",
+    "duration": "15–30",
+    "route": [
+      "Esquina de Chile y Portete",
+      "Lado de Chimborazo",
+      "Borde de General Gómez"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan it as a short daytime stop. Follow any signs about which garden paths are open.",
+        "detail": "The Guayaquil municipal parks company, Parques EP, lists Parque España among the central public spaces it maintains.",
+        "experience": "Look along Chile and Chimborazo to see how the park opens a green space within the surrounding blocks."
+      },
+      "es": {
+        "tip": "Haz una parada breve de día y sigue los avisos sobre los senderos habilitados.",
+        "detail": "Parques EP incluye al Parque España entre los espacios públicos céntricos de Guayaquil que mantiene.",
+        "experience": "Mira desde Chile y Chimborazo cómo el parque abre un espacio verde entre las manzanas del barrio."
+      },
+      "zh": {
+        "tip": "建议安排为白天的短暂停留，园内步道开放范围以现场标识为准。",
+        "detail": "瓜亚基尔市公园机构 Parques EP 将西班牙公园列入其维护的市中心公共空间。",
+        "experience": "从智利街和钦博拉索街两侧观察，可以看出公园如何在连续的城市街块之间留出绿地。"
+      }
+    }
   }
 }

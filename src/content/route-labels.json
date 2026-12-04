@@ -610,5 +610,41 @@
   "Regreso hacia la Aerovía": {
     "en": "Return toward Aerovía",
     "zh": "向空中缆车站折返"
+  },
+  "Acceso al Parque Forestal": {
+    "en": "Parque Forestal approach",
+    "zh": "森林公园方向入口"
+  },
+  "Explanada del teatro": {
+    "en": "Theatre forecourt",
+    "zh": "剧院前广场"
+  },
+  "Entrada señalizada": {
+    "en": "Signed theatre entrance",
+    "zh": "有标识的剧院入口"
+  },
+  "Acera de Eloy Alfaro": {
+    "en": "Eloy Alfaro pavement",
+    "zh": "埃洛伊·阿尔法罗大道人行道"
+  },
+  "Fachada junto a Manabí": {
+    "en": "Façade near Manabí",
+    "zh": "马纳维街旁正立面"
+  },
+  "Lateral de la nave": {
+    "en": "Side of the nave",
+    "zh": "中殿侧面"
+  },
+  "Esquina de Chile y Portete": {
+    "en": "Chile and Portete corner",
+    "zh": "智利街与波尔特特街交叉口"
+  },
+  "Lado de Chimborazo": {
+    "en": "Chimborazo side",
+    "zh": "钦博拉索街一侧"
+  },
+  "Borde de General Gómez": {
+    "en": "General Gómez edge",
+    "zh": "戈麦斯将军街一侧"
   }
 }

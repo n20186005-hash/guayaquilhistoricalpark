@@ -318,5 +318,17 @@
   "malecon-roberto-gilbert": {
     "src": "/nearby/malecon-roberto-gilbert.webp",
     "source": "https://www.eluniverso.com/guayaquil/2020/12/07/nota/8075173/duran-se-piensa-negocios-llegar-aerovia-su-malecon/?outputType=amp"
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "src": "/nearby/teatro-centro-civico-eloy-alfaro.webp",
+    "source": "https://blog.espol.edu.ec/kslopez/el-teatro-centro-civico/"
+  },
+  "iglesia-san-jose": {
+    "src": "/nearby/iglesia-san-jose.webp",
+    "source": "https://www.flickr.com/photos/davidstanleytravel/52851570839"
+  },
+  "parque-espana": {
+    "src": "/nearby/parque-espana.webp",
+    "source": "https://www.expreso.ec/guayaquil/aquiles-alvarez-anuncia-que-se-retiraran-las-rejas-del-parque-espana-257915.html"
   }
 }

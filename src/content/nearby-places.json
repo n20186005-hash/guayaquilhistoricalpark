@@ -3055,5 +3055,119 @@
         "answer": "缆车杜兰站就在滨河步道旁。去历史铁路站时请另设目的地，查询两站间的地面接驳。"
       }
     }
+  },
+  {
+    "slug": "teatro-centro-civico-eloy-alfaro",
+    "names": {
+      "en": "Eloy Alfaro Civic Theatre",
+      "es": "Teatro Centro Cívico Eloy Alfaro",
+      "zh": "埃洛伊·阿尔法罗市民中心剧院"
+    },
+    "address": "Av. Quito y Venezuela, Parque Forestal",
+    "manager": "orchestra",
+    "source": "https://osg.gob.ec/eventos/",
+    "related": [
+      "parque-forestal",
+      "teatro-centro-de-arte"
+    ],
+    "text": {
+      "en": {
+        "history": "This theatre in Guayaquil’s Parque Forestal hosts Guayaquil Symphony Orchestra performances. A broad entrance plaza fronts the theatre’s distinctive angular roof.",
+        "walk": "Start at the Parque Forestal side of Avenida Quito, cross the paved forecourt to the signed entrance, then check the event notice for the foyer and doors.",
+        "photo": "From the forecourt, step back to include the theatre name and sloped roof in one frame.",
+        "question": "Which address should I use for a symphony concert?",
+        "answer": "Use your event listing. The orchestra also plays at Teatro Centro de Arte, a separate venue on the western side of Guayaquil."
+      },
+      "es": {
+        "history": "Este teatro del Parque Forestal acoge funciones de la Orquesta Sinfónica de Guayaquil. Una explanada precede al acceso y a la cubierta angulosa del edificio.",
+        "walk": "Empieza en el lado del Parque Forestal de la avenida Quito, cruza la explanada hasta el ingreso señalizado y consulta el aviso del evento para localizar el vestíbulo.",
+        "photo": "Aléjate unos pasos en la explanada para encuadrar el nombre del teatro y la cubierta inclinada.",
+        "question": "¿Qué dirección uso para un concierto sinfónico?",
+        "answer": "Usa la dirección de tu función. La orquesta también actúa en el Teatro Centro de Arte, otro recinto al oeste de Guayaquil."
+      },
+      "zh": {
+        "history": "这座剧院位于瓜亚基尔森林公园内，是瓜亚基尔交响乐团的演出场地之一。入口前有开阔的广场，抬头能看到剧院棱角分明的屋顶。",
+        "walk": "从基多大道的森林公园一侧进入，穿过铺装广场，到有剧院名称的入口，按演出告示找门厅和入场门。",
+        "photo": "在广场上后退几步，把剧院名称和斜面屋顶一同拍下。",
+        "question": "去听交响乐应该用哪个地址导航？",
+        "answer": "以该场演出的节目单为准。交响乐团也在市区西侧的艺术中心剧院演出，两处场馆各有入口。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-san-jose",
+    "names": {
+      "en": "San José Rectoral Church",
+      "es": "Iglesia Rectoral San José",
+      "zh": "圣若瑟教堂"
+    },
+    "address": "Av. Eloy Alfaro, entre Huancavilca y Manabí",
+    "manager": "church",
+    "source": "https://docomomo.ec/iglesia-san-jose-de-la-compania-de-jesus/",
+    "related": [
+      "iglesia-san-alejo",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "San José stands in Guayaquil’s former shipyard district. Francisco Manrique designed the early twentieth-century nave, and Francesco Maccaferri designed the later street façade.",
+        "walk": "Approach from Eloy Alfaro, first look at the front near Manabí, then walk the block toward Huancavilca to compare the windows along the nave.",
+        "photo": "Choose an open pavement corner to fit both the front and the long side of the building in one shot.",
+        "question": "What should I look for if the church doors are closed?",
+        "answer": "Compare the detailed street front with the repeated arched openings along the nave. They belong to different phases of the project."
+      },
+      "es": {
+        "history": "San José se levanta en el antiguo barrio del Astillero. Francisco Manrique diseñó la nave a principios del siglo XX y Francesco Maccaferri proyectó la fachada posterior.",
+        "walk": "Acércate por Eloy Alfaro, mira primero el frente cerca de Manabí y camina hacia Huancavilca para comparar las ventanas de la nave.",
+        "photo": "Busca un ángulo despejado en la acera para incluir fachada y lateral en una misma foto.",
+        "question": "¿En qué me fijo si encuentro el templo cerrado?",
+        "answer": "Compara el detalle del frente con la sucesión de vanos arqueados de la nave. Corresponden a etapas distintas del proyecto."
+      },
+      "zh": {
+        "history": "圣若瑟教堂位于瓜亚基尔旧船厂街区。二十世纪初的中殿由弗朗西斯科·曼里克设计，临街立面后来由弗朗切斯科·马卡费里设计。",
+        "walk": "沿埃洛伊·阿尔法罗大道抵达，先在马纳维街附近看正面，再往万卡维尔卡街方向走，观察中殿一侧的窗户。",
+        "photo": "在人行道较开阔的街角取景，把正立面和侧墙一起拍下。",
+        "question": "教堂关门时，外观有哪些看点？",
+        "answer": "可比较雕饰丰富的临街立面和中殿侧面成列的拱形开口，两者出自不同的建造阶段。"
+      }
+    }
+  },
+  {
+    "slug": "parque-espana",
+    "names": {
+      "en": "España Park",
+      "es": "Parque España",
+      "zh": "西班牙公园"
+    },
+    "address": "Chile y Portete, entre Chimborazo y General Gómez",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/mantenimiento-parques-plazas-centro-guayaquil/",
+    "related": [
+      "parque-chile",
+      "iglesia-san-alejo"
+    ],
+    "text": {
+      "en": {
+        "history": "Parque España is a neighbourhood green space within the street grid of southern Guayaquil. Its planted public areas provide a short pause between the Astillero neighbourhood and the city centre.",
+        "walk": "Begin at Chile and Portete, walk the public perimeter toward Chimborazo, then turn back near General Gómez or continue on your neighbourhood route.",
+        "photo": "Frame the trees with the surrounding street façades from a pavement corner, without stepping into traffic.",
+        "question": "How do I distinguish it from Parque Chile?",
+        "answer": "Use Portete and Chile for Parque España. Parque Chile is a separate stop by Capitán Nájera and Noguchi."
+      },
+      "es": {
+        "history": "El Parque España es un espacio verde de barrio dentro de la cuadrícula del sur de Guayaquil. Sus áreas ajardinadas sirven para una pausa entre el Astillero y el centro.",
+        "walk": "Empieza en Chile y Portete, sigue el perímetro público hacia Chimborazo y regresa desde General Gómez o continúa por el barrio.",
+        "photo": "Encuadra los árboles y las fachadas desde una esquina de la acera, sin bajar a la calzada.",
+        "question": "¿Cómo lo distingo del parque Chile?",
+        "answer": "Para el Parque España, marca Portete y Chile. El Parque Chile está en otro punto, junto a Capitán Nájera y Noguchi."
+      },
+      "zh": {
+        "history": "西班牙公园是瓜亚基尔南部街区中的一处社区绿地，适合在旧船厂街区与市中心之间停一停。",
+        "walk": "从智利街与波尔特特街的交叉口开始，沿公园外围走向钦博拉索街。到戈麦斯将军街一侧可折返，也可接着逛街区。",
+        "photo": "站在街角人行道上，把树木与周边街道的建筑立面拍在一起。",
+        "question": "怎么区分西班牙公园和智利公园？",
+        "answer": "西班牙公园在波尔特特街与智利街交会处。智利公园则在纳赫拉上尉街与诺古奇街附近。"
+      }
+    }
   }
 ]
