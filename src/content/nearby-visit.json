@@ -2584,5 +2584,89 @@
         "experience": "留意小巷街面上尺度不大的入口。小型室内剧场的观演体验与附近的露天节庆场地各有特色。"
       }
     }
+  },
+  "monumento-de-la-fe": {
+    "kind": "monument",
+    "area": "south",
+    "access": "monumentFe",
+    "duration": "20–35",
+    "route": [
+      "Acceso desde Francisco Paredes Herrera",
+      "Explanada pública del monumento",
+      "Escultura y base"
+    ],
+    "text": {
+      "en": {
+        "tip": "For a short architecture visit, use daylight. For Good Friday, check that year’s procession route and road closures before choosing a drop-off point.",
+        "detail": "The city publishes the annual procession arrangements and lists this site as the destination. Access to the grounds and event arrangements can operate separately.",
+        "experience": "Look up at how the figure sits above the stepped base. During a procession, leave the arrival route clear and watch from a public viewing edge."
+      },
+      "es": {
+        "tip": "Para una visita corta, ve de día. En Viernes Santo consulta el recorrido y los cierres del año antes de decidir dónde bajarte.",
+        "detail": "El Municipio publica el operativo anual de la procesión e identifica el monumento como punto de llegada. El acceso al recinto y el operativo del evento tienen condiciones propias.",
+        "experience": "Mira cómo se eleva la figura sobre su base escalonada. Durante la procesión deja libre la llegada y observa desde un lateral público."
+      },
+      "zh": {
+        "tip": "只想短暂停留看纪念碑，可安排白天到访。圣周五请先查该年的巡游路线和封路安排，再选下车点。",
+        "detail": "瓜亚基尔市政府发布年度巡游安排，并将纪念碑列为终点。场地日常开放与活动当天的通行安排分别核对。",
+        "experience": "抬头看雕像与阶梯式基座的关系。巡游期间请让出队伍抵达的通道，从公共观赏区域观看。"
+      }
+    }
+  },
+  "iglesia-la-victoria": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "15–35",
+    "route": [
+      "Esquina de Quito y 10 de Agosto",
+      "Vista desde el lado del parque",
+      "Puerta de la parroquia La Victoria"
+    ],
+    "text": {
+      "en": {
+        "tip": "An exterior stop fits between other visits in the centre. If attending a service, check with the parish about the day’s worship times.",
+        "detail": "The Discalced Carmelites list and serve the parish. Local historical accounts trace a church on this street back to nineteenth-century maps.",
+        "experience": "Compare the central doorway with the slim towers. Keep the church entrance separate on your map even when visiting the park opposite."
+      },
+      "es": {
+        "tip": "La visita exterior encaja entre otras paradas del centro. Si quieres asistir a una celebración, consulta a la parroquia los horarios del día.",
+        "detail": "Los Carmelitas Descalzos incluyen y atienden esta parroquia. Las reseñas históricas señalan un templo en esta calle en planos del siglo XIX.",
+        "experience": "Compara la puerta central con las torres esbeltas. Usa el punto de la iglesia aunque también visites el parque de enfrente."
+      },
+      "zh": {
+        "tip": "看外观可与市中心其他站点串联。想参加礼拜时，可向堂区查询当天场次。",
+        "detail": "赤足加尔默罗会负责堂区服务。地方历史资料记载，十九世纪的城市地图上已可见这条街的教堂。",
+        "experience": "留意正门与两旁细长塔楼的比例。即使同时逛对面的公园，两处也可以分别导航。"
+      }
+    }
+  },
+  "palacio-de-cristal": {
+    "kind": "civic",
+    "area": "historic",
+    "access": "crystalPalace",
+    "duration": "25–50",
+    "route": [
+      "Acceso sur del Malecón",
+      "Fachada del antiguo mercado",
+      "Ingreso de eventos del Palacio de Cristal"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair an exterior visit with Plaza Olmedo and then head north along the main promenade. Allow more time and check entry arrangements if attending an event.",
+        "detail": "Fundación Malecón 2000 includes the Crystal Palace in its event venues. The early twentieth-century South Market was retained as a riverside landmark and adapted to exhibition use.",
+        "experience": "Notice the exposed iron structure and glass infill. From the surrounding plaza, you can follow the repeated bays along the façade even when the event space is closed."
+      },
+      "es": {
+        "tip": "Combina la visita exterior con la Plaza Olmedo y sigue hacia el norte por el paseo principal. Reserva más tiempo y consulta las condiciones de acceso si vas a una feria.",
+        "detail": "Fundación Malecón 2000 incluye al Palacio de Cristal entre sus recintos de eventos. El antiguo Mercado Sur de principios del siglo XX se conservó como edificio ribereño y se adaptó para exposiciones.",
+        "experience": "Fíjate en el hierro a la vista y los paneles de vidrio. Desde la plaza se aprecia la repetición de los módulos aunque el recinto esté cerrado."
+      },
+      "zh": {
+        "tip": "看完外观可串联奥尔梅多广场，再沿滨河长廊向北走。参加活动时请多留入场时间，提前查看具体安排。",
+        "detail": "马雷孔 2000 基金会将水晶宫列入活动场地。二十世纪初的原南市场保留为滨河地标，并改作展览设施。",
+        "experience": "留意外露的铁骨架和玻璃嵌板。场馆关门时，从广场仍能沿立面观察重复排列的结构单元。"
+      }
+    }
   }
 }

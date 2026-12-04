@@ -354,5 +354,17 @@
   "espacio-muegano-teatro": {
     "src": "/nearby/espacio-muegano-teatro.webp",
     "source": "https://www.larepublica.ec/blog/2018/05/10/inauguran-espacio-muegano-teatro-a-cargo-de-santiago-roldos/"
+  },
+  "monumento-de-la-fe": {
+    "src": "/nearby/monumento-de-la-fe.webp",
+    "source": "https://www.maccconstrucciones.com/cristo-del-consuelo"
+  },
+  "iglesia-la-victoria": {
+    "src": "/nearby/iglesia-la-victoria.webp",
+    "source": "https://viajaquil.wixsite.com/viajaquil/i-victoria-nuestra-senora-de"
+  },
+  "palacio-de-cristal": {
+    "src": "/nearby/palacio-de-cristal.webp",
+    "source": "https://ec.viajandox.com/guayaquil/palacio-de-cristal-A129"
   }
 }

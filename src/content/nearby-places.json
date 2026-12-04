@@ -3397,5 +3397,119 @@
         "answer": "请先看节目单或联系剧场。室内开放通常随公开演出、工作坊或其他活动安排。"
       }
     }
+  },
+  {
+    "slug": "monumento-de-la-fe",
+    "names": {
+      "en": "Monument of Faith",
+      "es": "Monumento de la Fe",
+      "zh": "信仰纪念碑"
+    },
+    "address": "Av. Francisco Paredes Herrera, Cisne II",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/fe-seguridad-marcaron-procesion-cristo-consuelo-guayaquil/",
+    "related": [
+      "santuario-cristo-del-consuelo",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "In the Cisne II neighbourhood of southwest Guayaquil, the Monument of Faith holds the large Christ of Consolation sculpture. It marks the destination of the Good Friday procession that starts at the sanctuary in calle A.",
+        "walk": "Use the Cisne II destination on Avenida Francisco Paredes Herrera. Begin at street level, follow the signed public access, and return the same way after viewing the statue.",
+        "photo": "Take a few steps back on the public forecourt for a vertical frame that includes the sculpture and its base.",
+        "question": "Is the sculpture at the church entrance?",
+        "answer": "The sculpture stands in Cisne II. The sanctuary on Lizardo García and calle A is the starting point of the procession and has its own map pin."
+      },
+      "es": {
+        "history": "En Cisne II, al suroeste de Guayaquil, el Monumento de la Fe sostiene la gran escultura del Cristo del Consuelo. Es el punto de llegada de la procesión del Viernes Santo que parte del santuario en la calle A.",
+        "walk": "Marca Cisne II en la avenida Francisco Paredes Herrera. Empieza a nivel de la calle, sigue el acceso público señalado y regresa por el mismo camino después de ver la escultura.",
+        "photo": "Desde la explanada pública, retrocede unos pasos para incluir la escultura y su base en un encuadre vertical.",
+        "question": "¿La escultura está en la entrada del templo?",
+        "answer": "La escultura está en Cisne II. El santuario de Lizardo García y calle A es el punto de partida de la procesión y tiene su propia ubicación en el mapa."
+      },
+      "zh": {
+        "history": "信仰纪念碑位于瓜亚基尔西南部的西斯内二区，矗立着大型慰藉基督雕像。圣周五巡游从 A 街的慰藉基督圣堂出发，以这里为终点。",
+        "walk": "导航到弗朗西斯科·帕雷德斯·埃雷拉大道的西斯内二区入口。从街面按标识走公共通道，看完雕像后可原路返回。",
+        "photo": "在公共前广场上后退几步，竖拍可把雕像和基座一起纳入画面。",
+        "question": "雕像就在圣堂门口吗？",
+        "answer": "雕像位于西斯内二区。利萨尔多·加西亚街与 A 街交叉口的圣堂是巡游起点，在地图上有独立定位。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-la-victoria",
+    "names": {
+      "en": "Our Lady of Mount Carmel Church – La Victoria",
+      "es": "Iglesia Nuestra Señora del Carmen – La Victoria",
+      "zh": "卡尔梅尔圣母教堂（拉维多利亚）"
+    },
+    "address": "Av. Quito 1362 y 10 de Agosto",
+    "manager": "carmel",
+    "source": "https://viajaquil.wixsite.com/viajaquil/i-victoria-nuestra-senora-de",
+    "related": [
+      "parque-centenario",
+      "mercado-central"
+    ],
+    "text": {
+      "en": {
+        "history": "Facing Parque Victoria on Avenida Quito, this Carmelite parish is known locally as La Victoria. The street frontage and towers provide an architectural stop between the Central Market and Parque Centenario.",
+        "walk": "Start at Avenida Quito and 10 de Agosto. See the front from the public pavement across the avenue, then cross at the pedestrian crossing to reach the parish entrance.",
+        "photo": "Stand at the park-side corner on the pavement, away from traffic, to frame the towers and central doorway.",
+        "question": "Does La Victoria refer to the church or the park?",
+        "answer": "Both use the local name. Search for Nuestra Señora del Carmen – La Victoria and use the Avenida Quito address for the parish door."
+      },
+      "es": {
+        "history": "Frente al parque Victoria, sobre la avenida Quito, esta parroquia carmelita se conoce en Guayaquil como La Victoria. Su frente y sus torres ofrecen una parada arquitectónica entre el Mercado Central y el Parque Centenario.",
+        "walk": "Empieza en Quito y 10 de Agosto. Mira el frente desde la acera de enfrente y cruza por el paso peatonal hacia el ingreso parroquial.",
+        "photo": "Desde la acera del lado del parque, encuadra las torres y la puerta principal sin bajar a la calzada.",
+        "question": "¿La Victoria se refiere a la iglesia o al parque?",
+        "answer": "Ambos comparten el nombre local. Busca Nuestra Señora del Carmen – La Victoria y usa la dirección de avenida Quito si vas al templo."
+      },
+      "zh": {
+        "history": "这座加尔默罗会堂区教堂在基多大道上，正对拉维多利亚公园，当地也称它为拉维多利亚。逛完中央市场或前往百年纪念公园时，可以顺路看看教堂立面和塔楼。",
+        "walk": "从基多大道和八月十日街交叉口开始，先在对面人行道看正立面，再经人行横道到堂区入口。",
+        "photo": "站在公园一侧的人行道街角，把塔楼和中央门洞一起拍下，脚下留在人行道上。",
+        "question": "拉维多利亚指的是教堂还是公园？",
+        "answer": "两处都使用这个地名。前往教堂时搜索卡尔梅尔圣母教堂（拉维多利亚），认准基多大道上的堂区入口。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-de-cristal",
+    "names": {
+      "en": "Crystal Palace – Former South Market",
+      "es": "Palacio de Cristal – Antiguo Mercado Sur",
+      "zh": "水晶宫（原南市场）"
+    },
+    "address": "Av. Malecón Simón Bolívar y Eloy Alfaro, extremo sur del Malecón 2000",
+    "manager": "river",
+    "source": "https://malecon.org.ec/espacios-eventos.php",
+    "related": [
+      "malecon-2000",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "The Crystal Palace is the iron-and-glass former South Market at the southern end of Malecón 2000. Its restored halls now serve as a separate venue for fairs and exhibitions.",
+        "walk": "Enter the southern end of Malecón 2000 near Eloy Alfaro, walk around the outside of the market halls and use the signed event registration entrance if attending a fair.",
+        "photo": "Use a diagonal view from the open plaza to show the repeated iron bays and the glass walls together.",
+        "question": "Can I visit inside on an ordinary day?",
+        "answer": "Plan to view the building from the promenade. For the interior, look for a scheduled fair or exhibition with public admission."
+      },
+      "es": {
+        "history": "El Palacio de Cristal ocupa el antiguo Mercado Sur, un edificio de hierro y vidrio en el extremo sur del Malecón 2000. Sus naves restauradas funcionan como recinto de ferias y exposiciones.",
+        "walk": "Entra al sur del Malecón 2000 cerca de Eloy Alfaro, recorre el exterior de las naves y usa el ingreso de registro señalizado si vas a un evento.",
+        "photo": "Busca una vista en diagonal desde la explanada para reunir los módulos de hierro y los cerramientos de vidrio.",
+        "question": "¿Puedo entrar en un día sin eventos?",
+        "answer": "Puedes ver el edificio desde el paseo. Para conocer el interior, busca una feria o exposición con acceso al público."
+      },
+      "zh": {
+        "history": "水晶宫位于马雷孔 2000 长廊南端，是原南市场留存下来的铁构玻璃建筑。修复后的大厅如今是可单独举办市集和展览的场馆。",
+        "walk": "从靠近埃洛伊·阿尔法罗大道的长廊南入口进入，先绕建筑看外观。如果是来看展，按现场标识到活动登记入口。",
+        "photo": "在开阔广场上斜着取景，把成列的铁构架和玻璃墙面一起拍下来。",
+        "question": "没有活动时能进室内吗？",
+        "answer": "普通到访可在公共步道看外观。想进室内，可以挑一场明确面向公众开放的市集或展览。"
+      }
+    }
   }
 ]

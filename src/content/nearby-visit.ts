@@ -31,6 +31,8 @@ export const areas = {
 
 const access = {
   en: {
+    monumentFe: ["Plan an exterior visit by daylight. For Good Friday, consult the city’s current procession and access notice.", "The published procession information covers the public route. Follow the notice for any access arrangements at the monument."],
+    crystalPalace: ["Walk around the exterior during Malecón opening hours. Interior access follows the schedule of each event.", "There is no charge to view the exterior from the public promenade. Check the organiser’s ticket or registration terms for indoor events."],
     artsLibrary: ["Monday 08:00–17:00, Tuesday–Friday 08:00–18:00, Saturday 09:00–17:00. The El Telégrafo collection and Sala Ría have separate hours.", "General opening hours apply to the public. Consult the library for borrowing and special collection requirements."],
     muegano: ["Opening follows the doors-open time in the event listing.", "Ticket prices and reservation instructions appear on the event announcement."],
     mz14: ["Check the MZ14 programme for exhibition and venue hours. The entrance can vary by event.", "The programme lists admission or registration arrangements for each event."],
@@ -69,6 +71,8 @@ const access = {
     theatre: ["Opening and entry depend on the performance schedule.", "Prices vary by performance and seating. Check the theatre’s programme."],
   },
   es: {
+    monumentFe: ["Planea una visita exterior de día. Para el Viernes Santo, revisa el aviso municipal vigente de recorrido y accesos.", "El aviso de la procesión cubre el recorrido público. Consulta allí las condiciones de acceso al monumento."],
+    crystalPalace: ["Recorre el exterior dentro del horario del Malecón. El acceso interior depende de la programación de cada evento.", "Ver el exterior desde el paseo público es gratuito. Para actividades en el interior, consulta al organizador por entradas o registro."],
     artsLibrary: ["Lunes de 08:00 a 17:00, martes a viernes de 08:00 a 18:00 y sábado de 09:00 a 17:00. El Fondo El Telégrafo y Sala Ría tienen horarios propios.", "El horario general es para el público. Consulta con la biblioteca los requisitos para préstamos y colecciones especiales."],
     muegano: ["El acceso se ajusta a la apertura de puertas de cada actividad.", "Consulta el precio de las entradas y las instrucciones de reserva en el anuncio de la actividad."],
     mz14: ["Consulta la programación de MZ14 para ver los horarios. El ingreso puede variar según la actividad.", "La programación indica cómo ingresar o inscribirse en cada actividad."],
@@ -107,6 +111,8 @@ const access = {
     theatre: ["El acceso depende de la cartelera de cada función.", "El precio varía por espectáculo y localidad. Consulta la cartelera del teatro."],
   },
   zh: {
+    monumentFe: ["外观建议在白天参观。圣周五的路线与通行安排以市政府当年公告为准。", "巡游公告会公布公共路线，纪念碑入口安排可一并查看。"],
+    crystalPalace: ["室外可在滨河长廊开放时段参观，室内按各场活动的日程开放。", "从公共步道看外观免费。室内活动的门票或预约要求请查主办方公告。"],
     artsLibrary: ["周一 08:00–17:00，周二至周五 08:00–18:00，周六 09:00–17:00。《电讯报》馆藏和 Sala Ría 展厅另有时段。", "一般开放时段面向公众。借阅手续和特藏使用条件可向图书馆咨询。"],
     muegano: ["开门时间按各场活动公告安排。", "票价和预约方式请查看该场活动公告。"],
     mz14: ["展览和场馆开放时间请查 MZ14 节目单，入口以各场活动通知为准。", "入场或预约方式见各项活动的节目详情。"],
