@@ -23,6 +23,9 @@ export const placeMap = (place: NearbyPlace) => {
 };
 
 const authorities: Record<string, { name: string; url: string }> = {
+  augustine: { name: "Orden de San Agustín Ecuador", url: "https://agustinos.ec/parroquia-san-agustin-guayaquil/" },
+  sanAlejo: { name: "Parroquia San Alejo · Arquidiócesis de Guayaquil", url: "https://communio.arquidiocesisdeguayaquil.org.ec/info/directorio/" },
+  sanJacinto: { name: "Diócesis de San Jacinto", url: "https://diocesisdesanjacinto.org/directorio-de-sacerdotes/" },
   ingeArts: { name: "Fundación Inge Brückmann – Promotora de Arte y Cultura", url: "https://www.teatrocentrodearte.org/contacto" },
   plazaLagos: { name: "Plaza Lagos Town Center", url: "https://www.plazalagos.com.ec/" },
   parksSambo: { name: "Empresa Pública Municipal de Parques de Samborondón", url: "https://epmpsamborondon.gob.ec/" },

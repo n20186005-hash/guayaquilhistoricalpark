@@ -562,5 +562,53 @@
   "Canchas y juegos": {
     "en": "Courts and play area",
     "zh": "球场与游乐区"
+  },
+  "Esquina de Luis Urdaneta": {
+    "en": "Luis Urdaneta corner",
+    "zh": "路易斯·乌达内塔街角"
+  },
+  "Fachada desde el parque": {
+    "en": "Façade from the park",
+    "zh": "从公园看教堂正面"
+  },
+  "Entrada del templo": {
+    "en": "Church entrance",
+    "zh": "教堂入口"
+  },
+  "Lado del parque Juan Montalvo": {
+    "en": "Juan Montalvo Park side",
+    "zh": "胡安·蒙塔尔沃公园一侧"
+  },
+  "Frente de San Alejo": {
+    "en": "Front of San Alejo",
+    "zh": "圣阿莱霍教堂正面"
+  },
+  "Puertas del templo": {
+    "en": "Church doors",
+    "zh": "教堂门口"
+  },
+  "Acceso por Pedro Menéndez": {
+    "en": "Pedro Menéndez approach",
+    "zh": "佩德罗·梅嫩德斯街入口方向"
+  },
+  "Fachada del santuario": {
+    "en": "Sanctuary façade",
+    "zh": "圣堂正面"
+  },
+  "Puertas principales": {
+    "en": "Main doors",
+    "zh": "正门"
+  },
+  "Acceso a la terminal Durán": {
+    "en": "Durán terminal approach",
+    "zh": "杜兰站外入口"
+  },
+  "Baranda del río": {
+    "en": "River railing",
+    "zh": "河边栏杆"
+  },
+  "Regreso hacia la Aerovía": {
+    "en": "Return toward Aerovía",
+    "zh": "向空中缆车站折返"
   }
 }

@@ -2220,5 +2220,117 @@
         "experience": "纪念牌和翻修后的球场分别体现了公园的纪念与休闲功能。遇到家庭访客或正在进行的比赛时，请给他们留出空间。"
       }
     }
+  },
+  "iglesia-san-agustin": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "augustine",
+    "duration": "20–35",
+    "route": [
+      "Esquina de Luis Urdaneta",
+      "Fachada desde el parque",
+      "Entrada del templo"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a short exterior visit if a service is in progress. For Mass, use the parish’s own schedule.",
+        "detail": "The Augustinian Order administers the parish and traces its earlier temples through several locations in the historic centre.",
+        "experience": "From the park side, compare the scale of the towers with the surrounding streets before walking on to Parque Centenario."
+      },
+      "es": {
+        "tip": "Si hay una celebración, dedica una parada breve al exterior. Para asistir a misa, consulta el horario parroquial.",
+        "detail": "La Orden de San Agustín administra la parroquia y documenta sus antiguas sedes en distintos puntos del centro histórico.",
+        "experience": "Desde el parque compara la escala de los campanarios con las calles vecinas antes de continuar al Parque Centenario."
+      },
+      "zh": {
+        "tip": "遇到礼拜时可先从外面观察建筑。想参加弥撒，请查看堂区公布的场次。",
+        "detail": "奥古斯丁会管理堂区，并记录了早期教堂在历史中心的不同旧址。",
+        "experience": "从公园一侧对照钟楼和周边街道的尺度，再步行前往百年纪念公园。"
+      }
+    }
+  },
+  "iglesia-san-alejo": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "15–30",
+    "route": [
+      "Lado del parque Juan Montalvo",
+      "Frente de San Alejo",
+      "Puertas del templo"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit the church before continuing to the waterfront. If the doors are closed, the park-side view still shows the façade.",
+        "detail": "The Archdiocese of Guayaquil lists San Alejo as a parish. Older accounts describe the original wooden church in the city's southern district.",
+        "experience": "Look for the symmetrical church front and compare it with the dense commercial streets immediately around the park."
+      },
+      "es": {
+        "tip": "Visita la iglesia antes de continuar a la ribera. Si las puertas están cerradas, desde el parque sigues teniendo una buena vista frontal.",
+        "detail": "La Arquidiócesis de Guayaquil incluye a San Alejo en su directorio parroquial. Las reseñas históricas sitúan el templo original de madera en el sector sur de la ciudad.",
+        "experience": "Observa la simetría del frente y compárala con las calles comerciales que rodean el parque."
+      },
+      "zh": {
+        "tip": "可先看教堂再去河岸。遇到堂门关闭时，从公园一侧仍能看见完整立面。",
+        "detail": "瓜亚基尔总教区把圣阿莱霍列为堂区。地方史资料记载，早期的木构教堂建在当时的城南。",
+        "experience": "看一看教堂立面的对称布局，再与公园四周密集的商业街作比较。"
+      }
+    }
+  },
+  "santuario-divino-nino-duran": {
+    "kind": "shrine",
+    "area": "duran",
+    "access": "divino",
+    "duration": "25–45",
+    "route": [
+      "Acceso por Pedro Menéndez",
+      "Fachada del santuario",
+      "Puertas principales"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose a weekday morning for a shorter prayer or architecture stop. If going for worship, confirm the service time on the sanctuary’s page.",
+        "detail": "The Diocese of San Jacinto lists the rector of the co-cathedral. The sanctuary publishes its parish office and Mass schedule.",
+        "experience": "Spend a moment at the front of the building, then look toward the altar from the nave when the parish is admitting visitors."
+      },
+      "es": {
+        "tip": "Para una visita breve de oración o arquitectura, elige una mañana laborable. Si vas a misa, consulta la hora en la página del santuario.",
+        "detail": "La Diócesis de San Jacinto identifica al rector de la concatedral. El santuario publica los horarios de su despacho y de las celebraciones.",
+        "experience": "Dedica un momento al frente del edificio y observa el altar desde la nave cuando la parroquia permita el ingreso."
+      },
+      "zh": {
+        "tip": "想短暂停留、祈祷或看建筑，可选择工作日早晨。专程参加弥撒时，先查圣堂公布的场次。",
+        "detail": "圣哈辛托教区名录列有共主教座堂的负责人。圣堂也公布堂区办公室与礼拜时间。",
+        "experience": "先在入口外观察整座建筑，开放入内时，再从中殿看向祭坛。"
+      }
+    }
+  },
+  "malecon-roberto-gilbert": {
+    "kind": "riverfront",
+    "area": "duran",
+    "access": "gilbert",
+    "duration": "20–45",
+    "route": [
+      "Acceso a la terminal Durán",
+      "Baranda del río",
+      "Regreso hacia la Aerovía"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose daylight and allow time for the return trip. If travelling by cable car, check the last service independently of the walkway.",
+        "detail": "The Prefecture identifies the malecón as a local attraction. For waterfront access notices consult the Municipality of Durán; Aerovía publishes its own service details through the transport authority.",
+        "experience": "Use the promenade for a view across the Guayas from its eastern bank. Watch for the Santay bridge near the terminal without assuming it is part of the walking route."
+      },
+      "es": {
+        "tip": "Haz el paseo de día y reserva tiempo para regresar. Si usas la Aerovía, consulta su última salida por separado.",
+        "detail": "La Prefectura identifica el malecón como un atractivo de Durán. Consulta al Municipio por accesos y a la autoridad de tránsito por el servicio de la Aerovía.",
+        "experience": "Desde el paseo mira el Guayas desde su orilla oriental. Cerca de la terminal se distingue el puente hacia Santay; el recorrido del malecón se mantiene en tierra firme."
+      },
+      "zh": {
+        "tip": "建议白天散步，并留出返程时间。乘缆车往返时，另外查看当天末班车。",
+        "detail": "瓜亚斯省政府将滨河步道列为杜兰景点。步道通行安排可向杜兰市政府查询，空中缆车运营信息由交通机构发布。",
+        "experience": "在这里可从河东岸眺望瓜亚斯河。缆车站附近还可看见通往桑泰岛的桥，滨河散步路线沿东岸折返。"
+      }
+    }
   }
 }

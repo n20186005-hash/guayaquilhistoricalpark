@@ -2901,5 +2901,159 @@
         "answer": "搜索 Parque Los Cuatro Niños de las Malvinas，并加上 Coviem。旧地图有时仍叫它 Parque Coviem。"
       }
     }
+  },
+  {
+    "slug": "iglesia-san-agustin",
+    "names": {
+      "en": "San Agustín Church",
+      "es": "Iglesia de San Agustín",
+      "zh": "圣奥古斯丁教堂"
+    },
+    "address": "Luis Urdaneta y Pedro Moncayo",
+    "manager": "augustine",
+    "source": "https://agustinos.ec/parroquia-san-agustin-guayaquil/",
+    "related": [
+      "parque-centenario",
+      "iglesia-san-francisco"
+    ],
+    "text": {
+      "en": {
+        "history": "At Luis Urdaneta and Pedro Moncayo, the Augustinian church opened in 1926 after earlier buildings were lost to fire. Its reinforced-concrete structure marks a change from Guayaquil’s earlier wooden churches.",
+        "walk": "Begin on the public pavement at the corner, take in the façade, then go to the church door. If it is open between services, step inside quietly and look down the central aisle.",
+        "photo": "From the edge of the neighbouring park, use a wider frame for the bell towers and central entrance.",
+        "question": "What feature connects this building to the rebuilding of central Guayaquil?",
+        "answer": "Look at the solid structure and towers. The Augustinians rebuilt in reinforced concrete at this site after fires destroyed earlier churches."
+      },
+      "es": {
+        "history": "En Luis Urdaneta y Pedro Moncayo, el templo agustino inaugurado en 1926 sustituyó a iglesias anteriores destruidas por incendios. Su estructura de hormigón armado marca un cambio frente a la tradición porteña de templos de madera.",
+        "walk": "Comienza en la acera de la esquina, observa la fachada y sigue a la puerta. Si abre entre celebraciones, entra en silencio y mira por el pasillo central.",
+        "photo": "Desde el borde del parque vecino, usa un encuadre amplio para reunir los campanarios y la entrada central.",
+        "question": "¿Qué detalle conecta el edificio con la reconstrucción del centro?",
+        "answer": "Observa la estructura maciza y las torres. Los agustinos reconstruyeron aquí en hormigón armado después de perder otros templos por incendios."
+      },
+      "zh": {
+        "history": "这座位于路易斯·乌达内塔街与佩德罗·蒙卡约街交会处的奥古斯丁会教堂于 1926 年启用。早期教堂毁于火灾，现建筑采用钢筋混凝土，体现了瓜亚基尔教堂从木构向新材料的转变。",
+        "walk": "从街角人行道开始，先看正立面，再走到教堂入口。若礼拜之间开放，可安静入内，沿中轴望向祭坛。",
+        "photo": "站在相邻公园边缘，用广角把钟楼和正门一起拍下来。",
+        "question": "哪一处细节能看出市中心重建的痕迹？",
+        "answer": "可留意厚实的建筑结构和钟楼。早期教堂毁于火灾后，奥古斯丁会在现址用钢筋混凝土重建。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-san-alejo",
+    "names": {
+      "en": "San Alejo Church",
+      "es": "Iglesia de San Alejo",
+      "zh": "圣阿莱霍教堂"
+    },
+    "address": "Eloy Alfaro y Av. Olmedo",
+    "manager": "sanAlejo",
+    "source": "https://www.eluniverso.com/guayaquil/2020/09/14/nota/7977310/iglesia-san-alejo-parque-montalvo-guayaquil-historia/",
+    "related": [
+      "plaza-olmedo",
+      "mercado-central"
+    ],
+    "text": {
+      "en": {
+        "history": "San Alejo faces Juan Montalvo Park near Guayaquil’s Bahía shopping district. The congregation’s roots go back to an eighteenth-century wooden church founded by the Mercedarians.",
+        "walk": "Start on the Juan Montalvo Park side to see the whole front, cross at the marked crossing and approach the church doors.",
+        "photo": "Use the park-side pavement to frame the central pediment and towers, leaving space for shoppers and churchgoers.",
+        "question": "Can I pair this with a short Malecón walk?",
+        "answer": "Yes. Use Avenida Olmedo to connect the church with Plaza Olmedo at the south end of Malecón 2000."
+      },
+      "es": {
+        "history": "San Alejo da al parque Juan Montalvo, cerca de la zona comercial de la Bahía. Sus orígenes se remontan a un templo de madera del siglo XVIII fundado por los mercedarios.",
+        "walk": "Empieza por el lado del parque Juan Montalvo para ver todo el frente, cruza por el paso señalizado y acércate a las puertas del templo.",
+        "photo": "Desde la acera del parque, encuadra el frontón y las torres y deja paso a compradores y feligreses.",
+        "question": "¿Puedo combinarlo con un paseo corto por el malecón?",
+        "answer": "Sí. Sigue la avenida Olmedo entre el templo y la Plaza Olmedo, en el extremo sur del Malecón 2000."
+      },
+      "zh": {
+        "history": "圣阿莱霍教堂面向胡安·蒙塔尔沃公园，邻近瓜亚基尔巴伊亚商业区。堂区的历史可追溯到十八世纪，由仁慈会修建的木构教堂。",
+        "walk": "先站在胡安·蒙塔尔沃公园一侧看完整立面，经人行横道过街，再走到教堂门口。",
+        "photo": "从公园旁的人行道把中央山花与两侧塔楼一起拍下，并给购物者和来礼拜的人留出通道。",
+        "question": "能顺路去滨河长廊走一段吗？",
+        "answer": "可以沿奥尔梅多大道步行到奥尔梅多广场，从马雷孔 2000 长廊的南端接着走。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-divino-nino-duran",
+    "names": {
+      "en": "Divino Niño Co-Cathedral and Sanctuary",
+      "es": "Concatedral Santuario del Divino Niño",
+      "zh": "杜兰圣婴共主教座堂"
+    },
+    "address": "Calle Pedro Menéndez",
+    "manager": "sanJacinto",
+    "source": "https://sites.google.com/view/concsantuariodivinonino/horarios",
+    "related": [
+      "estacion-duran",
+      "aerovia"
+    ],
+    "city": "Durán",
+    "text": {
+      "en": {
+        "history": "Durán’s Divino Niño sanctuary is a co-cathedral of the Diocese of San Jacinto and the centre of a Christmas procession that draws worshippers from across the area.",
+        "walk": "Arrive on Pedro Menéndez, pause in front of the sanctuary, and use the main doors if open. During a service, follow the parish’s directions on where to sit.",
+        "photo": "Take a wide view from the front approach before or after Mass. During processions keep the entrance and processional route clear.",
+        "question": "How does the 25th affect a visit?",
+        "answer": "The sanctuary posts additional Masses on the 25th of each month. The December 25 procession attracts crowds, so allow extra time and check local access."
+      },
+      "es": {
+        "history": "El Santuario del Divino Niño de Durán es concatedral de la Diócesis de San Jacinto y punto de referencia de una procesión navideña que convoca a fieles de toda la zona.",
+        "walk": "Llega por Pedro Menéndez, detente frente al santuario y entra por las puertas principales si están abiertas. Durante el culto, sigue las indicaciones de la parroquia para sentarte.",
+        "photo": "Toma una vista abierta desde el acceso antes o después de misa. En días de procesión, deja libre el paso de fieles.",
+        "question": "¿Cómo cambia la visita el día 25?",
+        "answer": "El santuario anuncia más misas el 25 de cada mes. La procesión del 25 de diciembre reúne a mucha gente, así que prevé más tiempo y revisa los accesos."
+      },
+      "zh": {
+        "history": "杜兰圣婴圣堂是圣哈辛托教区的共主教座堂。每年圣诞节，当地信众聚集于此参加圣婴巡游。",
+        "walk": "从佩德罗·梅嫩德斯街抵达，在教堂正面稍作停留，开门时由正门入内。礼拜期间按堂区指引就座。",
+        "photo": "弥撒前后可从入口外拍摄正面全景。巡游时请给信众和队伍留出通道。",
+        "question": "每月 25 日到访有什么变化？",
+        "answer": "圣堂每月 25 日会增加弥撒场次。12 月 25 日还有大型巡游，建议多留时间并留意交通安排。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-roberto-gilbert",
+    "names": {
+      "en": "Roberto Gilbert Riverwalk",
+      "es": "Malecón Roberto Gilbert",
+      "zh": "罗伯托·吉尔伯特滨河步道"
+    },
+    "address": "Ciudadela Abel Gilbert 3, junto a la terminal Durán de la Aerovía",
+    "manager": "duran",
+    "source": "https://guayas.gob.ec/cantones-2/duran/",
+    "related": [
+      "aerovia",
+      "estacion-duran"
+    ],
+    "city": "Durán",
+    "text": {
+      "en": {
+        "history": "This Durán riverwalk follows the eastern bank of the Guayas. The cable-car terminal at one end makes the promenade a useful short stop on a cross-river trip.",
+        "walk": "Start beside the Durán Aerovía terminal, take the pedestrian path along the river rail, and turn back wherever the public stretch ends.",
+        "photo": "From the rail, aim across the water or along the line of the promenade. Leave clear space around the station entrance.",
+        "question": "Will the cable car take me straight to the railway station?",
+        "answer": "The Durán cable-car terminal is beside this riverwalk. Use a separate destination for the heritage railway station and check the street connection."
+      },
+      "es": {
+        "history": "Este paseo de Durán sigue la orilla oriental del Guayas. La terminal de la Aerovía en un extremo permite aprovechar el malecón como parada breve al cruzar el río.",
+        "walk": "Empieza junto a la terminal Durán, sigue el paseo de la baranda y regresa donde termine el tramo público habilitado.",
+        "photo": "Desde la baranda, encuadra la otra orilla o la línea del paseo. Deja libre el acceso de la terminal.",
+        "question": "¿La Aerovía me deja en la estación del tren?",
+        "answer": "La terminal de la Aerovía queda junto a este malecón. Marca aparte la estación patrimonial del tren y revisa la conexión por calle."
+      },
+      "zh": {
+        "history": "这条杜兰滨河步道沿瓜亚斯河东岸展开，一端靠近空中缆车杜兰站，适合跨河行程中短暂停留。",
+        "walk": "从空中缆车杜兰站旁出发，沿河边栏杆走，到公共开放路段尽头时折返。",
+        "photo": "可从栏杆旁拍摄对岸水景，或沿步道方向构图，同时给站口留出通行空间。",
+        "question": "乘空中缆车能直接到铁路车站吗？",
+        "answer": "缆车杜兰站就在滨河步道旁。去历史铁路站时请另设目的地，查询两站间的地面接驳。"
+      }
+    }
   }
 ]

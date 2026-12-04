@@ -302,5 +302,21 @@
   "parque-cuatro-ninos-malvinas": {
     "src": "/nearby/parque-cuatro-ninos-malvinas.webp",
     "source": "https://guayaquil.gob.ec/parque-cuatro-ninos-malvinas-reparacion-integral/"
+  },
+  "iglesia-san-agustin": {
+    "src": "/nearby/iglesia-san-agustin.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2020/09/27/nota/7993444/iglesia-san-agustin-historia-guayaquil-catolico-parque/"
+  },
+  "iglesia-san-alejo": {
+    "src": "/nearby/iglesia-san-alejo.webp",
+    "source": "https://viajaquil.wixsite.com/viajaquil/iglesia-san-alejo"
+  },
+  "santuario-divino-nino-duran": {
+    "src": "/nearby/santuario-divino-nino-duran.webp",
+    "source": "https://ec.viajandox.com/duran/santuario-del-divino-nino-jesus-A3835"
+  },
+  "malecon-roberto-gilbert": {
+    "src": "/nearby/malecon-roberto-gilbert.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2020/12/07/nota/8075173/duran-se-piensa-negocios-llegar-aerovia-su-malecon/?outputType=amp"
   }
 }
