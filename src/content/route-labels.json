@@ -402,5 +402,561 @@
   "Paseo del Salado": {
     "en": "Salado waterfront walkway",
     "zh": "萨拉多河口步道"
+  },
+  "Esquina de acceso": {
+    "en": "Street corner",
+    "zh": "入口街角"
+  },
+  "Maqueta": {
+    "en": "Scale model",
+    "zh": "城市模型"
+  },
+  "Placas de bronce": {
+    "en": "Bronze panels",
+    "zh": "铜牌"
+  },
+  "Cruce con avenida Barcelona": {
+    "en": "Avenida Barcelona junction",
+    "zh": "巴塞罗那大道交会处"
+  },
+  "Glorieta": {
+    "en": "Pavilion",
+    "zh": "凉亭"
+  },
+  "Zona de ejercicio": {
+    "en": "Exercise area",
+    "zh": "健身区"
+  },
+  "Noguchi y Capitán Nájera": {
+    "en": "Noguchi and Capitán Nájera",
+    "zh": "诺古奇街与纳赫拉上尉街"
+  },
+  "Jardineras y bancas": {
+    "en": "Planters and benches",
+    "zh": "花池与长椅"
+  },
+  "Juegos infantiles": {
+    "en": "Playground",
+    "zh": "儿童游乐区"
+  },
+  "Pista de trote": {
+    "en": "Jogging track",
+    "zh": "慢跑道"
+  },
+  "Juegos y máquinas": {
+    "en": "Play and exercise area",
+    "zh": "游乐与健身区"
+  },
+  "Acceso de 10 de Agosto": {
+    "en": "10 de Agosto entrance",
+    "zh": "八月十日街入口"
+  },
+  "Pasillos del mercado": {
+    "en": "Market aisles",
+    "zh": "市场通道"
+  },
+  "Confitería y comida": {
+    "en": "Confectionery and food",
+    "zh": "糖果和熟食区"
+  },
+  "Acceso al mercado": {
+    "en": "Market entrance",
+    "zh": "市场入口"
+  },
+  "Frutas y flores": {
+    "en": "Fruit and flowers",
+    "zh": "水果和鲜花区"
+  },
+  "Comida preparada": {
+    "en": "Prepared food",
+    "zh": "熟食区"
+  },
+  "Entrada al centro comunitario": {
+    "en": "Community centre entrance",
+    "zh": "社区中心入口"
+  },
+  "Zonas deportivas": {
+    "en": "Sports facilities",
+    "zh": "运动场地"
+  },
+  "Piscina infantil": {
+    "en": "Children’s pool",
+    "zh": "儿童戏水池"
+  },
+  "Acceso desde La Dorada": {
+    "en": "La Dorada approach",
+    "zh": "拉多拉达通道"
+  },
+  "Fachada de la capilla": {
+    "en": "Chapel frontage",
+    "zh": "圣堂正立面"
+  },
+  "Puerta de la capilla": {
+    "en": "Chapel entrance",
+    "zh": "圣堂入口"
+  },
+  "Redondel de Ciudad Celeste": {
+    "en": "Ciudad Celeste roundabout",
+    "zh": "蔚蓝城环岛"
+  },
+  "Laguna": {
+    "en": "Lagoon",
+    "zh": "人工湖"
+  },
+  "Zona infantil": {
+    "en": "Children’s playground",
+    "zh": "儿童游乐区"
+  },
+  "Entrada del centro de arte": {
+    "en": "Arts centre entrance",
+    "zh": "艺术中心入口"
+  },
+  "Vestíbulo del teatro": {
+    "en": "Theatre foyer",
+    "zh": "剧院门厅"
+  },
+  "Sala indicada en el boleto": {
+    "en": "Hall listed on the ticket",
+    "zh": "门票标注的剧场"
+  },
+  "Sector Jardín": {
+    "en": "Jardín section",
+    "zh": "花园区"
+  },
+  "Paseo del Malecón": {
+    "en": "Malecón promenade",
+    "zh": "滨水步道"
+  },
+  "Sector Isla": {
+    "en": "Isla section",
+    "zh": "岛区"
+  },
+  "Área recreativa pública": {
+    "en": "Public recreation area",
+    "zh": "公共休闲区"
+  },
+  "Borde del manglar": {
+    "en": "Mangrove edge",
+    "zh": "红树林边缘"
+  },
+  "Acceso por calle H": {
+    "en": "Calle H entrance",
+    "zh": "H 街入口"
+  },
+  "Pasillos minoristas de pescado": {
+    "en": "Retail seafood aisles",
+    "zh": "鱼类零售通道"
+  },
+  "Puestos de mariscos": {
+    "en": "Shellfish stalls",
+    "zh": "海鲜摊位"
+  },
+  "Acceso en Coviem": {
+    "en": "Coviem entrance",
+    "zh": "科维耶姆入口"
+  },
+  "Placa conmemorativa": {
+    "en": "Memorial plaque",
+    "zh": "纪念牌"
+  },
+  "Canchas y juegos": {
+    "en": "Courts and play area",
+    "zh": "球场与游乐区"
+  },
+  "Esquina de Luis Urdaneta": {
+    "en": "Luis Urdaneta corner",
+    "zh": "路易斯·乌达内塔街角"
+  },
+  "Fachada desde el parque": {
+    "en": "Façade from the park",
+    "zh": "从公园看教堂正面"
+  },
+  "Entrada del templo": {
+    "en": "Church entrance",
+    "zh": "教堂入口"
+  },
+  "Lado del parque Juan Montalvo": {
+    "en": "Juan Montalvo Park side",
+    "zh": "胡安·蒙塔尔沃公园一侧"
+  },
+  "Frente de San Alejo": {
+    "en": "Front of San Alejo",
+    "zh": "圣阿莱霍教堂正面"
+  },
+  "Puertas del templo": {
+    "en": "Church doors",
+    "zh": "教堂门口"
+  },
+  "Acceso por Pedro Menéndez": {
+    "en": "Pedro Menéndez approach",
+    "zh": "佩德罗·梅嫩德斯街入口方向"
+  },
+  "Fachada del santuario": {
+    "en": "Sanctuary façade",
+    "zh": "圣堂正面"
+  },
+  "Puertas principales": {
+    "en": "Main doors",
+    "zh": "正门"
+  },
+  "Acceso a la terminal Durán": {
+    "en": "Durán terminal approach",
+    "zh": "杜兰站外入口"
+  },
+  "Baranda del río": {
+    "en": "River railing",
+    "zh": "河边栏杆"
+  },
+  "Regreso hacia la Aerovía": {
+    "en": "Return toward Aerovía",
+    "zh": "向空中缆车站折返"
+  },
+  "Acceso al Parque Forestal": {
+    "en": "Parque Forestal approach",
+    "zh": "森林公园方向入口"
+  },
+  "Explanada del teatro": {
+    "en": "Theatre forecourt",
+    "zh": "剧院前广场"
+  },
+  "Entrada señalizada": {
+    "en": "Signed theatre entrance",
+    "zh": "有标识的剧院入口"
+  },
+  "Acera de Eloy Alfaro": {
+    "en": "Eloy Alfaro pavement",
+    "zh": "埃洛伊·阿尔法罗大道人行道"
+  },
+  "Fachada junto a Manabí": {
+    "en": "Façade near Manabí",
+    "zh": "马纳维街旁正立面"
+  },
+  "Lateral de la nave": {
+    "en": "Side of the nave",
+    "zh": "中殿侧面"
+  },
+  "Esquina de Chile y Portete": {
+    "en": "Chile and Portete corner",
+    "zh": "智利街与波尔特特街交叉口"
+  },
+  "Lado de Chimborazo": {
+    "en": "Chimborazo side",
+    "zh": "钦博拉索街一侧"
+  },
+  "Borde de General Gómez": {
+    "en": "General Gómez edge",
+    "zh": "戈麦斯将军街一侧"
+  },
+  "Esquina de 9 de Octubre": {
+    "en": "9 de Octubre corner",
+    "zh": "十月九日大道街角"
+  },
+  "Entrada de MZ14": {
+    "en": "MZ14 entrance",
+    "zh": "MZ14 入口"
+  },
+  "Sala indicada para la actividad": {
+    "en": "Room listed for the event",
+    "zh": "活动指定场地"
+  },
+  "Esquina de Imbabura": {
+    "en": "Imbabura corner",
+    "zh": "因巴布拉街角"
+  },
+  "Espacio abierto para funciones": {
+    "en": "Open performance area",
+    "zh": "露天表演区"
+  },
+  "Lado de Tomás Martínez": {
+    "en": "Tomás Martínez side",
+    "zh": "托马斯·马丁内斯街一侧"
+  },
+  "Entrada por Octava y Venezuela": {
+    "en": "Octava and Venezuela entrance",
+    "zh": "第八街与委内瑞拉街入口"
+  },
+  "Zona acuática": {
+    "en": "Aquatic zone",
+    "zh": "戏水区"
+  },
+  "Esquina de Pichincha y Aguirre": {
+    "en": "Pichincha and Aguirre corner",
+    "zh": "皮钦查街与阿吉雷街交叉口"
+  },
+  "Acceso de la biblioteca": {
+    "en": "Library entrance",
+    "zh": "图书馆入口"
+  },
+  "Zona de lectura": {
+    "en": "Reading area",
+    "zh": "阅览区"
+  },
+  "Esquina de Lizardo García y calle A": {
+    "en": "Corner of Lizardo García and Calle A",
+    "zh": "利萨尔多·加西亚街与 A 街交叉口"
+  },
+  "Frente del santuario": {
+    "en": "Sanctuary frontage",
+    "zh": "圣堂正面"
+  },
+  "Escalinata del santuario": {
+    "en": "Sanctuary steps",
+    "zh": "圣堂台阶"
+  },
+  "Acceso desde Tomás Martínez": {
+    "en": "Tomás Martínez approach",
+    "zh": "托马斯·马丁内斯街方向入口"
+  },
+  "Callejón Magallanes": {
+    "en": "Callejón Magallanes",
+    "zh": "麦哲伦小巷"
+  },
+  "Puerta del Teatro Muégano": {
+    "en": "Muégano theatre door",
+    "zh": "穆埃加诺剧场门口"
+  },
+  "Acceso desde Francisco Paredes Herrera": {
+    "en": "Francisco Paredes Herrera approach",
+    "zh": "帕雷德斯·埃雷拉大道方向入口"
+  },
+  "Explanada pública del monumento": {
+    "en": "Public monument forecourt",
+    "zh": "纪念碑公共前广场"
+  },
+  "Escultura y base": {
+    "en": "Sculpture and base",
+    "zh": "雕像与基座"
+  },
+  "Esquina de Quito y 10 de Agosto": {
+    "en": "Avenida Quito and 10 de Agosto corner",
+    "zh": "基多大道与八月十日街交叉口"
+  },
+  "Vista desde el lado del parque": {
+    "en": "Park-side façade view",
+    "zh": "从公园一侧看正立面"
+  },
+  "Puerta de la parroquia La Victoria": {
+    "en": "La Victoria parish door",
+    "zh": "堂区入口"
+  },
+  "Acceso sur del Malecón": {
+    "en": "Southern Malecón entrance",
+    "zh": "滨河长廊南入口"
+  },
+  "Fachada del antiguo mercado": {
+    "en": "Former market façade",
+    "zh": "原南市场外立面"
+  },
+  "Ingreso de eventos del Palacio de Cristal": {
+    "en": "Crystal Palace event entry",
+    "zh": "水晶宫活动入口"
+  },
+  "Olmedo": {
+    "en": "Olmedo Square",
+    "zh": "奥尔梅多广场"
+  },
+  "Torre Morisca": {
+    "en": "Moorish Clock Tower",
+    "zh": "摩尔式钟楼"
+  },
+  "La Rotonda": {
+    "en": "La Rotonda Monument",
+    "zh": "拉罗通达纪念碑"
+  },
+  "Av. 9 de Octubre": {
+    "en": "9 de Octubre Avenue",
+    "zh": "十月九日大道"
+  },
+  "Calle Aguirre": {
+    "en": "Aguirre Street",
+    "zh": "阿吉雷街"
+  },
+  "Sector Junín": {
+    "en": "Junín section",
+    "zh": "胡宁路段"
+  },
+  "Av. Olmedo": {
+    "en": "Olmedo Avenue",
+    "zh": "奥尔梅多大道"
+  },
+  "Malecón y Loja": {
+    "en": "Malecón and Loja",
+    "zh": "滨河大道与洛哈街交会处"
+  },
+  "Calle Loja": {
+    "en": "Loja Street",
+    "zh": "洛哈街"
+  },
+  "Plaza Colón": {
+    "en": "Colón Square",
+    "zh": "科隆广场"
+  },
+  "Numa Pompilio Llona": {
+    "en": "Numa Pompilio Llona Street",
+    "zh": "努马·蓬皮利奥·约纳街"
+  },
+  "Puerto Santa Ana": {
+    "en": "Puerto Santa Ana waterfront",
+    "zh": "圣安娜港滨水区"
+  },
+  "Vicente Rocafuerte": {
+    "en": "Vicente Rocafuerte Street",
+    "zh": "比森特·罗卡富埃尔特街"
+  },
+  "Astillero 1": {
+    "en": "Astillero 1 building",
+    "zh": "阿斯蒂列罗 1 号楼"
+  },
+  "Panamá e Imbabura": {
+    "en": "Panamá and Imbabura junction",
+    "zh": "巴拿马街与因巴布拉街交会处"
+  },
+  "Calle Panamá": {
+    "en": "Panamá Street",
+    "zh": "巴拿马街"
+  },
+  "Calle Chile": {
+    "en": "Chile Street",
+    "zh": "智利街"
+  },
+  "Parque Seminario": {
+    "en": "Seminario Park",
+    "zh": "塞米纳里奥公园"
+  },
+  "Clemente Ballén": {
+    "en": "Clemente Ballén Street",
+    "zh": "克莱门特·巴连街"
+  },
+  "Calle Pichincha": {
+    "en": "Pichincha Street",
+    "zh": "皮钦查街"
+  },
+  "Pasaje Arosemena": {
+    "en": "Arosemena Passage",
+    "zh": "阿罗塞梅纳通道"
+  },
+  "Calle 10 de Agosto": {
+    "en": "10 de Agosto Street",
+    "zh": "八月十日街"
+  },
+  "Plaza de la Administración": {
+    "en": "Administration Square",
+    "zh": "行政广场"
+  },
+  "Sucre y Pedro Carbo": {
+    "en": "Sucre and Pedro Carbo junction",
+    "zh": "苏克雷街与佩德罗·卡尔沃街交会处"
+  },
+  "Pichincha 500": {
+    "en": "500 Pichincha Street",
+    "zh": "皮钦查街 500 号"
+  },
+  "Av. 9 de Octubre y Carchi": {
+    "en": "9 de Octubre Avenue and Carchi Street",
+    "zh": "十月九日大道与卡尔奇街交会处"
+  },
+  "Villa Rosa Herlinda": {
+    "en": "Villa Rosa Herlinda mansion",
+    "zh": "罗莎·埃尔琳达别墅"
+  },
+  "Puente 5 de Junio": {
+    "en": "5 de Junio Bridge",
+    "zh": "六月五日桥"
+  },
+  "Carlos Julio Arosemena": {
+    "en": "Carlos Julio Arosemena Avenue",
+    "zh": "卡洛斯·胡利奥·阿罗塞梅纳大道"
+  },
+  "Plaza Guayarte": {
+    "en": "Guayarte Square",
+    "zh": "瓜亚尔特广场"
+  },
+  "Av. Quito y El Oro": {
+    "en": "Quito Avenue and El Oro Street",
+    "zh": "基多大道与埃尔奥罗街交会处"
+  },
+  "Teatro Centro Cívico": {
+    "en": "Civic Centre Theatre",
+    "zh": "市民中心剧院"
+  },
+  "Av. Paseo del Parque": {
+    "en": "Paseo del Parque Avenue",
+    "zh": "公园大道"
+  },
+  "Vía a Samborondón": {
+    "en": "Vía a Samborondón road",
+    "zh": "桑博龙东公路"
+  },
+  "Calixto Romero": {
+    "en": "Calixto Romero Street",
+    "zh": "卡利克斯托·罗梅罗街"
+  },
+  "Parque Calixto Romero": {
+    "en": "Calixto Romero Park",
+    "zh": "卡利克斯托·罗梅罗公园"
+  },
+  "Pedro Carbo": {
+    "en": "Pedro Carbo Street",
+    "zh": "佩德罗·卡尔沃街"
+  },
+  "Plaza San Francisco": {
+    "en": "San Francisco Square",
+    "zh": "圣弗朗西斯科广场"
+  },
+  "Julián Coronel": {
+    "en": "Julián Coronel Avenue",
+    "zh": "胡利安·科罗内尔大道"
+  },
+  "Sector Julián Coronel": {
+    "en": "Julián Coronel area",
+    "zh": "胡利安·科罗内尔片区"
+  },
+  "Av. Barcelona": {
+    "en": "Barcelona Avenue",
+    "zh": "巴塞罗那大道"
+  },
+  "Av. Quito": {
+    "en": "Quito Avenue",
+    "zh": "基多大道"
+  },
+  "Av. de las Américas": {
+    "en": "Las Américas Avenue",
+    "zh": "美洲大道"
+  },
+  "Durán": {
+    "en": "Durán terminal",
+    "zh": "杜兰终点站"
+  },
+  "Av. Samuel Cisneros": {
+    "en": "Samuel Cisneros Avenue",
+    "zh": "萨穆埃尔·西斯内罗斯大道"
+  },
+  "Malecón y Aguirre": {
+    "en": "Malecón and Aguirre junction",
+    "zh": "滨河大道与阿吉雷街交会处"
+  },
+  "República de Guayaquil y Pedro Carbo": {
+    "en": "República de Guayaquil and Pedro Carbo junction",
+    "zh": "瓜亚基尔共和国街与佩德罗·卡尔沃街交会处"
+  },
+  "Casa de la Cultura": {
+    "en": "House of Culture",
+    "zh": "文化之家"
+  },
+  "Eloy Alfaro y Cañar": {
+    "en": "Eloy Alfaro and Cañar junction",
+    "zh": "埃洛伊·阿尔法罗大道与卡尼亚尔街交会处"
+  },
+  "Complejo Jambelí": {
+    "en": "Jambelí Naval Complex",
+    "zh": "汉贝利海军综合区"
+  },
+  "José Santiago Castillo": {
+    "en": "José Santiago Castillo Street",
+    "zh": "何塞·圣地亚哥·卡斯蒂略街"
+  },
+  "Plaza Baquerizo": {
+    "en": "Baquerizo Square",
+    "zh": "巴克里索广场"
   }
 }

@@ -246,5 +246,125 @@
   "jardin-botanico": {
     "src": "/nearby/jardin-botanico.webp",
     "source": "https://repositorio.ecotec.edu.ec/server/api/core/bitstreams/bec7079d-097a-400e-bdf4-b8f385399249/content#page=47"
+  },
+  "parque-jerusalen": {
+    "src": "/nearby/parque-jerusalen.webp",
+    "source": "https://www.consuladodeisrael.com/israel-en-guayaquil/se-inagura-el-primer-parque-interactivo-de-guayaquil/"
+  },
+  "parque-bellavista": {
+    "src": "/nearby/parque-bellavista.webp",
+    "source": "https://guayaquil.gob.ec/parque-bellavista-recibe-intervencion-integral-municipio-guayaquil/"
+  },
+  "parque-chile": {
+    "src": "/nearby/parque-chile.webp",
+    "source": "https://guayaquil.gob.ec/jornada-aseo-mejora-areas-recreativas-parque-chile/"
+  },
+  "parque-central-los-ceibos": {
+    "src": "/nearby/parque-central-los-ceibos.webp",
+    "source": "https://guayaquil.gob.ec/direccion-ambiente-preservacion-areas-verdes-dio-mantenimiento-parque-ceibos/"
+  },
+  "mercado-central": {
+    "src": "/nearby/mercado-central.webp",
+    "source": "https://guayaquil.gob.ec/edificio-patrimonial-mercado-central-cumple-anos-existencia/"
+  },
+  "mercado-sauces-9": {
+    "src": "/nearby/mercado-sauces-9.webp",
+    "source": "https://guayaquil.gob.ec/limpieza-permanente-mercado-sauces-9-fortalece-confianza-ciudadana/"
+  },
+  "polifuncional-viernes-santo": {
+    "src": "/nearby/polifuncional-viernes-santo.webp",
+    "source": "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/"
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "src": "/nearby/santuario-schoenstatt-ciudad-celeste.webp",
+    "source": "https://schoenstatt.ec/santuarios"
+  },
+  "parque-bicentenario-samborondon": {
+    "src": "/nearby/parque-bicentenario-samborondon.webp",
+    "source": "https://www.eluniverso.com/guayaquil/comunidad/asi-es-el-parque-bicentenario-de-samborondon-este-el-horario-y-areas-que-dispone-nota/"
+  },
+  "teatro-centro-de-arte": {
+    "src": "/nearby/teatro-centro-de-arte.webp",
+    "source": "https://www.teatrocentrodearte.org/teatrocentrodearte"
+  },
+  "plaza-lagos": {
+    "src": "/nearby/plaza-lagos.webp",
+    "source": "https://www.clave.com.ec/plaza-lagos-guayaquils-hot-spot/"
+  },
+  "puerto-hondo": {
+    "src": "/nearby/puerto-hondo.webp",
+    "source": "https://www.expreso.ec/guayaquil/guayaquil-puerto-hondo-perla-desperdiciada-230920.html"
+  },
+  "mercado-caraguay": {
+    "src": "/nearby/mercado-caraguay.webp",
+    "source": "https://www.expreso.ec/guayaquil/caraguay-historia-alla-mariscos-143677.html"
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "src": "/nearby/parque-cuatro-ninos-malvinas.webp",
+    "source": "https://guayaquil.gob.ec/parque-cuatro-ninos-malvinas-reparacion-integral/"
+  },
+  "iglesia-san-agustin": {
+    "src": "/nearby/iglesia-san-agustin.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2020/09/27/nota/7993444/iglesia-san-agustin-historia-guayaquil-catolico-parque/"
+  },
+  "iglesia-san-alejo": {
+    "src": "/nearby/iglesia-san-alejo.webp",
+    "source": "https://viajaquil.wixsite.com/viajaquil/iglesia-san-alejo"
+  },
+  "santuario-divino-nino-duran": {
+    "src": "/nearby/santuario-divino-nino-duran.webp",
+    "source": "https://ec.viajandox.com/duran/santuario-del-divino-nino-jesus-A3835"
+  },
+  "malecon-roberto-gilbert": {
+    "src": "/nearby/malecon-roberto-gilbert.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2020/12/07/nota/8075173/duran-se-piensa-negocios-llegar-aerovia-su-malecon/?outputType=amp"
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "src": "/nearby/teatro-centro-civico-eloy-alfaro.webp",
+    "source": "https://blog.espol.edu.ec/kslopez/el-teatro-centro-civico/"
+  },
+  "iglesia-san-jose": {
+    "src": "/nearby/iglesia-san-jose.webp",
+    "source": "https://www.flickr.com/photos/davidstanleytravel/52851570839"
+  },
+  "parque-espana": {
+    "src": "/nearby/parque-espana.webp",
+    "source": "https://www.expreso.ec/guayaquil/aquiles-alvarez-anuncia-que-se-retiraran-las-rejas-del-parque-espana-257915.html"
+  },
+  "centro-cultural-mz14": {
+    "src": "/nearby/centro-cultural-mz14.webp",
+    "source": "https://www.eluniverso.com/entretenimiento/cultura/en-guayaquil-se-realiza-el-primer-mercado-de-las-artes-un-encuentro-de-networking-nota/"
+  },
+  "plaza-de-los-teatros": {
+    "src": "/nearby/plaza-de-los-teatros.webp",
+    "source": "https://lanotaenlinea.com/intensa-actividad-cultural-en-guayaquil/"
+  },
+  "polifuncional-puerto-lisa": {
+    "src": "/nearby/polifuncional-puerto-lisa.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2018/05/22/nota/6771773/parque-acuatico-cerrado-21-dias/"
+  },
+  "biblioteca-de-las-artes": {
+    "src": "/nearby/biblioteca-de-las-artes.webp",
+    "source": "https://www.eluniverso.com/larevista/2019/07/28/nota/7442502/oda-moderno-arquitectura-moderna-guayaquil/"
+  },
+  "santuario-cristo-del-consuelo": {
+    "src": "/nearby/santuario-cristo-del-consuelo.webp",
+    "source": "https://wikimapia.org/14292319/Iglesia-Cristo-Del-Consuelo"
+  },
+  "espacio-muegano-teatro": {
+    "src": "/nearby/espacio-muegano-teatro.webp",
+    "source": "https://www.larepublica.ec/blog/2018/05/10/inauguran-espacio-muegano-teatro-a-cargo-de-santiago-roldos/"
+  },
+  "monumento-de-la-fe": {
+    "src": "/nearby/monumento-de-la-fe.webp",
+    "source": "https://www.maccconstrucciones.com/cristo-del-consuelo"
+  },
+  "iglesia-la-victoria": {
+    "src": "/nearby/iglesia-la-victoria.webp",
+    "source": "https://viajaquil.wixsite.com/viajaquil/i-victoria-nuestra-senora-de"
+  },
+  "palacio-de-cristal": {
+    "src": "/nearby/palacio-de-cristal.webp",
+    "source": "https://ec.viajandox.com/guayaquil/palacio-de-cristal-A129"
   }
 }

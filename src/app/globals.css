@@ -1308,3 +1308,24 @@ body {
     opacity: 1;
   }
 }
+
+
+.attraction-hero-hours {
+  max-width: 38rem;
+  width: fit-content;
+  padding: .6rem .85rem;
+  margin-top: .85rem;
+  color: #fff8eb;
+  background: rgba(14, 35, 29, .82);
+  text-align: start;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.attraction-hero-hours dt {
+  font-weight: 700;
+}
+
+.attraction-hero-hours dd {
+  margin: 0;
+}

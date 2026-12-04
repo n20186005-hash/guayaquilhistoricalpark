@@ -1,0 +1,512 @@
+{
+  "parque-jerusalen": {
+    "en": {
+      "management": "The City of Guayaquil maintains this Urdesa park. Its model and bronze panels tell the story of Jerusalem at street level.",
+      "question": "Which corner should I use for a quick visit?",
+      "answer": "Start at Víctor Emilio Estrada and Circunvalación Norte so you can reach the model before circling the monument."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil mantiene este parque de Urdesa. La maqueta y las placas de bronce cuentan la historia de Jerusalén a pie de calle.",
+      "question": "¿Por qué esquina conviene llegar para una visita breve?",
+      "answer": "Empieza en Víctor Emilio Estrada y Circunvalación Norte para llegar a la maqueta antes de rodear el monumento."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府负责这处乌尔德萨街区公园的维护。步道旁的城市模型和铜牌讲述耶路撒冷的历史。",
+      "question": "短暂停留从哪个路口进？",
+      "answer": "从维克托·埃米利奥·埃斯特拉达大道与北环路交会处进入，先看模型再绕纪念碑。"
+    }
+  },
+  "parque-bellavista": {
+    "en": {
+      "management": "The City of Guayaquil’s green-spaces team maintains the park’s pavilion and recreation areas. The avenue junction helps identify the right park in Bellavista.",
+      "question": "Where can the group regroup after playing?",
+      "answer": "Use the pavilion as a landmark before walking back to Avenida Barcelona."
+    },
+    "es": {
+      "management": "La dirección municipal de áreas verdes mantiene la glorieta y las zonas recreativas. El cruce de las avenidas permite localizar este parque de Bellavista.",
+      "question": "¿Dónde podemos reunirnos después de jugar?",
+      "answer": "Usa la glorieta como referencia antes de volver hacia la avenida Barcelona."
+    },
+    "zh": {
+      "management": "瓜亚基尔市绿化部门维护园内凉亭和休闲设施。两条大道的交会处是辨认这座贝亚维斯塔公园的地标。",
+      "question": "同行的人在哪里会合方便？",
+      "answer": "以凉亭为会合点，再一起走回巴塞罗那大道。"
+    }
+  },
+  "parque-chile": {
+    "en": {
+      "management": "The City of Guayaquil takes care of this public park. Its planted edges and play area serve the neighbourhood around Noguchi and Capitán Nájera.",
+      "question": "Which name should I give the taxi driver?",
+      "answer": "Say Parque Chile at Capitán Nájera and Noguchi. Parque España is a different stop."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil mantiene este parque público. Sus jardineras y juegos sirven al barrio de Noguchi y Capitán Nájera.",
+      "question": "¿Qué nombre le doy al taxista?",
+      "answer": "Indica Parque Chile, en Capitán Nájera y Noguchi. El Parque España queda en otro punto."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府负责这座公共公园的维护。园内花池和儿童区服务诺古奇街与纳赫拉上尉街一带的社区。",
+      "question": "乘出租车时怎样报位置？",
+      "answer": "报智利公园和纳赫拉上尉街、诺古奇街的交叉口。西班牙公园在另一处。"
+    }
+  },
+  "parque-central-los-ceibos": {
+    "en": {
+      "management": "The City of Guayaquil maintains the trees, jogging track and recreation equipment in this neighbourhood park. The track gives first-time visitors a simple way to get their bearings.",
+      "question": "How do I keep the jogging track clear when taking photos?",
+      "answer": "Step off the track at the bend before framing the curve and trees."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil mantiene el arbolado, la pista de trote y el equipamiento recreativo de este parque barrial. La pista ayuda a orientarse al entrar.",
+      "question": "¿Cómo hago fotos sin estorbar en la pista?",
+      "answer": "Sal de la pista en la curva antes de encuadrarla con los árboles."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府维护这座社区公园的树木、慢跑道和休闲器材。刚入园时，可以顺着跑道判断各区位置。",
+      "question": "怎么拍跑道而不妨碍跑步的人？",
+      "answer": "在弯道处退到跑道外，再把弧线和树木一起拍下。"
+    }
+  },
+  "mercado-central": {
+    "en": {
+      "management": "Guayaquil’s municipality maintains the historic market building. Each stall sets its own prices, including the confectionery and prepared-food stands.",
+      "question": "Is this the market to buy woven hats?",
+      "answer": "The Central Market is most useful for everyday shopping and food. For souvenirs, use the separate Mercado Artesanal listing."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil mantiene el edificio patrimonial. Cada puesto fija sus precios, incluidos los de confitería y comida preparada.",
+      "question": "¿Es el mercado para comprar sombreros tejidos?",
+      "answer": "El Mercado Central sirve sobre todo para compras diarias y comida. Para recuerdos, busca la ficha del Mercado Artesanal."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府维护这栋历史市场建筑，糖果和熟食等商品由各摊主定价。",
+      "question": "想买编织帽，要来这里吗？",
+      "answer": "中央市场以日常采购和食品为主。买纪念品可以另找手工艺市场。"
+    }
+  },
+  "mercado-sauces-9": {
+    "en": {
+      "management": "Guayaquil’s municipal markets department oversees the Sauces 9 market. The fruit, flower and cooked-food aisles provide different stops within the same building.",
+      "question": "Where should friends arriving separately meet?",
+      "answer": "Send the market pin and agree on one entrance. The market has multiple access points."
+    },
+    "es": {
+      "management": "La dirección municipal de mercados se encarga del mercado de Sauces 9. Frutas, flores y comida preparada ocupan distintos pasillos del mismo edificio.",
+      "question": "¿Dónde quedamos si llegamos por separado?",
+      "answer": "Comparte el punto del mercado y fija una entrada concreta. Hay varios accesos."
+    },
+    "zh": {
+      "management": "瓜亚基尔市市场主管部门负责绍塞斯九区市政市场。水果、鲜花和熟食分别分布在同一市场的不同通道。",
+      "question": "同行人分头过来，在哪里见面？",
+      "answer": "先共享市场定位，再约定具体哪个入口。市场有多处出入口。"
+    }
+  },
+  "polifuncional-viernes-santo": {
+    "en": {
+      "management": "DASE EP runs the community centre’s activities. The pool timetable and the workshops serve different visitors, so choose the activity before travelling to Guasmo Oeste.",
+      "question": "Can I make a visit without booking a class?",
+      "answer": "Ask DASE about the recreation areas for your day. The workshop registration applies separately."
+    },
+    "es": {
+      "management": "DASE EP organiza las actividades del centro comunitario. La piscina y los talleres tienen condiciones distintas, así que elige la actividad antes de ir a Guasmo Oeste.",
+      "question": "¿Puedo ir sin inscribirme en un taller?",
+      "answer": "Pregunta a DASE por las áreas recreativas para tu fecha. Los talleres tienen su propia inscripción."
+    },
+    "zh": {
+      "management": "市属 DASE EP 负责社区中心的活动安排。戏水和工作坊各有使用条件，前往西瓜斯莫前可先选好活动。",
+      "question": "不报名工作坊也可以去吗？",
+      "answer": "如果只是去休闲区，可向 DASE 查询当天安排。工作坊另行报名。"
+    }
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "en": {
+      "management": "Schoenstatt Ecuador publishes the shrine’s worship calendar and pastoral contact. The La Dorada chapel is an active place of worship within Ciudad Celeste.",
+      "question": "Can I use the same pin as Bicentennial Park?",
+      "answer": "No. Use La Dorada for the shrine and the first roundabout at Ciudad Celeste for the park."
+    },
+    "es": {
+      "management": "Schoenstatt Ecuador publica el calendario de culto y el contacto pastoral. La capilla de La Dorada es un lugar de culto activo dentro de Ciudad Celeste.",
+      "question": "¿Puedo usar la ubicación del parque Bicentenario?",
+      "answer": "Para el santuario, marca La Dorada. Para el parque, usa el primer redondel de Ciudad Celeste."
+    },
+    "zh": {
+      "management": "厄瓜多尔圣雄斯塔特机构公布圣堂礼拜日程和牧灵联络方式。拉多拉达片区的这座小圣堂至今用于礼拜。",
+      "question": "能用二百周年公园的定位吗？",
+      "answer": "去圣堂请定位拉多拉达，去公园则定位蔚蓝城的第一个环岛。"
+    }
+  },
+  "parque-bicentenario-samborondon": {
+    "en": {
+      "management": "Samborondón’s municipal parks company manages this park near Ciudad Celeste. The lagoon and play area make it an outdoor stop separate from the Historical Park.",
+      "question": "How do I identify the turn after leaving Vía a Samborondón?",
+      "answer": "Use Avenida León Febres Cordero and turn left at the first Ciudad Celeste roundabout."
+    },
+    "es": {
+      "management": "La empresa municipal de parques de Samborondón administra este parque junto a Ciudad Celeste. Su laguna y sus juegos permiten una salida distinta del Parque Histórico.",
+      "question": "¿Dónde giro al salir de la vía a Samborondón?",
+      "answer": "Toma la avenida León Febres Cordero y gira a la izquierda en el primer redondel de Ciudad Celeste."
+    },
+    "zh": {
+      "management": "桑博龙东市政公园公共企业管理这座位于蔚蓝城入口附近的公园。人工湖和儿童区可单独安排为一站。",
+      "question": "从桑博龙东大道出来后在哪里转弯？",
+      "answer": "进入莱昂·费夫雷斯·科尔德罗大道，在蔚蓝城第一个环岛左转。"
+    }
+  },
+  "teatro-centro-de-arte": {
+    "en": {
+      "management": "Fundación Inge Brückmann manages the arts centre and its cultural and teaching programme. Check which of the two performance spaces appears on your ticket.",
+      "question": "Which details should I check before booking a ride?",
+      "answer": "Match the theatre name, the km 4.5 address and the hall shown on the ticket."
+    },
+    "es": {
+      "management": "La Fundación Inge Brückmann gestiona el centro y su programación cultural y formativa. Comprueba cuál de sus dos salas figura en tu entrada.",
+      "question": "¿Qué compruebo antes de pedir un vehículo?",
+      "answer": "Verifica el nombre del teatro, la dirección del km 4,5 y la sala impresa en la entrada."
+    },
+    "zh": {
+      "management": "英格·布吕克曼基金会负责艺术中心及其文化与教学活动。进场前可先确认票面标注的是哪一个剧场。",
+      "question": "叫车前该核对哪些信息？",
+      "answer": "核对剧院全名、公路 4.5 公里处的地址和票面所列剧场。"
+    }
+  },
+  "plaza-lagos": {
+    "en": {
+      "management": "Plaza Lagos Town Center runs the complex and publishes its directory. The Jardín, Malecón and Isla sections let visitors tell the shops and waterfront apart.",
+      "question": "Where should I set a meeting point before dinner?",
+      "answer": "Give the restaurant name and its section from the directory. That is more precise than the main road entrance."
+    },
+    "es": {
+      "management": "Plaza Lagos Town Center gestiona el complejo y publica su directorio. Jardín, Malecón e Isla ayudan a distinguir los locales del paseo junto al agua.",
+      "question": "¿Dónde conviene quedar antes de cenar?",
+      "answer": "Comparte el restaurante y su sector según el directorio. Así se evita usar una entrada general para todos los locales."
+    },
+    "zh": {
+      "management": "拉戈斯广场运营方负责场地并公布商家目录。花园区、滨水区和岛区为访客辨认店铺和水岸提供了区名。",
+      "question": "约晚餐时怎么报会合点？",
+      "answer": "把餐厅名和目录中的分区一起发给同行人，比只报公路主入口更方便找。"
+    }
+  },
+  "puerto-hondo": {
+    "en": {
+      "management": "The City of Guayaquil maintains public recreation facilities at Puerto Hondo and supports mangrove conservation there. Boat and kayak arrangements depend on the local provider.",
+      "question": "Can I keep this visit entirely on land?",
+      "answer": "Yes. Start at the recreation area and walk to the estuary edge before returning by the same approach."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil mantiene instalaciones recreativas públicas e impulsa la conservación del manglar. Los paseos en bote o kayak dependen de sus operadores.",
+      "question": "¿Se puede hacer toda la visita en tierra?",
+      "answer": "Sí. Ve del área recreativa al borde del estero y vuelve por el mismo acceso."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府维护洪多港公共游憩设施，并开展红树林保护活动。游船和皮划艇按当地服务方的安排运营。",
+      "question": "全程只在陆地上走可以吗？",
+      "answer": "可以从公共游憩区步行到河口边，再沿原路返回。"
+    }
+  },
+  "mercado-caraguay": {
+    "en": {
+      "management": "Guayaquil’s municipal markets department manages Caraguay. Public retail aisles stand alongside a working seafood supply chain with separate wholesale and loading areas.",
+      "question": "Can I walk onto the dock to take photos?",
+      "answer": "Stay in the public retail areas and keep loading aisles clear. Ask vendors before photographing their stalls."
+    },
+    "es": {
+      "management": "La dirección municipal de mercados gestiona Caraguay. Los pasillos minoristas funcionan junto a zonas de mayoreo y descarga separadas.",
+      "question": "¿Puedo acercarme al muelle para hacer fotos?",
+      "answer": "Permanece en las áreas minoristas públicas, deja libres los pasos de carga y pregunta antes de fotografiar un puesto."
+    },
+    "zh": {
+      "management": "瓜亚基尔市市场主管部门管理卡拉瓜伊市场。公众零售通道旁是仍在作业的批发和装卸区。",
+      "question": "能走到作业码头拍照吗？",
+      "answer": "请留在公共零售区，让开装卸通道。拍摊位前可先征询摊主。"
+    }
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "en": {
+      "management": "The City of Guayaquil renovated and reopened the public park. The memorial plaque and upgraded courts serve distinct purposes within the same grounds.",
+      "question": "What should I put in the map search if the current name does not appear?",
+      "answer": "Try the current name with ciudadela Coviem, or use the earlier label Parque Coviem and check the street address."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil rehabilitó y reabrió el parque público. La placa y las canchas renovadas cumplen funciones distintas dentro del recinto.",
+      "question": "¿Qué escribo si el mapa no encuentra el nombre actual?",
+      "answer": "Añade ciudadela Coviem al nombre o usa la denominación anterior Parque Coviem y comprueba la dirección."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府翻修并重新开放了这座公共公园。纪念牌与球场分别承担纪念和社区运动功能。",
+      "question": "地图找不到新名称时怎么搜？",
+      "answer": "在新名称后加科维耶姆住宅区，也可搜旧称 Parque Coviem，再核对街道地址。"
+    }
+  },
+  "iglesia-san-agustin": {
+    "en": {
+      "management": "The Augustinian Order administers this parish. The church was rebuilt in reinforced concrete after fires destroyed earlier buildings.",
+      "question": "Can I appreciate the architecture when Mass is under way?",
+      "answer": "Yes. Start from the park-side pavement and look at the towers and entrance from outdoors."
+    },
+    "es": {
+      "management": "La Orden de San Agustín administra la parroquia. El templo se reconstruyó en hormigón armado después de que varios incendios destruyeran sus sedes anteriores.",
+      "question": "¿Puedo apreciar la arquitectura durante la misa?",
+      "answer": "Sí. Empieza en la acera del parque y observa desde fuera las torres y el ingreso."
+    },
+    "zh": {
+      "management": "奥古斯丁会负责圣奥古斯丁堂区。早期教堂几度毁于火灾，现址建筑用钢筋混凝土重建。",
+      "question": "赶上弥撒，还能看建筑吗？",
+      "answer": "可以在公园一侧的人行道停留，从室外观察塔楼和正门。"
+    }
+  },
+  "iglesia-san-alejo": {
+    "en": {
+      "management": "The Archdiocese of Guayaquil lists San Alejo as a parish. Its historic building faces Juan Montalvo Park in the Bahía commercial district.",
+      "question": "Which side gives the clearest view of the entrance?",
+      "answer": "Start on the Juan Montalvo Park side, where you can see the front before using the crossing."
+    },
+    "es": {
+      "management": "La Arquidiócesis de Guayaquil incluye San Alejo en su directorio parroquial. Su templo histórico mira al parque Juan Montalvo en el sector comercial de la Bahía.",
+      "question": "¿Desde qué lado se ve mejor el ingreso?",
+      "answer": "Empieza en el lado del parque Juan Montalvo para mirar el frente antes de cruzar."
+    },
+    "zh": {
+      "management": "瓜亚基尔总教区将圣阿莱霍列为堂区。教堂面对巴伊亚商业区内的胡安·蒙塔尔沃公园。",
+      "question": "从哪一侧容易看清正门？",
+      "answer": "可先在胡安·蒙塔尔沃公园一侧看正立面，再走人行横道过街。"
+    }
+  },
+  "santuario-divino-nino-duran": {
+    "en": {
+      "management": "The Diocese of San Jacinto oversees the co-cathedral. Its sanctuary team publishes parish-office hours and worship schedules separately.",
+      "question": "Where should visitors meet during the December procession?",
+      "answer": "Choose a point off the sanctuary entrance and trace the local traffic plan before giving directions to the group."
+    },
+    "es": {
+      "management": "La Diócesis de San Jacinto tiene a su cargo la concatedral. El santuario publica por separado el horario del despacho parroquial y el de las celebraciones.",
+      "question": "¿Dónde conviene quedar durante la procesión de diciembre?",
+      "answer": "Elige un punto fuera del ingreso al templo y consulta el plan de tránsito antes de indicar dónde reunirse."
+    },
+    "zh": {
+      "management": "圣哈辛托教区负责这座共主教座堂，圣堂团队分别公布堂区办公室和礼拜时段。",
+      "question": "十二月巡游当天同行人在哪里集合？",
+      "answer": "选一个远离教堂正门通道的会合点，再按当天交通安排告知同行人。"
+    }
+  },
+  "malecon-roberto-gilbert": {
+    "en": {
+      "management": "Durán’s municipality is the point of reference for access to this riverwalk. The transit authority publishes separate Aerovía service and fare information.",
+      "question": "Do I need a cable-car ticket just to use the riverwalk?",
+      "answer": "The riverwalk is a separate public stop. A fare applies only if you ride the Aerovía."
+    },
+    "es": {
+      "management": "El Municipio de Durán es el punto de referencia para el acceso al malecón. La autoridad de tránsito publica por separado los horarios y tarifas de la Aerovía.",
+      "question": "¿Necesito pagar la Aerovía si solo quiero caminar?",
+      "answer": "Puedes visitar el paseo como parada independiente. La tarifa se aplica al viaje en teleférico."
+    },
+    "zh": {
+      "management": "步道通行信息可查杜兰市政府，空中缆车的时刻和票价由交通部门另行公布。",
+      "question": "只散步也要买缆车票吗？",
+      "answer": "滨河步道可单独到访，只有乘坐缆车才需要购票。"
+    }
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "en": {
+      "management": "The Guayaquil Symphony Orchestra posts its own concerts at this theatre. For other events, use the specific organiser’s notice for entry and ticketing.",
+      "question": "Where can I orient myself when arriving on foot?",
+      "answer": "Look for the signed entrance across the Parque Forestal forecourt before heading to an event queue."
+    },
+    "es": {
+      "management": "La Orquesta Sinfónica de Guayaquil anuncia sus conciertos en este teatro. Para otras funciones, consulta las condiciones de acceso del organizador.",
+      "question": "¿Cómo me oriento al llegar a pie?",
+      "answer": "Busca el acceso señalizado al otro lado de la explanada del Parque Forestal antes de ponerte en una fila."
+    },
+    "zh": {
+      "management": "瓜亚基尔交响乐团发布它在这座剧院的演出安排。其他演出请查各自主办方的入场和售票信息。",
+      "question": "步行抵达后怎么找到剧院入口？",
+      "answer": "先在森林公园的前广场辨认有剧院名称的入口，再找对应场次的队伍。"
+    }
+  },
+  "iglesia-san-jose": {
+    "en": {
+      "management": "The Archdiocese of Guayaquil took over care of the church in 2020. The nave and façade were built in separate phases and are both visible from Eloy Alfaro.",
+      "question": "Which way should I walk to see the side of the nave?",
+      "answer": "After seeing the front near Manabí, continue along Eloy Alfaro toward Huancavilca."
+    },
+    "es": {
+      "management": "La Arquidiócesis de Guayaquil asumió el cuidado del templo en 2020. Desde Eloy Alfaro se distinguen la nave y la fachada, construidas en etapas distintas.",
+      "question": "¿Hacia dónde camino para ver el lateral de la nave?",
+      "answer": "Tras ver la fachada cerca de Manabí, sigue por Eloy Alfaro hacia Huancavilca."
+    },
+    "zh": {
+      "management": "瓜亚基尔总教区于 2020 年接管教堂照管工作。中殿与临街立面分期建造，在埃洛伊·阿尔法罗大道上可以同时看到。",
+      "question": "沿哪边走能看见中殿侧墙？",
+      "answer": "在马纳维街附近看完正面后，沿埃洛伊·阿尔法罗大道往万卡维尔卡街走。"
+    }
+  },
+  "parque-espana": {
+    "en": {
+      "management": "Guayaquil’s municipal parks company lists Parque España among the public spaces it maintains. The open block separates the residential and commercial fronts around Portete.",
+      "question": "What if a garden path is closed?",
+      "answer": "Use the public pavement along Chile or Chimborazo to see the park and continue toward your next stop."
+    },
+    "es": {
+      "management": "Parques EP incluye Parque España entre los espacios públicos a su cargo. La manzana abierta separa los frentes residenciales y comerciales de Portete.",
+      "question": "¿Qué hago si un sendero está cerrado?",
+      "answer": "Recorre la acera pública de Chile o Chimborazo para mirar el parque y seguir hacia tu próxima parada."
+    },
+    "zh": {
+      "management": "瓜亚基尔市公园机构将西班牙公园列入日常维护范围。这片开敞绿地位于波尔特特街附近的住宅和商铺之间。",
+      "question": "遇到园内部分步道关闭还能参观吗？",
+      "answer": "可以走智利街或钦博拉索街的公共人行道，看看公园外围再去下一站。"
+    }
+  },
+  "centro-cultural-mz14": {
+    "en": {
+      "management": "Universidad de las Artes operates MZ14. Its programme lists the event room and admission conditions within the restored 1936 building.",
+      "question": "Which public transport stop is listed by the centre?",
+      "answer": "The programme lists the Banco Central Metrovía stop at Pedro Carbo and José de Paula Ycaza."
+    },
+    "es": {
+      "management": "La Universidad de las Artes gestiona MZ14. En su cartelera figuran la sala y las condiciones de acceso dentro del edificio de 1936.",
+      "question": "¿Qué parada de transporte público indica el centro?",
+      "answer": "La programación indica la parada Banco Central de la Metrovía, en Pedro Carbo y José de Paula Ycaza."
+    },
+    "zh": {
+      "management": "瓜亚基尔艺术大学运营 MZ14。这座建于 1936 年的建筑内设不同活动室，节目单会标明入场条件和场次所在房间。",
+      "question": "文化中心推荐哪个公交站？",
+      "answer": "馆方列出快速公交 Metrovía 的 Banco Central 站，位于佩德罗·卡尔沃街与何塞·德保拉·伊卡萨街交会处。"
+    }
+  },
+  "plaza-de-los-teatros": {
+    "en": {
+      "management": "Parques EP lists the square among its public spaces. The city’s cultural heritage team has programmed outdoor performances here.",
+      "question": "How can I tell the outdoor square from Teatro Muégano?",
+      "answer": "Use Calle Panamá between Imbabura and Tomás Martínez for the square. The theatre has a door in Callejón Magallanes."
+    },
+    "es": {
+      "management": "Parques EP incluye la plaza entre sus espacios públicos. La Dirección de Patrimonio Cultural ha organizado funciones al aire libre en este punto.",
+      "question": "¿Cómo distingo la plaza del Teatro Muégano?",
+      "answer": "La plaza está en Panamá entre Imbabura y Tomás Martínez. El teatro tiene su entrada en el callejón Magallanes."
+    },
+    "zh": {
+      "management": "市公园机构 Parques EP 将剧院广场列入公共空间维护范围，市文化遗产部门曾在这里安排露天演出。",
+      "question": "怎么区分剧院广场和穆埃加诺剧场？",
+      "answer": "广场在巴拿马街的因巴布拉街至托马斯·马丁内斯街之间，剧场入口在麦哲伦小巷。"
+    }
+  },
+  "polifuncional-puerto-lisa": {
+    "en": {
+      "management": "Guayaquil municipality and its DASE team provide recreation and community services at Puerto Lisa. Pool entry follows the centre’s own arrangements.",
+      "question": "Which junction should I use instead of the other DASE centre?",
+      "answer": "Use Octava and Venezuela for Puerto Lisa. Viernes Santo is a separate centre in Guasmo Oeste."
+    },
+    "es": {
+      "management": "El Municipio y su equipo de DASE prestan servicios recreativos y comunitarios en Puerto Lisa. La piscina tiene sus propias condiciones de acceso.",
+      "question": "¿Qué cruce identifica este centro?",
+      "answer": "Busca Octava y Venezuela para Puerto Lisa. Viernes Santo es otro recinto, en Guasmo Oeste."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府通过 DASE 等部门在这里提供社区和休闲服务。泳池按中心当日的安排开放。",
+      "question": "如何避免导航到另一处 DASE 中心？",
+      "answer": "利萨港入口在第八街与委内瑞拉街交叉口，圣周五社区休闲中心位于西瓜斯莫。"
+    }
+  },
+  "biblioteca-de-las-artes": {
+    "en": {
+      "management": "Universidad de las Artes operates the public arts library. Daily public hours and specialist collection hours are published separately for the former Banco de Descuento building.",
+      "question": "Can I browse the newspaper collection on Saturday?",
+      "answer": "The library lists the Fondo El Telégrafo on Saturday from 10:00 to 15:00. Use that room’s schedule when planning."
+    },
+    "es": {
+      "management": "La Universidad de las Artes gestiona esta biblioteca pública. Publica por separado los horarios generales y de las colecciones especiales en el antiguo Banco de Descuento.",
+      "question": "¿Puedo consultar la hemeroteca el sábado?",
+      "answer": "El horario publicado del Fondo El Telégrafo para los sábados es de 10:00 a 15:00. Usa el horario de esa sala para planificar."
+    },
+    "zh": {
+      "management": "瓜亚基尔艺术大学负责这座公共艺术图书馆。原折扣银行大楼内的图书馆和专门馆藏分别公布开放时间。",
+      "question": "周六能看报纸馆藏吗？",
+      "answer": "馆方公布《电讯报》馆藏周六 10:00–15:00 开放，计划到访时请以该馆藏时段为准。"
+    }
+  },
+  "santuario-cristo-del-consuelo": {
+    "en": {
+      "management": "The parish coordinates worship inside the sanctuary, while the municipality publishes public traffic arrangements for the annual procession. The church is on Lizardo García at calle A.",
+      "question": "What starting address should I share for the procession?",
+      "answer": "Use the sanctuary at Lizardo García and calle A. Send the distinct Monumento de la Fe pin if meeting someone at the far end."
+    },
+    "es": {
+      "management": "La parroquia coordina el culto dentro del templo y el Municipio informa del operativo vial de la procesión. El santuario está en Lizardo García y calle A.",
+      "question": "¿Qué dirección comparto si quedamos en la salida?",
+      "answer": "Usa Lizardo García y calle A. Comparte la ubicación del Monumento de la Fe si quedas en el otro extremo."
+    },
+    "zh": {
+      "management": "由堂区负责圣堂礼拜，市政府负责发布年度巡游的交通安排。圣堂在利萨尔多·加西亚街与 A 街交会处。",
+      "question": "约在巡游起点，应该把哪个地址发给同行人？",
+      "answer": "发利萨尔多·加西亚街与 A 街的圣堂地址。若约在终点，则另发信仰纪念碑定位。"
+    }
+  },
+  "espacio-muegano-teatro": {
+    "en": {
+      "management": "Independent theatre company Muégano Teatro runs the indoor venue. The entrance in Callejón Magallanes serves a separate programme from the outdoor city square.",
+      "question": "Can I go from the Theatres Square on foot?",
+      "answer": "Yes. Leave Calle Panamá via Tomás Martínez and locate the venue’s signed door in Callejón Magallanes."
+    },
+    "es": {
+      "management": "El colectivo independiente Muégano Teatro gestiona esta sala. El ingreso del callejón Magallanes corresponde a una programación distinta de la plaza pública cercana.",
+      "question": "¿Se llega a pie desde la Plaza de los Teatros?",
+      "answer": "Sí. Sal de Panamá por Tomás Martínez y busca la puerta señalizada en el callejón Magallanes."
+    },
+    "zh": {
+      "management": "穆埃加诺剧团运营这处独立室内剧场。从麦哲伦小巷进场，节目安排和附近的市政露天广场分别发布。",
+      "question": "能从剧院广场步行过去吗？",
+      "answer": "可以。从巴拿马街经托马斯·马丁内斯街走进麦哲伦小巷，再找有名称标识的剧场入口。"
+    }
+  },
+  "monumento-de-la-fe": {
+    "en": {
+      "management": "Guayaquil’s municipality publishes procession arrangements for this destination in Cisne II. Consult those notices for access on Good Friday.",
+      "question": "Where should I wait if I am meeting someone after the procession?",
+      "answer": "Agree on a public street corner away from the arrival route and send the Cisne II pin."
+    },
+    "es": {
+      "management": "El Municipio de Guayaquil publica el operativo de procesión para este destino en Cisne II. Consulta allí las condiciones de acceso del Viernes Santo.",
+      "question": "¿Dónde puedo quedar con alguien después de la procesión?",
+      "answer": "Acuerda una esquina pública que deje libre la llegada y comparte el punto de Cisne II."
+    },
+    "zh": {
+      "management": "瓜亚基尔市政府发布西斯内二区纪念碑的巡游抵达安排，圣周五可据此查看哪些通道开放。",
+      "question": "巡游结束后应该在哪儿等同行人？",
+      "answer": "在远离队伍抵达通道的公共街角约见，并共享西斯内二区的位置。"
+    }
+  },
+  "iglesia-la-victoria": {
+    "en": {
+      "management": "The Discalced Carmelites serve La Victoria parish and list the Quito Avenue address in their directory. Use the exterior viewpoint while worship is under way.",
+      "question": "Can I see the façade if the park gates are closed?",
+      "answer": "Yes. The public pavement across Avenida Quito gives a view of the front independently of park access."
+    },
+    "es": {
+      "management": "Los Carmelitas Descalzos atienden la parroquia La Victoria y registran su dirección en la avenida Quito. Durante el culto se puede apreciar el exterior.",
+      "question": "¿Puedo ver la fachada si el parque está cerrado?",
+      "answer": "Sí. La acera pública de enfrente permite ver el templo sin entrar al parque."
+    },
+    "zh": {
+      "management": "赤足加尔默罗会负责拉维多利亚堂区，其名录公布了基多大道上的堂区地址。礼拜进行时，可以先从室外观看建筑。",
+      "question": "对面的公园关门时还能拍正立面吗？",
+      "answer": "可以。从基多大道对面的公共人行道就能看见教堂正面。"
+    }
+  },
+  "palacio-de-cristal": {
+    "en": {
+      "management": "Fundación Malecón 2000 lists the former South Market among its event venues. Each fair’s organiser sets the public entry conditions for the indoor halls.",
+      "question": "Do the riverside promenade and the event hall share opening hours?",
+      "answer": "Use promenade hours for the exterior and the specific event’s timetable for going inside."
+    },
+    "es": {
+      "management": "Fundación Malecón 2000 ofrece el antiguo Mercado Sur como recinto de eventos. Cada organizador fija las condiciones de acceso a las naves interiores.",
+      "question": "¿El malecón y las salas abren al mismo tiempo?",
+      "answer": "Para el exterior usa el horario del paseo y para entrar consulta el horario del evento."
+    },
+    "zh": {
+      "management": "马雷孔 2000 基金会将原南市场列入旗下活动场馆。室内大厅的公众入场方式由各场展会主办方公布。",
+      "question": "滨河长廊开放时，展厅也一定开门吗？",
+      "answer": "看外观可按滨河长廊时段安排，想进大厅则要查看该场活动的具体时间。"
+    }
+  }
+}

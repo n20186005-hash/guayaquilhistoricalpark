@@ -16,13 +16,36 @@ export const nearbyLanguages = (slug?: string) => ({
 export const placeCity = (place: NearbyPlace) =>
   ("city" in place ? place.city : undefined) ?? (place.slug === "teatro-sanchez-aguilar" ? "Samborondón" : "Guayaquil");
 
-export const placeMap = (place: NearbyPlace) => {
-  const city = placeCity(place);
-  const query = [place.names.es, place.address, city, "Ecuador"].join(", ");
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+const chineseCities: Partial<Record<string, string>> = {
+  Guayaquil: "瓜亚基尔",
+  "Samborondón": "桑博龙东",
+  "Durán": "杜兰",
 };
 
+export const nearbyCityLabel = (locale: Locale, city: string) =>
+  locale === "zh" ? chineseCities[city] ?? city : city;
+
+export const placeMapQuery = (place: NearbyPlace) =>
+  [place.names.es, place.address, placeCity(place), "Ecuador"].join(", ");
+
+export const placeMap = (place: NearbyPlace) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeMapQuery(place))}`;
+
 const authorities: Record<string, { name: string; url: string }> = {
+  carmel: { name: "Carmelitas Descalzos · Parroquia Nuestra Señora del Carmen", url: "https://ocdcolombia.org/nuestras-casas/conventos/" },
+  uartesLibrary: { name: "Universidad de las Artes · Biblioteca de las Artes", url: "https://biblioteca.uartes.edu.ec/inicio/ayuda/horarios/" },
+  cristoParish: { name: "Parroquia Cristo del Consuelo", url: "https://www.rts.com.ec/noticia/padre-benigno-reyes-semana-santa-es-el-centro-de-nuestra-fe-el-corazon-del-cristiano/" },
+  muegano: { name: "Muégano Teatro", url: "https://sensorial.org.ec/mapeo/teatro/espacios-de-presentacion-teatro/" },
+  uartes: { name: "Universidad de las Artes · MZ14", url: "https://mz14.uartes.edu.ec/inicio/programacion/" },
+  orchestra: { name: "Orquesta Sinfónica de Guayaquil", url: "https://osg.gob.ec/eventos/" },
+  augustine: { name: "Orden de San Agustín Ecuador", url: "https://agustinos.ec/parroquia-san-agustin-guayaquil/" },
+  sanAlejo: { name: "Parroquia San Alejo · Arquidiócesis de Guayaquil", url: "https://communio.arquidiocesisdeguayaquil.org.ec/info/directorio/" },
+  sanJacinto: { name: "Diócesis de San Jacinto", url: "https://diocesisdesanjacinto.org/directorio-de-sacerdotes/" },
+  ingeArts: { name: "Fundación Inge Brückmann – Promotora de Arte y Cultura", url: "https://www.teatrocentrodearte.org/contacto" },
+  plazaLagos: { name: "Plaza Lagos Town Center", url: "https://www.plazalagos.com.ec/" },
+  parksSambo: { name: "Empresa Pública Municipal de Parques de Samborondón", url: "https://epmpsamborondon.gob.ec/" },
+  dase: { name: "Empresa Pública de Desarrollo, Acción Social y Educación (DASE EP)", url: "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/" },
+  schoenstatt: { name: "Schoenstatt Ecuador", url: "https://schoenstatt.ec/santuarios" },
   sambo: { name: "Municipio de Samborondón", url: "https://www.samborondon.gob.ec/" },
   samboparish: { name: "Parroquia Santa Ana de Samborondón", url: "https://www.samborondon.gob.ec/lugares-que-visitar-en-ciudad-samborondon/" },
   uees: { name: "Universidad Espíritu Santo (UEES)", url: "https://uees.edu.ec/" },
@@ -96,7 +119,7 @@ const sources: Record<string, string> = {
 };
 
 export const placeAuthority = (place: NearbyPlace) => authorities[place.manager];
-export const placeSource = (place: NearbyPlace) => sources[place.source];
+export const placeSource = (place: NearbyPlace) => sources[place.source] ?? place.source;
 
 type Photo = { src: string; source: string };
 export const placePhoto = (slug: string): Photo | undefined => (photos as Record<string, Photo>)[slug];
@@ -110,7 +133,7 @@ export const nearbyLabels = {
 const santayTransit = {
   en: "From La Puntilla, head toward the Guayaquil bridge entrance by Calle El Oro. Verify whether the bridge is open. For a boat alternative, check Guayas river departures with the protected-area administration before travelling to a pier.",
   es: "Desde La Puntilla, dirígete al acceso del puente en el sector de la calle El Oro. Confirma que el paso esté abierto. Si prefieres ir en lancha, consulta las salidas con la administración del área protegida antes de ir al muelle.",
-  zh: "从拉蓬蒂利亚出发，可先前往瓜亚基尔埃尔奥罗街一带的跨河步行桥入口，出发前核实通行情况。若考虑乘船，先向保护区管理方询问班次，再前往码头。",
+  zh: "从拉蓬蒂利亚出发，可先前往瓜亚基尔埃尔奥罗街一带的跨河步行桥入口，出发前查看通行公告。若考虑乘船，先向保护区管理方询问班次，再前往码头。",
 };
 
 export function placeTransit(locale: Locale, place: NearbyPlace) {
@@ -122,7 +145,7 @@ export function placeTransit(locale: Locale, place: NearbyPlace) {
 }
 
 const cantonTransit = {
-  en: { samborondon: "From Historical Park, use the exact Samborondón destination and visitor entrance. Allow for traffic along Vía a Samborondón and check the return connection.", duran: "From Historical Park, set Durán Railway Station as the destination. If using Aerovía, check the onward connection from the Durán cable-car station; the stations are separate." },
-  es: { samborondon: "Desde el Parque Histórico, marca el nombre y acceso del atractivo en Samborondón. Prevé tráfico en la vía y confirma el regreso.", duran: "Desde el Parque Histórico, marca la estación ferroviaria de Durán. Si usas la Aerovía, comprueba la conexión terrestre desde la estación del teleférico." },
-  zh: { samborondon: "从历史公园出发，请按具体景点与访客入口导航，预留桑博龙东大道的通勤时间，并提前核对回程。", duran: "从历史公园出发，请定位杜兰铁路站。若乘空中缆车到杜兰，还需另查缆车站到铁路站的地面接驳。" },
+  en: { samborondon: "From Historical Park, use the exact Samborondón destination and visitor entrance. Allow for traffic along Vía a Samborondón and check the return connection.", duran: "From Historical Park, set the attraction’s own address as the destination. If using Aerovía, check the onward connection from the Durán cable-car station; the stations are separate." },
+  es: { samborondon: "Desde el Parque Histórico, marca el nombre y acceso del atractivo en Samborondón. Prevé tráfico en la vía y confirma el regreso.", duran: "Desde el Parque Histórico, marca la dirección exacta del atractivo. Si usas la Aerovía, comprueba la conexión terrestre desde la estación del teleférico." },
+  zh: { samborondon: "从历史公园出发，请按具体景点与访客入口导航，预留桑博龙东大道的通勤时间，并提前核对回程。", duran: "从历史公园出发，请定位景点的具体入口。若乘空中缆车到杜兰，请另查缆车站到景点的地面接驳。" },
 };

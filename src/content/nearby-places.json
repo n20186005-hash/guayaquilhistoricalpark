@@ -216,14 +216,14 @@
         "history": "La plaza honra a José Joaquín de Olmedo, figura de la independencia y primer alcalde de Guayaquil.",
         "walk": "Comienza donde la avenida Olmedo llega al malecón, rodea el monumento y sigue hacia la torre.",
         "photo": "Busca un ángulo lateral para mostrar la estatua con el entorno del malecón.",
-        "question": "¿Sirve como inicio del paseo?",
+        "question": "¿Sirve como inicio del Malecón 2000?",
         "answer": "Sí, es un punto de partida meridional para recorrer los monumentos hacia el norte."
       },
       "zh": {
         "history": "广场纪念瓜亚基尔独立运动的重要人物、首任市长何塞·华金·德·奥尔梅多。",
         "walk": "从奥尔梅多大道与河岸交会处绕纪念像一圈，然后沿河向北。",
         "photo": "侧拍雕像，把长廊或河面的空间关系带入构图。",
-        "question": "这里适合作为长廊起点吗？",
+        "question": "这里适合作为马雷孔 2000 滨河长廊的起点吗？",
         "answer": "适合从南往北走，先看奥尔梅多雕像和钟楼。"
       }
     }
@@ -289,14 +289,14 @@
         "answer": "Check the current programme. Permanent collection holdings and works on display are different things."
       },
       "es": {
-        "history": "En el extremo norte del malecón, el MAAC reúne arqueología prehispánica y arte contemporáneo.",
+        "history": "En el extremo norte del Malecón 2000, el MAAC reúne arqueología prehispánica y arte contemporáneo.",
         "walk": "Llega desde Loja, revisa qué salas están abiertas y recorre la sección arqueológica antes de las exposiciones temporales.",
         "photo": "Usa el paseo junto al río para una foto exterior y consulta las reglas dentro de cada sala.",
         "question": "¿Se exhibe toda la colección?",
         "answer": "Consulta la programación. Las piezas que custodia el museo superan las que expone en un momento dado."
       },
       "zh": {
-        "history": "长廊北端的馆舍兼具前西班牙时期考古与当代艺术展览。",
+        "history": "马雷孔 2000 滨河长廊北端的馆舍兼具前西班牙时期考古与当代艺术展览。",
         "walk": "从洛哈街到馆，先核实开放展厅，再决定从考古展或临展开始。",
         "photo": "从滨河步道拍外观；进入展厅后先了解拍摄规则。",
         "question": "馆藏都会公开陈列吗？",
@@ -791,7 +791,7 @@
       },
       "zh": {
         "history": "市政厅位于滨河行政建筑群，外立面庄重，临街可观察柱廊。",
-        "walk": "从十月十日街靠近，沿外墙步行至相邻的行政广场。",
+        "walk": "从八月十日街靠近，沿外墙步行至相邻的行政广场。",
         "photo": "对街适合拍建筑全貌，廊下适合观察柱式和细部。",
         "question": "可以进楼参观吗？",
         "answer": "先按外观游览安排；公开导览和活动以市政府通知为准。"
@@ -966,7 +966,7 @@
     ],
     "text": {
       "en": {
-        "history": "This promenade follows the Estero Salado rather than the Guayas riverfront and is managed by the same waterfront foundation.",
+        "history": "This promenade follows the Estero Salado and is managed by the foundation that also runs Malecón 2000.",
         "walk": "Start near the 5 de Junio bridge and walk the open promenade before deciding whether to continue toward Guayarte.",
         "photo": "Photograph the inlet and bridge together to convey the shape of the estuary.",
         "question": "Which Malecón should I select in Maps?",
@@ -2364,6 +2364,1151 @@
         "photo": "站在人行区域拍广场开口与引桥。",
         "question": "可继续沿河口步行吗？",
         "answer": "从桥附近接萨拉多河口开放步道，遇活动时先核对临时封闭情况。"
+      }
+    }
+  },
+  {
+    "slug": "parque-jerusalen",
+    "names": {
+      "en": "Jerusalem Park",
+      "es": "Parque Jerusalén",
+      "zh": "耶路撒冷公园"
+    },
+    "address": "Av. Víctor Emilio Estrada y Circunvalación Norte, Urdesa",
+    "manager": "city",
+    "source": "https://www.consuladodeisrael.com/israel-en-guayaquil/se-inagura-el-primer-parque-interactivo-de-guayaquil/",
+    "related": [
+      "parque-lineal",
+      "plaza-guayarte"
+    ],
+    "text": {
+      "en": {
+        "history": "Urdesa’s interactive municipal park pairs a relief model of first-century Jerusalem with bronze panels tracing the city’s history.",
+        "walk": "Start at the Circunvalación Norte corner, study the scale model, then follow the bronze panels up toward the candelabrum.",
+        "photo": "Frame the candelabrum and the ascending line of panels from the garden path.",
+        "question": "What should I see if I have only twenty minutes?",
+        "answer": "Go straight to the scale model and find Damascus Gate and the hill of Golgotha before looking at the panels."
+      },
+      "es": {
+        "history": "El parque municipal interactivo de Urdesa reúne una maqueta de Jerusalén del siglo I y placas de bronce que cuentan la historia de la ciudad.",
+        "walk": "Entra por la esquina de Circunvalación Norte, visita la maqueta y sigue las placas de bronce hasta el candelabro.",
+        "photo": "Encuadra el candelabro y la línea ascendente de placas desde el sendero.",
+        "question": "¿Qué veo si solo tengo veinte minutos?",
+        "answer": "Busca primero la Puerta de Damasco y el Gólgota en la maqueta, y luego acércate a las placas."
+      },
+      "zh": {
+        "history": "乌尔德萨的这座互动式市政公园，用公元一世纪耶路撒冷的立体模型和铜牌讲述城市历史。",
+        "walk": "从北环路拐角进入，先看城市模型，再沿铜牌走向烛台雕塑。",
+        "photo": "站在花园步道上，把烛台和逐级抬升的铜牌拍在一起。",
+        "question": "只有二十分钟，先看哪里？",
+        "answer": "先在模型上找大马士革门和各各他山，再转去看铜牌。"
+      }
+    }
+  },
+  {
+    "slug": "parque-bellavista",
+    "names": {
+      "en": "Bellavista Park",
+      "es": "Parque de Bellavista",
+      "zh": "贝亚维斯塔公园"
+    },
+    "address": "Av. José María Velasco Ibarra y Av. Barcelona",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-bellavista-recibe-intervencion-integral-municipio-guayaquil/",
+    "related": [
+      "estadio-monumental",
+      "cerro-paraiso"
+    ],
+    "text": {
+      "en": {
+        "history": "A neighbourhood park at Avenida Barcelona with a pavilion, play equipment and outdoor exercise stations.",
+        "walk": "Use the avenue junction to find the park. Circle the pavilion and continue to the exercise and play areas.",
+        "photo": "Use the pavilion as the main subject, with nearby trees framing the roof.",
+        "question": "Can I combine it with a stadium visit?",
+        "answer": "Use the park as a short daylight stop and check the stadium’s event access separately."
+      },
+      "es": {
+        "history": "Parque de barrio en la avenida Barcelona, con glorieta, juegos infantiles y máquinas de ejercicio al aire libre.",
+        "walk": "Localiza el parque en el cruce de las avenidas. Rodea la glorieta y sigue a las zonas de ejercicio y juegos.",
+        "photo": "Encuadra la glorieta con los árboles cercanos alrededor del techo.",
+        "question": "¿Puedo combinarlo con una visita al estadio?",
+        "answer": "Úsalo como parada breve de día y consulta por separado el acceso al estadio cuando hay eventos."
+      },
+      "zh": {
+        "history": "这座社区公园坐落在巴塞罗那大道旁，有凉亭、儿童游乐区和户外健身器材。",
+        "walk": "在两条大道交会处找公园，绕过凉亭，再走到健身区和游乐区。",
+        "photo": "以凉亭为主体，用旁边的树冠给屋顶构图。",
+        "question": "适合与球场排在一起吗？",
+        "answer": "可把公园安排为白天的短暂停留，球场遇活动时的入场方式另行查看。"
+      }
+    }
+  },
+  {
+    "slug": "parque-chile",
+    "names": {
+      "en": "Chile Park",
+      "es": "Parque Chile",
+      "zh": "智利公园"
+    },
+    "address": "Capitán Nájera y Noguchi",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/jornada-aseo-mejora-areas-recreativas-parque-chile/",
+    "related": [
+      "parque-forestal",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "Chile Park is a fenced neighbourhood green space with planters, benches and a children’s play area.",
+        "walk": "Head to the Noguchi and Capitán Nájera side, then follow the inner path from the planters to the play area.",
+        "photo": "Frame the rows of planters and the park path from an unobstructed corner.",
+        "question": "Can I take children to play here?",
+        "answer": "There is a dedicated playground. Set a meeting point by the benches before the children spread out."
+      },
+      "es": {
+        "history": "El parque Chile es un espacio verde de barrio con cerramiento, jardineras, bancas y juegos infantiles.",
+        "walk": "Acércate por Noguchi y Capitán Nájera y sigue el sendero interior desde las jardineras hasta los juegos.",
+        "photo": "Encuadra la hilera de jardineras y el sendero desde un rincón despejado.",
+        "question": "¿Puedo llevar a los niños a jugar?",
+        "answer": "Hay juegos infantiles. Acuerda un punto de encuentro junto a las bancas antes de que se separen."
+      },
+      "zh": {
+        "history": "智利公园是有围栏的社区绿地，里面分布着花池、长椅和儿童游乐区。",
+        "walk": "从诺古奇街与纳赫拉上尉街一侧前往，沿内部步道由花池走到儿童区。",
+        "photo": "在不挡路的角落，把成排花池和园路一并纳入画面。",
+        "question": "能带小孩来玩吗？",
+        "answer": "园内有专门的游乐区。孩子分头玩之前，可以约好在长椅旁会合。"
+      }
+    }
+  },
+  {
+    "slug": "parque-central-los-ceibos",
+    "names": {
+      "en": "Los Ceibos Central Park",
+      "es": "Parque Central de Los Ceibos",
+      "zh": "洛斯塞沃斯中央公园"
+    },
+    "address": "Jaime Aspiazu Seminario y Séptima, Los Ceibos",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/direccion-ambiente-preservacion-areas-verdes-dio-mantenimiento-parque-ceibos/",
+    "related": [
+      "cerro-paraiso",
+      "parque-lineal"
+    ],
+    "text": {
+      "en": {
+        "history": "The central park of Los Ceibos has a jogging track, outdoor exercise machines and children’s equipment among its trees.",
+        "walk": "Use the Jaime Aspiazu Seminario and Séptima corner, loop around the jogging track, then stop by the exercise and play areas.",
+        "photo": "Stand outside the track to photograph its curve with the trees behind it.",
+        "question": "Can one person jog while the others take a break?",
+        "answer": "Agree to meet by the children’s area so the runner can complete a loop while everyone else stays nearby."
+      },
+      "es": {
+        "history": "El parque central de Los Ceibos reúne una pista de trote, máquinas de ejercicio y juegos infantiles entre arbolado.",
+        "walk": "Entra por el cruce de Jaime Aspiazu Seminario y Séptima, recorre la pista y detente junto a los juegos y las máquinas.",
+        "photo": "Ponte fuera de la pista para fotografiar la curva con los árboles detrás.",
+        "question": "¿Se puede trotar mientras el resto del grupo descansa?",
+        "answer": "Acordad un punto de encuentro junto a los juegos para que quien corre pueda dar una vuelta sin alejarse."
+      },
+      "zh": {
+        "history": "洛斯塞沃斯中央公园的树荫间设有慢跑道、户外健身器材和儿童游具。",
+        "walk": "从海梅·阿斯皮亚苏·塞米纳里奥街和第七街的交叉口前往，沿慢跑道绕一圈，再到游乐和健身区。",
+        "photo": "站在跑道外侧，以树木为背景拍下跑道的弧线。",
+        "question": "能让一个人跑步、其他人休息吗？",
+        "answer": "可约好在儿童区旁会合，让跑步的人沿慢跑道绕一圈。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-central",
+    "names": {
+      "en": "Guayaquil Central Market",
+      "es": "Mercado Central de Guayaquil",
+      "zh": "瓜亚基尔中央市场"
+    },
+    "address": "Lorenzo de Garaicoa y 10 de Agosto",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/tradicionales-mercados-central-artesanal-cumplen-anos-durante-fiestas-julianas/",
+    "related": [
+      "parque-centenario",
+      "museo-municipal"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil’s century-old Central Market brings together everyday shopping, traditional food stalls and a dedicated confectionery section.",
+        "walk": "Enter from Lorenzo de Garaicoa and 10 de Agosto. Browse the market aisles, then look for the confectionery and traditional food stalls.",
+        "photo": "Photograph the street frontage from the pavement or ask the stallholder before taking a close-up inside.",
+        "question": "Where should I go for a snack?",
+        "answer": "Look for the confectionery section first for sweets or end the visit at the prepared-food stalls for something savoury."
+      },
+      "es": {
+        "history": "El centenario Mercado Central de Guayaquil reúne compras del día a día, puestos de comida típica y un área de confitería.",
+        "walk": "Entra por Lorenzo de Garaicoa y 10 de Agosto. Recorre los pasillos y busca después la confitería y los puestos de comida típica.",
+        "photo": "Fotografía la fachada desde la acera o pide permiso al vendedor antes de hacer un primer plano.",
+        "question": "¿Dónde encuentro algo para picar?",
+        "answer": "Empieza por la confitería si buscas dulces o termina en los puestos de comida preparada si prefieres algo salado."
+      },
+      "zh": {
+        "history": "这座百年中央市场把居民日常采购、传统熟食摊和糖果专区集中在一栋建筑里。",
+        "walk": "从洛伦索·德·加赖科阿街和八月十日街一带进去，先逛市场通道，再找糖果专区和传统熟食摊。",
+        "photo": "在街边人行道上拍市场外立面。入内拍摊位特写前，先征得摊主同意。",
+        "question": "想吃点小食，去哪个区？",
+        "answer": "想吃甜的先找糖果专区，想吃咸的可以把熟食摊留到最后。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-sauces-9",
+    "names": {
+      "en": "Sauces 9 Municipal Market",
+      "es": "Mercado Municipal de Sauces 9",
+      "zh": "绍塞斯九区市政市场"
+    },
+    "address": "Sauces 9, manzana 548",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/limpieza-permanente-mercado-sauces-9-fortalece-confianza-ciudadana/",
+    "related": [
+      "parque-samanes",
+      "jardin-botanico"
+    ],
+    "text": {
+      "en": {
+        "history": "This north Guayaquil market serves neighbourhood shoppers, with produce, flowers, seafood and prepared meals under one roof.",
+        "walk": "Choose a market doorway in Sauces 9, browse the produce and flower aisles, then head to the prepared-food stalls.",
+        "photo": "Ask a seller whether you can photograph a flower or fruit display, and keep clear of the entrances.",
+        "question": "What makes this a useful morning stop?",
+        "answer": "The market opens at 06:00 according to the city, and you can buy fresh fruit or find prepared food before heading north."
+      },
+      "es": {
+        "history": "El mercado del norte de Guayaquil reúne frutas y verduras, flores, mariscos y comida preparada para los vecinos de Sauces 9.",
+        "walk": "Elige un acceso, pasa por los puestos de frutas y flores y termina en los locales de comida preparada.",
+        "photo": "Pide permiso antes de fotografiar un puesto de flores o frutas y deja libres los accesos.",
+        "question": "¿Por qué conviene ir por la mañana?",
+        "answer": "El Municipio publica apertura a las 06:00. Puedes comprar fruta fresca o buscar comida preparada antes de seguir hacia el norte."
+      },
+      "zh": {
+        "history": "这座北瓜亚基尔社区市场集中出售蔬果、鲜花、海鲜和熟食，服务绍塞斯九区居民。",
+        "walk": "从绍塞斯九区市场的任一入口进去，先逛水果和鲜花摊，再到熟食区。",
+        "photo": "拍摄水果或鲜花陈列前先问摊主，并给入口留出通道。",
+        "question": "为什么适合早上来？",
+        "answer": "市政府公布市场早上六点开放，往北继续游览前，可先采购水果或找点熟食。"
+      }
+    }
+  },
+  {
+    "slug": "polifuncional-viernes-santo",
+    "names": {
+      "en": "Viernes Santo Community Recreation Centre",
+      "es": "Polifuncional DASE Viernes Santo",
+      "zh": "圣周五社区休闲中心"
+    },
+    "address": "Guasmo Oeste, sector Los Esteros",
+    "manager": "dase",
+    "source": "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/",
+    "related": [
+      "parque-forestal",
+      "parque-chile"
+    ],
+    "text": {
+      "en": {
+        "history": "A reopened south Guayaquil community centre with a children’s pool, sports areas and municipal workshops.",
+        "walk": "Start at the community centre entrance, check the activities board, then choose the sports area or the children’s pool.",
+        "photo": "From the dry edge of the recreation area, take a wide shot of the colourful water-play structures when the space is clear.",
+        "question": "What should I check before bringing swimwear?",
+        "answer": "Ask DASE which pool sessions are running and whether space is available for children on your planned day."
+      },
+      "es": {
+        "history": "Centro comunitario reabierto en el sur de Guayaquil, con piscina infantil, zonas deportivas y talleres municipales.",
+        "walk": "Empieza en la entrada, consulta la programación y elige entre la zona deportiva y la piscina infantil.",
+        "photo": "Desde el borde seco, toma una vista amplia de los juegos de agua cuando la zona esté despejada.",
+        "question": "¿Qué conviene preguntar antes de llevar el traje de baño?",
+        "answer": "Consulta a DASE qué turnos de piscina se ofrecen y si hay cupo infantil el día de tu visita."
+      },
+      "zh": {
+        "history": "这座重新开放的瓜亚基尔南部社区中心设有儿童戏水池、运动区，并举办市政工作坊。",
+        "walk": "先到社区中心入口看当天安排，再前往运动区或儿童戏水池。",
+        "photo": "等戏水区空出来后，从干燥的步道边拍摄彩色戏水设施的全景。",
+        "question": "带泳衣出发前要查什么？",
+        "answer": "先向 DASE 询问当天开放的戏水场次和儿童名额。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-schoenstatt-ciudad-celeste",
+    "names": {
+      "en": "Ciudad Celeste Schoenstatt Shrine",
+      "es": "Santuario de Schoenstatt Ciudad Celeste",
+      "zh": "蔚蓝城圣雄斯塔特圣堂"
+    },
+    "address": "Ciudad Celeste, sector La Dorada",
+    "city": "Samborondón",
+    "manager": "schoenstatt",
+    "source": "https://schoenstatt.ec/santuarios",
+    "related": [
+      "teatro-sanchez-aguilar",
+      "buijo"
+    ],
+    "text": {
+      "en": {
+        "history": "The Ciudad Celeste shrine is a small place of worship in La Dorada, Samborondón, with a regular morning Mass programme.",
+        "walk": "Use the shrine’s La Dorada pin, walk along the approach toward the façade, then enter quietly if the chapel is open.",
+        "photo": "Photograph the gabled façade from the outside approach, leaving the doorway clear for worshippers.",
+        "question": "Can I visit between services?",
+        "answer": "Ask the shrine office about chapel access outside Mass. The posted Mass times are useful for attending a service."
+      },
+      "es": {
+        "history": "El santuario de Ciudad Celeste es un pequeño lugar de culto en La Dorada, Samborondón, con misas por la mañana.",
+        "walk": "Usa el punto de La Dorada indicado por el santuario, recorre el acceso hacia la fachada y entra en silencio si la capilla está abierta.",
+        "photo": "Fotografía la fachada a dos aguas desde el acceso, dejando libre la puerta para los fieles.",
+        "question": "¿Puedo visitar la capilla entre misas?",
+        "answer": "Pregunta al equipo pastoral por el acceso fuera del culto. Los horarios publicados sirven para asistir a misa."
+      },
+      "zh": {
+        "history": "这座小圣堂位于桑博龙东蔚蓝城拉多拉达片区，平时设有清晨弥撒。",
+        "walk": "按圣堂公布的拉多拉达定位抵达，先沿外部通道走到正立面，圣堂开门时可安静进入。",
+        "photo": "从外部通道拍摄山墙正立面，给进出的礼拜者留出门口。",
+        "question": "两场礼拜之间能参观吗？",
+        "answer": "可向圣堂牧灵团队咨询弥撒以外的开放安排。若想参加弥撒，按公布场次到达。"
+      }
+    }
+  },
+  {
+    "slug": "parque-bicentenario-samborondon",
+    "names": {
+      "en": "Samborondón Bicentennial Park",
+      "es": "Parque Bicentenario de Samborondón",
+      "zh": "桑博龙东二百周年公园"
+    },
+    "address": "Av. León Febres Cordero, primer redondel de Ciudad Celeste, km 9,5 vía a Samborondón",
+    "city": "Samborondón",
+    "manager": "parksSambo",
+    "source": "https://www.eltelegrafo.com.ec/noticias/locales/189/nuevo-parque-bicentenario-horarios-samborondon",
+    "related": [
+      "santuario-schoenstatt-ciudad-celeste",
+      "teatro-sanchez-aguilar"
+    ],
+    "text": {
+      "en": {
+        "history": "At the entrance to Ciudad Celeste, this public park offers a landscaped break around an artificial lagoon and children’s play areas.",
+        "walk": "From the Ciudad Celeste turning, take Avenida León Febres Cordero and turn left at the first roundabout. Walk from the park entrance toward the lagoon and finish by the playground.",
+        "photo": "Keep to the path and frame the lagoon with the planted shoreline in the foreground.",
+        "question": "Can we visit the shrine and park on the same outing?",
+        "answer": "Yes. Both are in the Ciudad Celeste area. Use the first roundabout for the park and the La Dorada pin for the shrine."
+      },
+      "es": {
+        "history": "A la entrada de Ciudad Celeste, este parque público ofrece una pausa entre zonas verdes, una laguna artificial y juegos infantiles.",
+        "walk": "Desde el desvío a Ciudad Celeste, toma la avenida León Febres Cordero y gira a la izquierda en el primer redondel. Camina desde el acceso hasta la laguna y termina en los juegos.",
+        "photo": "Desde el sendero, encuadra la laguna con la orilla ajardinada en primer plano.",
+        "question": "¿Puedo visitar el santuario y el parque en la misma salida?",
+        "answer": "Sí. Ambos quedan en el sector Ciudad Celeste. Usa el primer redondel para el parque y el punto de La Dorada para el santuario."
+      },
+      "zh": {
+        "history": "公园位于蔚蓝城入口，人工湖、绿地与儿童游乐区适合安排一段户外休息。",
+        "walk": "从蔚蓝城岔口进入莱昂·费夫雷斯·科尔德罗大道，在第一个环岛左转。入园后先到人工湖，最后到儿童区。",
+        "photo": "留在湖边步道上，以栽有植物的岸边作前景拍摄水面。",
+        "question": "可以把公园和圣堂排在同一天吗？",
+        "answer": "可以，两处同在蔚蓝城片区。去公园使用第一个环岛定位，去圣堂使用拉多拉达的景点定位。"
+      }
+    }
+  },
+  {
+    "slug": "teatro-centro-de-arte",
+    "names": {
+      "en": "León Febres-Cordero Theatre and Arts Centre",
+      "es": "Teatro Centro de Arte León Febres-Cordero",
+      "zh": "莱昂·费夫雷斯·科尔德罗艺术中心剧院"
+    },
+    "address": "Av. Carlos Julio Arosemena, km 4.5 vía a la Costa",
+    "manager": "ingeArts",
+    "source": "https://www.teatrocentrodearte.org/teatrocentrodearte",
+    "related": [
+      "parque-central-los-ceibos",
+      "plaza-guayarte"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil’s Teatro Centro de Arte stages concerts, plays and other cultural events in a complex with a main auditorium and an experimental theatre.",
+        "walk": "Arrive at the Avenida Carlos Julio Arosemena entrance, check your ticket for the hall, and use the foyer to find your seating section.",
+        "photo": "Frame the name on the exterior before the show. Ask the venue about photography inside.",
+        "question": "Is this the same venue as the theatre in Parque Forestal?",
+        "answer": "Use the full name Teatro Centro de Arte León Febres-Cordero and the km 4.5 pin. Teatro Centro Cívico Eloy Alfaro is a separate venue."
+      },
+      "es": {
+        "history": "El Teatro Centro de Arte de Guayaquil presenta conciertos, teatro y otras actividades culturales en un complejo con sala principal y sala experimental.",
+        "walk": "Llega por la avenida Carlos Julio Arosemena, mira en la entrada qué sala figura en tu boleto y localiza tu sector desde el vestíbulo.",
+        "photo": "Encuadra el nombre del teatro en la fachada antes de la función. Consulta las reglas de fotografía interior.",
+        "question": "¿Es el mismo recinto que el teatro del Parque Forestal?",
+        "answer": "Usa el nombre completo Teatro Centro de Arte León Febres-Cordero y el punto del km 4,5. El Teatro Centro Cívico Eloy Alfaro está en otro lugar."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术中心剧院设有主剧场和实验剧场，定期举办音乐会、戏剧和其他文化活动。",
+        "walk": "从卡洛斯·胡利奥·阿罗塞梅纳大道入口抵达，进门核对票上的剧场，再通过门厅找到座位区域。",
+        "photo": "开演前可把外墙上的剧院名称拍下来。室内拍摄规则请向剧院咨询。",
+        "question": "这里是森林公园里的那座剧院吗？",
+        "answer": "导航时输入莱昂·费夫雷斯·科尔德罗艺术中心剧院全名，认准 4.5 公里处的定位。埃洛伊·阿尔法罗市民中心剧院位于另一处。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-lagos",
+    "names": {
+      "en": "Plaza Lagos Town Center",
+      "es": "Plaza Lagos Town Center",
+      "zh": "拉戈斯湖畔广场"
+    },
+    "address": "Km 6.5 vía Puntilla–Samborondón",
+    "manager": "plazaLagos",
+    "source": "https://www.plazalagos.com.ec/",
+    "related": [
+      "teatro-sanchez-aguilar",
+      "parque-bicentenario-samborondon"
+    ],
+    "city": "Samborondón",
+    "text": {
+      "en": {
+        "history": "Plaza Lagos is a lakeside dining and shopping complex on the Samborondón corridor, with pedestrian passages linking its garden, waterfront and island sections.",
+        "walk": "Enter from km 6.5, walk from the garden section to the lakeside promenade, then continue toward the island-side shops.",
+        "photo": "Photograph the reflections and buildings from the promenade and leave a clear route past the restaurant terraces.",
+        "question": "Can I go just for a walk or coffee?",
+        "answer": "You can use the plaza as a short lakeside stop. Check the individual café or restaurant before planning around a meal."
+      },
+      "es": {
+        "history": "Plaza Lagos es un complejo comercial y gastronómico junto al agua, con pasos peatonales entre los sectores Jardín, Malecón e Isla.",
+        "walk": "Entra por el km 6,5, camina desde Jardín al paseo del Malecón y continúa hacia los locales del sector Isla.",
+        "photo": "Fotografía los reflejos y edificios desde el paseo y deja libre el paso junto a las terrazas.",
+        "question": "¿Puedo pasar solo a caminar o tomar un café?",
+        "answer": "Puedes hacer una parada breve junto al lago. Consulta el horario del café o restaurante si vas a organizar la visita alrededor de una comida."
+      },
+      "zh": {
+        "history": "拉戈斯广场位于桑博龙东交通走廊上，步行通道把花园区、滨水区和岛区的餐厅与商铺连在一起。",
+        "walk": "从公路 6.5 公里处进入，由花园区走到滨水步道，然后去岛区的商铺。",
+        "photo": "从步道拍摄建筑与水中倒影，经过餐厅露台时给行人留出空间。",
+        "question": "可以只来走走或喝咖啡吗？",
+        "answer": "可以把这里排作湖边短停。如果想顺便用餐，先看咖啡馆或餐厅自己的营业时间。"
+      }
+    }
+  },
+  {
+    "slug": "puerto-hondo",
+    "names": {
+      "en": "Puerto Hondo Mangrove Recreation Area",
+      "es": "Balneario de Puerto Hondo",
+      "zh": "洪多港红树林休闲区"
+    },
+    "address": "Recinto Puerto Hondo, acceso desde Vía a la Costa",
+    "manager": "city",
+    "source": "https://www.rts.com.ec/noticia/conocemos-el-centro-recreacional-puerto-hondo/",
+    "related": [
+      "cerro-blanco",
+      "parque-lago"
+    ],
+    "text": {
+      "en": {
+        "history": "Puerto Hondo is a waterside community west of Guayaquil with an estuary boardwalk and family recreation next to the mangroves.",
+        "walk": "Turn off Vía a la Costa for the community, start at the public recreation area, and follow the visitor walkway to the estuary edge.",
+        "photo": "From the walkway, frame the water and the mangrove roots when the tide exposes them.",
+        "question": "Can I hire a kayak on the day?",
+        "answer": "Ask at the visitor area about current operators, available sessions and life jackets before planning the outing around a paddle."
+      },
+      "es": {
+        "history": "Puerto Hondo es un recinto ribereño al oeste de Guayaquil, con paseo junto al estero y espacios recreativos cerca del manglar.",
+        "walk": "Toma el desvío de la vía a la Costa hacia el recinto, empieza en el área recreativa pública y sigue el paseo hasta el borde del estero.",
+        "photo": "Desde el paseo, encuadra el agua y las raíces del manglar cuando queden al descubierto con la marea.",
+        "question": "¿Puedo alquilar un kayak el mismo día?",
+        "answer": "Pregunta en el área de visitantes por los operadores activos, los turnos y los chalecos antes de organizar la salida alrededor del remo."
+      },
+      "zh": {
+        "history": "洪多港是瓜亚基尔西面的滨水社区，河口步道和家庭休闲区紧邻红树林。",
+        "walk": "从海岸公路转入洪多港社区，先到公共休闲区，再沿访客步道走到河口边。",
+        "photo": "退潮露出红树林根系时，从步道把树根和水面一起拍下来。",
+        "question": "到现场能租皮划艇吗？",
+        "answer": "如果行程以划船为主，先在访客区询问当天营业的服务方、场次和救生衣。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-caraguay",
+    "names": {
+      "en": "Caraguay Municipal Market",
+      "es": "Mercado Municipal Caraguay",
+      "zh": "卡拉瓜伊市政市场"
+    },
+    "address": "Calle H y General Robles, ingreso por Av. Domingo Comín",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/dia-pescador-ecuatoriano-mercado-caraguay-mantiene-vivo-trabajo-tradicion/",
+    "related": [
+      "mercado-central",
+      "parque-forestal"
+    ],
+    "text": {
+      "en": {
+        "history": "Caraguay’s seafood market links Guayaquil’s Barrio Cuba with the fisheries of the Gulf of Guayaquil, with retail stalls beside the working wholesale and dock areas.",
+        "walk": "Approach via Avenida Domingo Comín, enter at Calle H and General Robles, and stay in the public retail aisles to browse the fish and shellfish stalls.",
+        "photo": "Look for the market sign outside. For stall photographs, ask the vendor and keep the aisle clear.",
+        "question": "Which part should I use for a small purchase?",
+        "answer": "Use the retail stalls. Wholesale and delivery areas are set up for bulk purchases and have separate hours."
+      },
+      "es": {
+        "history": "El mercado de mariscos Caraguay conecta el Barrio Cuba con la pesca del golfo de Guayaquil. Los puestos minoristas quedan junto a zonas de mayoreo y muelle de trabajo.",
+        "walk": "Llega por la avenida Domingo Comín, entra por la calle H y General Robles y recorre los pasillos públicos de pescados y mariscos.",
+        "photo": "Busca el letrero del mercado en el exterior. Si quieres fotografiar un puesto, pregunta al vendedor y deja libre el pasillo.",
+        "question": "¿Dónde compro una cantidad pequeña?",
+        "answer": "Ve a los puestos minoristas. Las áreas mayoristas y de descarga tienen su propio horario y atienden compras de volumen."
+      },
+      "zh": {
+        "history": "卡拉瓜伊海鲜市场连起古巴街区与瓜亚基尔湾的渔业。零售摊位旁还有独立的批发区和作业码头。",
+        "walk": "沿多明戈·科明大道进来，在 H 街与罗夫莱斯将军街交会处入场，走对公众开放的鱼虾零售通道。",
+        "photo": "先在外面找市场招牌取景。若想拍摊位，先问摊主，并给通道留出空间。",
+        "question": "只想少量购买，该去哪里？",
+        "answer": "请选择零售摊位。批发与卸货区域约定了各自的作业时段，主要面向大宗采购。"
+      }
+    }
+  },
+  {
+    "slug": "parque-cuatro-ninos-malvinas",
+    "names": {
+      "en": "Cuatro Niños de las Malvinas Memorial Park",
+      "es": "Parque Los Cuatro Niños de las Malvinas",
+      "zh": "马尔维纳斯四孩纪念公园"
+    },
+    "address": "Calle 47A SO y Av. Sixto Durán Borrero, ciudadela Coviem",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-cuatro-ninos-malvinas-reparacion-integral/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-forestal"
+    ],
+    "text": {
+      "en": {
+        "history": "In the Coviem neighbourhood, this renovated public park combines sports courts and play areas with a memorial to Ismael, Josué, Nehemías and Steven.",
+        "walk": "Use the Coviem address, pause at the memorial plaque, then follow the park paths toward the rebuilt courts and play area.",
+        "photo": "Photograph the park layout from a public path and leave space for visitors at the memorial plaque.",
+        "question": "What name should I use to find the park?",
+        "answer": "Use Parque Los Cuatro Niños de las Malvinas and add Coviem. Older listings may still use Parque Coviem."
+      },
+      "es": {
+        "history": "En la ciudadela Coviem, este parque público renovado reúne canchas, juegos y una placa en memoria de Ismael, Josué, Nehemías y Steven.",
+        "walk": "Llega a la dirección en Coviem, detente en la placa y sigue los senderos hacia las canchas y juegos renovados.",
+        "photo": "Fotografía el conjunto desde un sendero público y deja espacio a las personas que visitan la placa.",
+        "question": "¿Con qué nombre busco el parque?",
+        "answer": "Escribe Parque Los Cuatro Niños de las Malvinas y añade Coviem. Algunos mapas antiguos aún muestran Parque Coviem."
+      },
+      "zh": {
+        "history": "这座翻修后的社区公园位于科维耶姆住宅区，设有球场和游乐区，并立碑纪念伊斯梅尔、何苏埃、内赫米亚斯和史蒂文。",
+        "walk": "按科维耶姆社区的地址抵达，先在纪念牌前停留，再沿园路前往翻修后的球场和游乐区。",
+        "photo": "从公共步道拍公园全景，并给在纪念牌前停留的访客留出空间。",
+        "question": "在地图上应该搜什么名称？",
+        "answer": "搜索 Parque Los Cuatro Niños de las Malvinas，并加上 Coviem。旧地图有时仍叫它 Parque Coviem。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-san-agustin",
+    "names": {
+      "en": "San Agustín Church",
+      "es": "Iglesia de San Agustín",
+      "zh": "圣奥古斯丁教堂"
+    },
+    "address": "Luis Urdaneta y Pedro Moncayo",
+    "manager": "augustine",
+    "source": "https://agustinos.ec/parroquia-san-agustin-guayaquil/",
+    "related": [
+      "parque-centenario",
+      "iglesia-san-francisco"
+    ],
+    "text": {
+      "en": {
+        "history": "At Luis Urdaneta and Pedro Moncayo, the Augustinian church opened in 1926 after earlier buildings were lost to fire. Its reinforced-concrete structure marks a change from Guayaquil’s earlier wooden churches.",
+        "walk": "Begin on the public pavement at the corner, take in the façade, then go to the church door. If it is open between services, step inside quietly and look down the central aisle.",
+        "photo": "From the edge of the neighbouring park, use a wider frame for the bell towers and central entrance.",
+        "question": "What feature connects this building to the rebuilding of central Guayaquil?",
+        "answer": "Look at the solid structure and towers. The Augustinians rebuilt in reinforced concrete at this site after fires destroyed earlier churches."
+      },
+      "es": {
+        "history": "En Luis Urdaneta y Pedro Moncayo, el templo agustino inaugurado en 1926 sustituyó a iglesias anteriores destruidas por incendios. Su estructura de hormigón armado marca un cambio frente a la tradición porteña de templos de madera.",
+        "walk": "Comienza en la acera de la esquina, observa la fachada y sigue a la puerta. Si abre entre celebraciones, entra en silencio y mira por el pasillo central.",
+        "photo": "Desde el borde del parque vecino, usa un encuadre amplio para reunir los campanarios y la entrada central.",
+        "question": "¿Qué detalle conecta el edificio con la reconstrucción del centro?",
+        "answer": "Observa la estructura maciza y las torres. Los agustinos reconstruyeron aquí en hormigón armado después de perder otros templos por incendios."
+      },
+      "zh": {
+        "history": "这座位于路易斯·乌达内塔街与佩德罗·蒙卡约街交会处的奥古斯丁会教堂于 1926 年启用。早期教堂毁于火灾，现建筑采用钢筋混凝土，体现了瓜亚基尔教堂从木构向新材料的转变。",
+        "walk": "从街角人行道开始，先看正立面，再走到教堂入口。若礼拜之间开放，可安静入内，沿中轴望向祭坛。",
+        "photo": "站在相邻公园边缘，用广角把钟楼和正门一起拍下来。",
+        "question": "哪一处细节能看出市中心重建的痕迹？",
+        "answer": "可留意厚实的建筑结构和钟楼。早期教堂毁于火灾后，奥古斯丁会在现址用钢筋混凝土重建。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-san-alejo",
+    "names": {
+      "en": "San Alejo Church",
+      "es": "Iglesia de San Alejo",
+      "zh": "圣阿莱霍教堂"
+    },
+    "address": "Eloy Alfaro y Av. Olmedo",
+    "manager": "sanAlejo",
+    "source": "https://www.eluniverso.com/guayaquil/2020/09/14/nota/7977310/iglesia-san-alejo-parque-montalvo-guayaquil-historia/",
+    "related": [
+      "plaza-olmedo",
+      "mercado-central"
+    ],
+    "text": {
+      "en": {
+        "history": "San Alejo faces Juan Montalvo Park near Guayaquil’s Bahía shopping district. The congregation’s roots go back to an eighteenth-century wooden church founded by the Mercedarians.",
+        "walk": "Start on the Juan Montalvo Park side to see the whole front, cross at the marked crossing and approach the church doors.",
+        "photo": "Use the park-side pavement to frame the central pediment and towers, leaving space for shoppers and churchgoers.",
+        "question": "Can I pair this with a short Malecón walk?",
+        "answer": "Yes. Use Avenida Olmedo to connect the church with Plaza Olmedo at the south end of Malecón 2000."
+      },
+      "es": {
+        "history": "San Alejo da al parque Juan Montalvo, cerca de la zona comercial de la Bahía. Sus orígenes se remontan a un templo de madera del siglo XVIII fundado por los mercedarios.",
+        "walk": "Empieza por el lado del parque Juan Montalvo para ver todo el frente, cruza por el paso señalizado y acércate a las puertas del templo.",
+        "photo": "Desde la acera del parque, encuadra el frontón y las torres y deja paso a compradores y feligreses.",
+        "question": "¿Puedo combinarlo con un paseo corto por el malecón?",
+        "answer": "Sí. Sigue la avenida Olmedo entre el templo y la Plaza Olmedo, en el extremo sur del Malecón 2000."
+      },
+      "zh": {
+        "history": "圣阿莱霍教堂面向胡安·蒙塔尔沃公园，邻近瓜亚基尔巴伊亚商业区。堂区的历史可追溯到十八世纪，由仁慈会修建的木构教堂。",
+        "walk": "先站在胡安·蒙塔尔沃公园一侧看完整立面，经人行横道过街，再走到教堂门口。",
+        "photo": "从公园旁的人行道把中央山花与两侧塔楼一起拍下，并给购物者和来礼拜的人留出通道。",
+        "question": "能顺路去滨河长廊走一段吗？",
+        "answer": "可以沿奥尔梅多大道步行到奥尔梅多广场，从马雷孔 2000 长廊的南端接着走。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-divino-nino-duran",
+    "names": {
+      "en": "Divino Niño Co-Cathedral and Sanctuary",
+      "es": "Concatedral Santuario del Divino Niño",
+      "zh": "杜兰圣婴共主教座堂"
+    },
+    "address": "Calle Pedro Menéndez",
+    "manager": "sanJacinto",
+    "source": "https://sites.google.com/view/concsantuariodivinonino/horarios",
+    "related": [
+      "estacion-duran",
+      "aerovia"
+    ],
+    "city": "Durán",
+    "text": {
+      "en": {
+        "history": "Durán’s Divino Niño sanctuary is a co-cathedral of the Diocese of San Jacinto and the centre of a Christmas procession that draws worshippers from across the area.",
+        "walk": "Arrive on Pedro Menéndez, pause in front of the sanctuary, and use the main doors if open. During a service, follow the parish’s directions on where to sit.",
+        "photo": "Take a wide view from the front approach before or after Mass. During processions keep the entrance and processional route clear.",
+        "question": "How does the 25th affect a visit?",
+        "answer": "The sanctuary posts additional Masses on the 25th of each month. The December 25 procession attracts crowds, so allow extra time and check local access."
+      },
+      "es": {
+        "history": "El Santuario del Divino Niño de Durán es concatedral de la Diócesis de San Jacinto y punto de referencia de una procesión navideña que convoca a fieles de toda la zona.",
+        "walk": "Llega por Pedro Menéndez, detente frente al santuario y entra por las puertas principales si están abiertas. Durante el culto, sigue las indicaciones de la parroquia para sentarte.",
+        "photo": "Toma una vista abierta desde el acceso antes o después de misa. En días de procesión, deja libre el paso de fieles.",
+        "question": "¿Cómo cambia la visita el día 25?",
+        "answer": "El santuario anuncia más misas el 25 de cada mes. La procesión del 25 de diciembre reúne a mucha gente, así que prevé más tiempo y revisa los accesos."
+      },
+      "zh": {
+        "history": "杜兰圣婴圣堂是圣哈辛托教区的共主教座堂。每年圣诞节，当地信众聚集于此参加圣婴巡游。",
+        "walk": "从佩德罗·梅嫩德斯街抵达，在教堂正面稍作停留，开门时由正门入内。礼拜期间按堂区指引就座。",
+        "photo": "弥撒前后可从入口外拍摄正面全景。巡游时请给信众和队伍留出通道。",
+        "question": "每月 25 日到访有什么变化？",
+        "answer": "圣堂每月 25 日会增加弥撒场次。12 月 25 日还有大型巡游，建议多留时间并留意交通安排。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-roberto-gilbert",
+    "names": {
+      "en": "Roberto Gilbert Riverwalk",
+      "es": "Malecón Roberto Gilbert",
+      "zh": "罗伯托·吉尔伯特滨河步道"
+    },
+    "address": "Ciudadela Abel Gilbert 3, junto a la terminal Durán de la Aerovía",
+    "manager": "duran",
+    "source": "https://guayas.gob.ec/cantones-2/duran/",
+    "related": [
+      "aerovia",
+      "estacion-duran"
+    ],
+    "city": "Durán",
+    "text": {
+      "en": {
+        "history": "This Durán riverwalk follows the eastern bank of the Guayas. The cable-car terminal at one end makes the promenade a useful short stop on a cross-river trip.",
+        "walk": "Start beside the Durán Aerovía terminal, take the pedestrian path along the river rail, and turn back wherever the public stretch ends.",
+        "photo": "From the rail, aim across the water or along the line of the promenade. Leave clear space around the station entrance.",
+        "question": "Will the cable car take me straight to the railway station?",
+        "answer": "The Durán cable-car terminal is beside this riverwalk. Use a separate destination for the heritage railway station and check the street connection."
+      },
+      "es": {
+        "history": "Este paseo de Durán sigue la orilla oriental del Guayas. La terminal de la Aerovía en un extremo permite aprovechar el malecón como parada breve al cruzar el río.",
+        "walk": "Empieza junto a la terminal Durán, sigue el paseo de la baranda y regresa donde termine el tramo público habilitado.",
+        "photo": "Desde la baranda, encuadra la otra orilla o la línea del paseo. Deja libre el acceso de la terminal.",
+        "question": "¿La Aerovía me deja en la estación del tren?",
+        "answer": "La terminal de la Aerovía queda junto a este malecón. Marca aparte la estación patrimonial del tren y revisa la conexión por calle."
+      },
+      "zh": {
+        "history": "这条杜兰滨河步道沿瓜亚斯河东岸展开，一端靠近空中缆车杜兰站，适合跨河行程中短暂停留。",
+        "walk": "从空中缆车杜兰站旁出发，沿河边栏杆走，到公共开放路段尽头时折返。",
+        "photo": "可从栏杆旁拍摄对岸水景，或沿步道方向构图，同时给站口留出通行空间。",
+        "question": "乘空中缆车能直接到铁路车站吗？",
+        "answer": "缆车杜兰站就在滨河步道旁。去历史铁路站时请另设目的地，查询两站间的地面接驳。"
+      }
+    }
+  },
+  {
+    "slug": "teatro-centro-civico-eloy-alfaro",
+    "names": {
+      "en": "Eloy Alfaro Civic Theatre",
+      "es": "Teatro Centro Cívico Eloy Alfaro",
+      "zh": "埃洛伊·阿尔法罗市民中心剧院"
+    },
+    "address": "Av. Quito y Venezuela, Parque Forestal",
+    "manager": "orchestra",
+    "source": "https://osg.gob.ec/eventos/",
+    "related": [
+      "parque-forestal",
+      "teatro-centro-de-arte"
+    ],
+    "text": {
+      "en": {
+        "history": "This theatre in Guayaquil’s Parque Forestal hosts Guayaquil Symphony Orchestra performances. A broad entrance plaza fronts the theatre’s distinctive angular roof.",
+        "walk": "Start at the Parque Forestal side of Avenida Quito, cross the paved forecourt to the signed entrance, then check the event notice for the foyer and doors.",
+        "photo": "From the forecourt, step back to include the theatre name and sloped roof in one frame.",
+        "question": "Which address should I use for a symphony concert?",
+        "answer": "Use your event listing. The orchestra also plays at Teatro Centro de Arte, a separate venue on the western side of Guayaquil."
+      },
+      "es": {
+        "history": "Este teatro del Parque Forestal acoge funciones de la Orquesta Sinfónica de Guayaquil. Una explanada precede al acceso y a la cubierta angulosa del edificio.",
+        "walk": "Empieza en el lado del Parque Forestal de la avenida Quito, cruza la explanada hasta el ingreso señalizado y consulta el aviso del evento para localizar el vestíbulo.",
+        "photo": "Aléjate unos pasos en la explanada para encuadrar el nombre del teatro y la cubierta inclinada.",
+        "question": "¿Qué dirección uso para un concierto sinfónico?",
+        "answer": "Usa la dirección de tu función. La orquesta también actúa en el Teatro Centro de Arte, otro recinto al oeste de Guayaquil."
+      },
+      "zh": {
+        "history": "这座剧院位于瓜亚基尔森林公园内，是瓜亚基尔交响乐团的演出场地之一。入口前有开阔的广场，抬头能看到剧院棱角分明的屋顶。",
+        "walk": "从基多大道的森林公园一侧进入，穿过铺装广场，到有剧院名称的入口，按演出告示找门厅和入场门。",
+        "photo": "在广场上后退几步，把剧院名称和斜面屋顶一同拍下。",
+        "question": "去听交响乐应该用哪个地址导航？",
+        "answer": "以该场演出的节目单为准。交响乐团也在市区西侧的艺术中心剧院演出，两处场馆各有入口。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-san-jose",
+    "names": {
+      "en": "San José Rectoral Church",
+      "es": "Iglesia Rectoral San José",
+      "zh": "圣若瑟教堂"
+    },
+    "address": "Av. Eloy Alfaro, entre Huancavilca y Manabí",
+    "manager": "church",
+    "source": "https://docomomo.ec/iglesia-san-jose-de-la-compania-de-jesus/",
+    "related": [
+      "iglesia-san-alejo",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "San José stands in Guayaquil’s former shipyard district. Francisco Manrique designed the early twentieth-century nave, and Francesco Maccaferri designed the later street façade.",
+        "walk": "Approach from Eloy Alfaro, first look at the front near Manabí, then walk the block toward Huancavilca to compare the windows along the nave.",
+        "photo": "Choose an open pavement corner to fit both the front and the long side of the building in one shot.",
+        "question": "What should I look for if the church doors are closed?",
+        "answer": "Compare the detailed street front with the repeated arched openings along the nave. They belong to different phases of the project."
+      },
+      "es": {
+        "history": "San José se levanta en el antiguo barrio del Astillero. Francisco Manrique diseñó la nave a principios del siglo XX y Francesco Maccaferri proyectó la fachada posterior.",
+        "walk": "Acércate por Eloy Alfaro, mira primero el frente cerca de Manabí y camina hacia Huancavilca para comparar las ventanas de la nave.",
+        "photo": "Busca un ángulo despejado en la acera para incluir fachada y lateral en una misma foto.",
+        "question": "¿En qué me fijo si encuentro el templo cerrado?",
+        "answer": "Compara el detalle del frente con la sucesión de vanos arqueados de la nave. Corresponden a etapas distintas del proyecto."
+      },
+      "zh": {
+        "history": "圣若瑟教堂位于瓜亚基尔旧船厂街区。二十世纪初的中殿由弗朗西斯科·曼里克设计，临街立面后来由弗朗切斯科·马卡费里设计。",
+        "walk": "沿埃洛伊·阿尔法罗大道抵达，先在马纳维街附近看正面，再往万卡维尔卡街方向走，观察中殿一侧的窗户。",
+        "photo": "在人行道较开阔的街角取景，把正立面和侧墙一起拍下。",
+        "question": "教堂关门时，外观有哪些看点？",
+        "answer": "可比较雕饰丰富的临街立面和中殿侧面成列的拱形开口，两者出自不同的建造阶段。"
+      }
+    }
+  },
+  {
+    "slug": "parque-espana",
+    "names": {
+      "en": "España Park",
+      "es": "Parque España",
+      "zh": "西班牙公园"
+    },
+    "address": "Chile y Portete, entre Chimborazo y General Gómez",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/mantenimiento-parques-plazas-centro-guayaquil/",
+    "related": [
+      "parque-chile",
+      "iglesia-san-alejo"
+    ],
+    "text": {
+      "en": {
+        "history": "Parque España is a neighbourhood green space within the street grid of southern Guayaquil. Its planted public areas provide a short pause between the Astillero neighbourhood and the city centre.",
+        "walk": "Begin at Chile and Portete, walk the public perimeter toward Chimborazo, then turn back near General Gómez or continue on your neighbourhood route.",
+        "photo": "Frame the trees with the surrounding street façades from a pavement corner, without stepping into traffic.",
+        "question": "How do I distinguish it from Parque Chile?",
+        "answer": "Use Portete and Chile for Parque España. Parque Chile is a separate stop by Capitán Nájera and Noguchi."
+      },
+      "es": {
+        "history": "El Parque España es un espacio verde de barrio dentro de la cuadrícula del sur de Guayaquil. Sus áreas ajardinadas sirven para una pausa entre el Astillero y el centro.",
+        "walk": "Empieza en Chile y Portete, sigue el perímetro público hacia Chimborazo y regresa desde General Gómez o continúa por el barrio.",
+        "photo": "Encuadra los árboles y las fachadas desde una esquina de la acera, sin bajar a la calzada.",
+        "question": "¿Cómo lo distingo del parque Chile?",
+        "answer": "Para el Parque España, marca Portete y Chile. El Parque Chile está en otro punto, junto a Capitán Nájera y Noguchi."
+      },
+      "zh": {
+        "history": "西班牙公园是瓜亚基尔南部街区中的一处社区绿地，适合在旧船厂街区与市中心之间停一停。",
+        "walk": "从智利街与波尔特特街的交叉口开始，沿公园外围走向钦博拉索街。到戈麦斯将军街一侧可折返，也可接着逛街区。",
+        "photo": "站在街角人行道上，把树木与周边街道的建筑立面拍在一起。",
+        "question": "怎么区分西班牙公园和智利公园？",
+        "answer": "西班牙公园在波尔特特街与智利街交会处。智利公园则在纳赫拉上尉街与诺古奇街附近。"
+      }
+    }
+  },
+  {
+    "slug": "centro-cultural-mz14",
+    "names": {
+      "en": "MZ14 Cultural Centre",
+      "es": "Centro Cultural MZ14",
+      "zh": "MZ14 文化中心"
+    },
+    "address": "Av. 9 de Octubre y Panamá",
+    "manager": "uartes",
+    "source": "https://mz14.uartes.edu.ec/inicio/el-centro/el-edificio/",
+    "related": [
+      "calle-panama",
+      "plaza-san-francisco"
+    ],
+    "text": {
+      "en": {
+        "history": "The Universidad de las Artes uses this 1936 heritage building for exhibitions, screenings and performances. The main entrance is on the corner of Avenida 9 de Octubre and Calle Panamá.",
+        "walk": "Start on the 9 de Octubre corner to see the exterior. Go to the entrance listed for your event and find the room or gallery by name inside.",
+        "photo": "From across Calle Panamá, use the corner perspective to show both street elevations. Leave room for people entering the building.",
+        "question": "Which entrance should I use for an event?",
+        "answer": "Start at 9 de Octubre and Panamá unless the listing directs you to the alternate entrance at José de Paula Ycaza and Malecón Simón Bolívar."
+      },
+      "es": {
+        "history": "La Universidad de las Artes utiliza este edificio patrimonial de 1936 para exposiciones, proyecciones y funciones. La entrada principal queda en la esquina de 9 de Octubre y Panamá.",
+        "walk": "Empieza en la esquina de 9 de Octubre para ver el exterior. Usa la entrada indicada para tu actividad y busca la sala o galería por su nombre.",
+        "photo": "Desde el otro lado de Panamá, encuadra la esquina de modo que se vean los dos frentes y deja libre el acceso.",
+        "question": "¿Por qué entrada se llega a un evento?",
+        "answer": "Usa 9 de Octubre y Panamá, salvo que la ficha indique el ingreso alterno por José de Paula Ycaza y Malecón Simón Bolívar."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术大学把这栋建于 1936 年的历史建筑改作文化中心，举办展览、放映和现场演出。正门位于十月九日大道与巴拿马街交叉口。",
+        "walk": "先在十月九日大道的街角看外观，再按活动告示从指定入口进入，按名称找展厅或放映室。",
+        "photo": "站在巴拿马街对面，让街角两侧的立面都入镜，给出入的人留出通道。",
+        "question": "参加活动应该从哪个入口进去？",
+        "answer": "通常从十月九日大道与巴拿马街交叉口走。若活动页指定备用入口，就从何塞·德保拉·伊卡萨街与西蒙·玻利瓦尔滨河大道交会处进入。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-de-los-teatros",
+    "names": {
+      "en": "Theatres Square",
+      "es": "Plaza de los Teatros",
+      "zh": "剧院广场"
+    },
+    "address": "Calle Panamá, entre Imbabura y Tomás Martínez",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/arte-musica-teatro-tomaron-plaza-teatros-festival-guayaco/",
+    "related": [
+      "calle-panama",
+      "museo-cacao"
+    ],
+    "text": {
+      "en": {
+        "history": "Theatres Square is an outdoor cultural venue on Calle Panamá. The city has used the plaza for local theatre, music and dance, including Festival Guayaco.",
+        "walk": "From the Imbabura corner, walk to the open area between Imbabura and Tomás Martínez. During a programme, approach from the pedestrian edge and follow the event layout.",
+        "photo": "Use the edge of the plaza for a wide shot showing the performers and public space when an event is underway.",
+        "question": "Is there always a performance in the plaza?",
+        "answer": "Use Guayaquil’s cultural announcements to find scheduled events. On other days, make it a short outdoor stop on the Calle Panamá walk."
+      },
+      "es": {
+        "history": "La Plaza de los Teatros es un espacio cultural al aire libre sobre Panamá. El Municipio la ha usado para teatro, música y danza, como en el Festival Guayaco.",
+        "walk": "Desde Imbabura, camina hasta el espacio abierto entre esa calle y Tomás Martínez. Durante un evento, entra por el borde peatonal y sigue la distribución señalada.",
+        "photo": "Desde un lateral, encuadra a los artistas y la plaza cuando se realice una actividad.",
+        "question": "¿La plaza siempre tiene funciones?",
+        "answer": "Consulta las convocatorias culturales de Guayaquil. Los demás días, úsala como parada breve al recorrer la calle Panamá."
+      },
+      "zh": {
+        "history": "剧院广场是巴拿马街上的露天文化空间。瓜亚基尔市曾在这里举办瓜亚科节等活动，安排戏剧、音乐和舞蹈表演。",
+        "walk": "从因巴布拉街口走到它与托马斯·马丁内斯街之间的开阔地。遇到活动时，可从人行区域进入，按现场布置选位置。",
+        "photo": "有表演时，从广场侧面向内取景，可把演员和开放的广场空间一起拍下来。",
+        "question": "这里每天都有演出吗？",
+        "answer": "演出日期请查瓜亚基尔市的文化活动公告。没有节目时，可把广场当作巴拿马街步行路线上的短暂停留点。"
+      }
+    }
+  },
+  {
+    "slug": "polifuncional-puerto-lisa",
+    "names": {
+      "en": "Puerto Lisa Community and Water Park",
+      "es": "Polifuncional Puerto Lisa",
+      "zh": "利萨港社区水上乐园"
+    },
+    "address": "Calle Octava y Venezuela, Suburbio de Guayaquil",
+    "manager": "dase",
+    "source": "https://guayaquil.gob.ec/terapias-talleres-capacitacion-servicios-ofrece-polifuncional-puerto-lisa/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "Puerto Lisa combines an aquatic play area and sports space with municipal community programmes in Guayaquil’s Suburbio neighbourhood.",
+        "walk": "Enter at Octava and Venezuela, ask which recreation areas are operating, then follow the signed route to the aquatic or sports area.",
+        "photo": "Frame the pool and play structures from a dry public area, keeping walkways clear and avoiding close-ups of children.",
+        "question": "Do the playground, pool and courses share a schedule?",
+        "answer": "Each has a distinct schedule. Consult the municipal notice for the pool and ask the centre about class registration and sports facilities."
+      },
+      "es": {
+        "history": "El Polifuncional Puerto Lisa combina juegos acuáticos y espacios deportivos con servicios comunitarios municipales en el Suburbio de Guayaquil.",
+        "walk": "Entra por Octava y Venezuela, pregunta qué áreas de recreación están habilitadas y sigue el acceso señalado hacia la zona acuática o deportiva.",
+        "photo": "Encuadra la piscina y los juegos desde una zona seca de paso público, sin obstruir la circulación ni hacer primeros planos de menores.",
+        "question": "¿Los juegos, la piscina y los cursos tienen el mismo horario?",
+        "answer": "Cada servicio tiene su horario. Revisa el aviso municipal para la piscina y pregunta en el centro por los cursos y las áreas deportivas."
+      },
+      "zh": {
+        "history": "利萨港社区活动中心位于瓜亚基尔苏布尔维奥街区，汇集儿童戏水区、运动场和市政社区服务。",
+        "walk": "从第八街与委内瑞拉街交叉口进入，先问当天开放哪些区域，再按指示走到戏水区或运动区。",
+        "photo": "从干燥的公共区域拍摄泳池和戏水设施，给通道留出空间，避免拍摄儿童特写。",
+        "question": "游乐区、泳池和课程用的是同一张时刻表吗？",
+        "answer": "各项服务分开安排。泳池请查看市政公告，课程报名和场地安排可到中心咨询。"
+      }
+    }
+  },
+  {
+    "slug": "biblioteca-de-las-artes",
+    "names": {
+      "en": "Library of the Arts",
+      "es": "Biblioteca de las Artes",
+      "zh": "艺术图书馆"
+    },
+    "address": "Pichincha y Aguirre",
+    "manager": "uartesLibrary",
+    "source": "https://concurso.uartes.edu.ec/media/normativa_documentacion/2023/07/08/normativa_20237811029.pdf#page=105",
+    "related": [
+      "biblioteca-municipal",
+      "centro-cultural-mz14"
+    ],
+    "text": {
+      "en": {
+        "history": "The Universidad de las Artes turned a former bank at Pichincha and Aguirre into a public arts library. Read in the restored building and explore its collections on art and local cultural history.",
+        "walk": "Begin on the corner of Pichincha and Aguirre to look at the exterior. At the entrance, ask for the reading area or the El Telégrafo collection, depending on your interests.",
+        "photo": "Use the opposite pavement to frame both street elevations. Ask library staff before photographing the reading rooms.",
+        "question": "Can I visit if I am not a student?",
+        "answer": "Yes. The library publishes public opening hours. If you want to consult the El Telégrafo collection or visit Sala Ría, look up that space’s schedule separately."
+      },
+      "es": {
+        "history": "La Universidad de las Artes convirtió un antiguo banco en la esquina de Pichincha y Aguirre en una biblioteca pública especializada en artes. El edificio rehabilitado alberga salas de lectura y fondos sobre la cultura local.",
+        "walk": "Empieza en Pichincha y Aguirre para ver el exterior. Al entrar, pregunta por la sala de lectura o por el Fondo El Telégrafo, según tu interés.",
+        "photo": "Desde la acera opuesta, encuadra los dos frentes. Consulta al personal antes de fotografiar las salas de lectura.",
+        "question": "¿Puedo visitar la biblioteca sin ser estudiante?",
+        "answer": "Sí. La biblioteca publica horarios para el público general. Para consultar el Fondo El Telégrafo o visitar Sala Ría, revisa el horario específico del espacio."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术大学把皮钦查街与阿吉雷街交会处的原银行大楼改为公共艺术图书馆。修缮后的馆内设有阅览区和本地文化馆藏。",
+        "walk": "先在皮钦查街与阿吉雷街的街角看外观。进门后可按兴趣询问公共阅览区或《电讯报》馆藏的位置。",
+        "photo": "从对面人行道取景，可以把街角两侧的立面拍在一起。进入阅览区拍照前请向工作人员询问。",
+        "question": "不是艺术大学的学生也能进吗？",
+        "answer": "可以，图书馆公布了面向公众的开放时间。《电讯报》馆藏和 Sala Ría 展厅各有时段，需要分别查看。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-cristo-del-consuelo",
+    "names": {
+      "en": "Christ of Consolation Sanctuary",
+      "es": "Santuario Cristo del Consuelo",
+      "zh": "慰藉基督圣堂"
+    },
+    "address": "Lizardo García y calle A",
+    "manager": "cristoParish",
+    "source": "https://guayaquil.gob.ec/fe-seguridad-marcaron-procesion-cristo-consuelo-guayaquil/",
+    "related": [
+      "iglesia-san-jose",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "The Christ of Consolation Sanctuary in southwest Guayaquil is the starting point of a major Good Friday procession. On an ordinary day, the corner of Lizardo García and calle A is a short visit for the church exterior and worship.",
+        "walk": "Approach along Lizardo García and pause at calle A to see the front. Follow the parish’s directions to enter if the church is open.",
+        "photo": "Frame the church from the opposite pavement and leave the immediate steps clear for worshippers.",
+        "question": "Does the procession finish at the church?",
+        "answer": "The 2026 procession started here and finished at the Monumento de la Fe in Cisne II. Check the city’s route and traffic plan for the year you visit."
+      },
+      "es": {
+        "history": "El Santuario Cristo del Consuelo, al suroeste de Guayaquil, es el punto de salida de una de las grandes procesiones del Viernes Santo. En un día habitual, la esquina de Lizardo García y la calle A permite una parada breve para ver el templo o asistir al culto.",
+        "walk": "Llega por Lizardo García y detente en la calle A para ver el frente. Si el templo abre, sigue las indicaciones parroquiales para entrar.",
+        "photo": "Fotografía el frente desde la acera de enfrente y deja libre la escalinata para los feligreses.",
+        "question": "¿La procesión termina en el templo?",
+        "answer": "En 2026 salió del santuario y terminó en el Monumento de la Fe, en Cisne II. Consulta el recorrido y el plan vial del año de tu visita."
+      },
+      "zh": {
+        "history": "慰藉基督圣堂位于瓜亚基尔西南部，是当地圣周五大型巡游的起点。平日走到利萨尔多·加西亚街和 A 街交叉口，可以短暂停留看教堂外观或参加礼拜。",
+        "walk": "沿利萨尔多·加西亚街到 A 街拐角，先看看教堂正面。圣堂开放时按堂区指引进入。",
+        "photo": "从街对面的人行道拍建筑正面，把门前台阶留给出入的信众。",
+        "question": "巡游会回到这座教堂结束吗？",
+        "answer": "2026 年巡游从圣堂出发，在西斯内二区的信仰纪念碑结束。出发前查一下到访当年的路线和交通安排。"
+      }
+    }
+  },
+  {
+    "slug": "espacio-muegano-teatro",
+    "names": {
+      "en": "Muégano Theatre Space",
+      "es": "Espacio Muégano Teatro",
+      "zh": "穆埃加诺剧场"
+    },
+    "address": "Callejón Magallanes, a la altura de Tomás Martínez",
+    "manager": "muegano",
+    "source": "https://sensorial.org.ec/mapeo/teatro/espacios-de-presentacion-teatro/",
+    "related": [
+      "plaza-de-los-teatros",
+      "centro-cultural-mz14"
+    ],
+    "text": {
+      "en": {
+        "history": "This independent theatre is tucked into Callejón Magallanes, near the Calle Panamá cultural corridor. Muégano stages contemporary performing arts in an intimate venue.",
+        "walk": "Approach from Tomás Martínez and follow the short Callejón Magallanes segment to the named theatre door. For a performance, arrive before the posted door time.",
+        "photo": "Use a pavement-side view of the street-level glass frontage and leave the entrance clear for the audience.",
+        "question": "Can I visit the inside without a performance ticket?",
+        "answer": "Check the programme or contact the venue. Entry is tied to the announced performance, workshop or other public activity."
+      },
+      "es": {
+        "history": "Este teatro independiente ocupa un local del callejón Magallanes, cerca del corredor cultural de la calle Panamá. Muégano presenta artes escénicas contemporáneas en una sala de formato íntimo.",
+        "walk": "Acércate desde Tomás Martínez y sigue el tramo corto del callejón Magallanes hasta la puerta señalizada. Si vas a una función, llega antes de la apertura anunciada.",
+        "photo": "Encuadra la fachada acristalada desde un lateral y deja libre el ingreso para el público.",
+        "question": "¿Puedo ver el interior sin entrada para una función?",
+        "answer": "Consulta la cartelera o contacta con el espacio. El ingreso corresponde a las funciones, talleres u otras actividades públicas anunciadas."
+      },
+      "zh": {
+        "history": "这座独立剧场位于麦哲伦小巷，离巴拿马街文化走廊很近。穆埃加诺剧团在紧凑的室内场地呈现当代表演作品。",
+        "walk": "从托马斯·马丁内斯街走进麦哲伦小巷，找到标有剧场名称的门。看演出时按公告提早到场。",
+        "photo": "可从街面一侧拍摄底层玻璃立面，注意给排队的观众留出进门通道。",
+        "question": "没有演出票能进去看看吗？",
+        "answer": "请先看节目单或联系剧场。室内开放通常随公开演出、工作坊或其他活动安排。"
+      }
+    }
+  },
+  {
+    "slug": "monumento-de-la-fe",
+    "names": {
+      "en": "Monument of Faith",
+      "es": "Monumento de la Fe",
+      "zh": "信仰纪念碑"
+    },
+    "address": "Av. Francisco Paredes Herrera, Cisne II",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/fe-seguridad-marcaron-procesion-cristo-consuelo-guayaquil/",
+    "related": [
+      "santuario-cristo-del-consuelo",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "In the Cisne II neighbourhood of southwest Guayaquil, the Monument of Faith holds the large Christ of Consolation sculpture. It marks the destination of the Good Friday procession that starts at the sanctuary in calle A.",
+        "walk": "Use the Cisne II destination on Avenida Francisco Paredes Herrera. Begin at street level, follow the signed public access, and return the same way after viewing the statue.",
+        "photo": "Take a few steps back on the public forecourt for a vertical frame that includes the sculpture and its base.",
+        "question": "Is the sculpture at the church entrance?",
+        "answer": "The sculpture stands in Cisne II. The sanctuary on Lizardo García and calle A is the starting point of the procession and has its own map pin."
+      },
+      "es": {
+        "history": "En Cisne II, al suroeste de Guayaquil, el Monumento de la Fe sostiene la gran escultura del Cristo del Consuelo. Es el punto de llegada de la procesión del Viernes Santo que parte del santuario en la calle A.",
+        "walk": "Marca Cisne II en la avenida Francisco Paredes Herrera. Empieza a nivel de la calle, sigue el acceso público señalado y regresa por el mismo camino después de ver la escultura.",
+        "photo": "Desde la explanada pública, retrocede unos pasos para incluir la escultura y su base en un encuadre vertical.",
+        "question": "¿La escultura está en la entrada del templo?",
+        "answer": "La escultura está en Cisne II. El santuario de Lizardo García y calle A es el punto de partida de la procesión y tiene su propia ubicación en el mapa."
+      },
+      "zh": {
+        "history": "信仰纪念碑位于瓜亚基尔西南部的西斯内二区，矗立着大型慰藉基督雕像。圣周五巡游从 A 街的慰藉基督圣堂出发，以这里为终点。",
+        "walk": "导航到弗朗西斯科·帕雷德斯·埃雷拉大道的西斯内二区入口。从街面按标识走公共通道，看完雕像后可原路返回。",
+        "photo": "在公共前广场上后退几步，竖拍可把雕像和基座一起纳入画面。",
+        "question": "雕像就在圣堂门口吗？",
+        "answer": "雕像位于西斯内二区。利萨尔多·加西亚街与 A 街交叉口的圣堂是巡游起点，在地图上有独立定位。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-la-victoria",
+    "names": {
+      "en": "Our Lady of Mount Carmel Church – La Victoria",
+      "es": "Iglesia Nuestra Señora del Carmen – La Victoria",
+      "zh": "卡尔梅尔圣母教堂（拉维多利亚）"
+    },
+    "address": "Av. Quito 1362 y 10 de Agosto",
+    "manager": "carmel",
+    "source": "https://viajaquil.wixsite.com/viajaquil/i-victoria-nuestra-senora-de",
+    "related": [
+      "parque-centenario",
+      "mercado-central"
+    ],
+    "text": {
+      "en": {
+        "history": "Facing Parque Victoria on Avenida Quito, this Carmelite parish is known locally as La Victoria. The street frontage and towers provide an architectural stop between the Central Market and Parque Centenario.",
+        "walk": "Start at Avenida Quito and 10 de Agosto. See the front from the public pavement across the avenue, then cross at the pedestrian crossing to reach the parish entrance.",
+        "photo": "Stand at the park-side corner on the pavement, away from traffic, to frame the towers and central doorway.",
+        "question": "Does La Victoria refer to the church or the park?",
+        "answer": "Both use the local name. Search for Nuestra Señora del Carmen – La Victoria and use the Avenida Quito address for the parish door."
+      },
+      "es": {
+        "history": "Frente al parque Victoria, sobre la avenida Quito, esta parroquia carmelita se conoce en Guayaquil como La Victoria. Su frente y sus torres ofrecen una parada arquitectónica entre el Mercado Central y el Parque Centenario.",
+        "walk": "Empieza en Quito y 10 de Agosto. Mira el frente desde la acera de enfrente y cruza por el paso peatonal hacia el ingreso parroquial.",
+        "photo": "Desde la acera del lado del parque, encuadra las torres y la puerta principal sin bajar a la calzada.",
+        "question": "¿La Victoria se refiere a la iglesia o al parque?",
+        "answer": "Ambos comparten el nombre local. Busca Nuestra Señora del Carmen – La Victoria y usa la dirección de avenida Quito si vas al templo."
+      },
+      "zh": {
+        "history": "这座加尔默罗会堂区教堂在基多大道上，正对拉维多利亚公园，当地也称它为拉维多利亚。逛完中央市场或前往百年纪念公园时，可以顺路看看教堂立面和塔楼。",
+        "walk": "从基多大道和八月十日街交叉口开始，先在对面人行道看正立面，再经人行横道到堂区入口。",
+        "photo": "站在公园一侧的人行道街角，把塔楼和中央门洞一起拍下，脚下留在人行道上。",
+        "question": "拉维多利亚指的是教堂还是公园？",
+        "answer": "两处都使用这个地名。前往教堂时搜索卡尔梅尔圣母教堂（拉维多利亚），认准基多大道上的堂区入口。"
+      }
+    }
+  },
+  {
+    "slug": "palacio-de-cristal",
+    "names": {
+      "en": "Crystal Palace – Former South Market",
+      "es": "Palacio de Cristal – Antiguo Mercado Sur",
+      "zh": "水晶宫（原南市场）"
+    },
+    "address": "Av. Malecón Simón Bolívar y Eloy Alfaro, extremo sur del Malecón 2000",
+    "manager": "river",
+    "source": "https://malecon.org.ec/espacios-eventos.php",
+    "related": [
+      "malecon-2000",
+      "plaza-olmedo"
+    ],
+    "text": {
+      "en": {
+        "history": "The Crystal Palace is the iron-and-glass former South Market at the southern end of Malecón 2000. Its restored halls now serve as a separate venue for fairs and exhibitions.",
+        "walk": "Enter the southern end of Malecón 2000 near Eloy Alfaro, walk around the outside of the market halls and use the signed event registration entrance if attending a fair.",
+        "photo": "Use a diagonal view from the open plaza to show the repeated iron bays and the glass walls together.",
+        "question": "Can I visit inside on an ordinary day?",
+        "answer": "Plan to view the building from the promenade. For the interior, look for a scheduled fair or exhibition with public admission."
+      },
+      "es": {
+        "history": "El Palacio de Cristal ocupa el antiguo Mercado Sur, un edificio de hierro y vidrio en el extremo sur del Malecón 2000. Sus naves restauradas funcionan como recinto de ferias y exposiciones.",
+        "walk": "Entra al sur del Malecón 2000 cerca de Eloy Alfaro, recorre el exterior de las naves y usa el ingreso de registro señalizado si vas a un evento.",
+        "photo": "Busca una vista en diagonal desde la explanada para reunir los módulos de hierro y los cerramientos de vidrio.",
+        "question": "¿Puedo entrar en un día sin eventos?",
+        "answer": "Puedes ver el edificio desde el paseo. Para conocer el interior, busca una feria o exposición con acceso al público."
+      },
+      "zh": {
+        "history": "水晶宫位于马雷孔 2000 长廊南端，是原南市场留存下来的铁构玻璃建筑。修复后的大厅如今是可单独举办市集和展览的场馆。",
+        "walk": "从靠近埃洛伊·阿尔法罗大道的长廊南入口进入，先绕建筑看外观。如果是来看展，按现场标识到活动登记入口。",
+        "photo": "在开阔广场上斜着取景，把成列的铁构架和玻璃墙面一起拍下来。",
+        "question": "没有活动时能进室内吗？",
+        "answer": "普通到访可在公共步道看外观。想进室内，可以挑一场明确面向公众开放的市集或展览。"
       }
     }
   }

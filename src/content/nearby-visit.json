@@ -1828,5 +1828,845 @@
         "experience": "先在广场一侧集合，再走往大桥；返程可把引桥作为明显的辨向点。"
       }
     }
+  },
+  "parque-jerusalen": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Esquina de acceso",
+      "Maqueta",
+      "Placas de bronce"
+    ],
+    "text": {
+      "en": {
+        "tip": "The monument and the model are the two main stops. Allow time to look at both from different sides.",
+        "detail": "The consulate commissioned the monument and donated it to Guayaquil. The model shows the city at a scale of 1:150.",
+        "experience": "Look for the differences in height between the model’s walled streets and its major landmarks."
+      },
+      "es": {
+        "tip": "El monumento y la maqueta son las dos paradas principales. Reserva tiempo para verlos desde distintos lados.",
+        "detail": "El consulado encargó el monumento y lo donó a Guayaquil. La maqueta está hecha a escala 1:150.",
+        "experience": "Fíjate en los desniveles entre las calles amuralladas de la maqueta y sus edificios principales."
+      },
+      "zh": {
+        "tip": "纪念碑和模型是两处主要看点，各留一点时间从不同方向观察。",
+        "detail": "纪念碑由领事馆委托制作并捐赠给瓜亚基尔。模型比例为 1:150。",
+        "experience": "留意模型中城墙内的街道与主要建筑之间的高差。"
+      }
+    }
+  },
+  "parque-bellavista": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Cruce con avenida Barcelona",
+      "Glorieta",
+      "Zona de ejercicio"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a short break if the family is heading to the Avenida Barcelona sports district.",
+        "detail": "Guayaquil’s green-spaces department has carried out maintenance on the pavilion, play equipment and exercise stations.",
+        "experience": "Look for the distinct play and exercise areas before settling on a spot to rest."
+      },
+      "es": {
+        "tip": "Deja tiempo para una pausa si vas con niños al sector deportivo de la avenida Barcelona.",
+        "detail": "La dirección municipal de áreas verdes ha mantenido la glorieta, los juegos y las máquinas de ejercicio.",
+        "experience": "Ubica primero las zonas de juego y de ejercicio para elegir dónde descansar."
+      },
+      "zh": {
+        "tip": "带孩子去巴塞罗那大道一带的体育场馆时，可以在这里留一段休息时间。",
+        "detail": "瓜亚基尔市绿化部门曾维护园内凉亭、儿童游具和健身器材。",
+        "experience": "先分辨儿童游乐区和健身区，再选合适的休息位置。"
+      }
+    }
+  },
+  "parque-chile": {
+    "kind": "garden",
+    "area": "south",
+    "access": "chile",
+    "duration": "20–30",
+    "route": [
+      "Noguchi y Capitán Nájera",
+      "Jardineras y bancas",
+      "Juegos infantiles"
+    ],
+    "text": {
+      "en": {
+        "tip": "The city’s published hours begin at 10:00. Schedule this stop after breakfast.",
+        "detail": "The park fills a block bounded by Cacique Álvarez, Febres Cordero, Capitán Nájera and Noguchi.",
+        "experience": "Use the park as a pause between city stops. The planted edge is a good place to look for a bench."
+      },
+      "es": {
+        "tip": "El horario publicado por el Municipio empieza a las 10:00. Programa esta parada después del desayuno.",
+        "detail": "El parque ocupa la manzana delimitada por Cacique Álvarez, Febres Cordero, Capitán Nájera y Noguchi.",
+        "experience": "Aprovecha el parque para hacer una pausa entre recorridos. Busca una banca junto a las jardineras."
+      },
+      "zh": {
+        "tip": "市政府公布的开放时间从上午十点开始，可安排在早餐后。",
+        "detail": "公园占据由卡西克·阿尔瓦雷斯街、费夫雷斯·科尔德罗街、纳赫拉上尉街与诺古奇街围成的街块。",
+        "experience": "适合在市区行程之间停一停。想坐下休息时，可以先到花池旁找长椅。"
+      }
+    }
+  },
+  "parque-central-los-ceibos": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–40",
+    "route": [
+      "Esquina de acceso",
+      "Pista de trote",
+      "Juegos y máquinas"
+    ],
+    "text": {
+      "en": {
+        "tip": "Take water if you plan to use the outdoor track, and leave space for runners when stopping for photos.",
+        "detail": "The city’s green-spaces department has maintained both the sporting equipment and the park’s mature trees.",
+        "experience": "Walk a lap before deciding where to pause. The track is a simple way to orient yourself on arrival."
+      },
+      "es": {
+        "tip": "Lleva agua si vas a usar la pista y deja paso a los corredores al detenerte para tomar fotos.",
+        "detail": "La dirección municipal de áreas verdes ha mantenido el equipamiento deportivo y los árboles del parque.",
+        "experience": "Da una vuelta antes de decidir dónde descansar. La pista ayuda a orientarse al llegar."
+      },
+      "zh": {
+        "tip": "准备跑步时带上水，停下拍照时让出跑道。",
+        "detail": "市绿化部门曾维护运动器材，并养护园内树木。",
+        "experience": "先沿跑道走一圈，再选休息位置。刚到时，利用环形跑道就能辨认方向。"
+      }
+    }
+  },
+  "mercado-central": {
+    "kind": "foodmarket",
+    "area": "historic",
+    "access": "foodmarket",
+    "duration": "30–50",
+    "route": [
+      "Acceso de 10 de Agosto",
+      "Pasillos del mercado",
+      "Confitería y comida"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit earlier in the day if food is the priority. Carry small bills for individual purchases.",
+        "detail": "The city treats the market building as cultural heritage. It has maintained the structure and added dedicated confectionery stalls.",
+        "experience": "Compare what is cooked for immediate sale with the pantry goods sold in the other aisles."
+      },
+      "es": {
+        "tip": "Ve temprano si quieres comer en el mercado y lleva billetes pequeños para las compras.",
+        "detail": "El Municipio considera patrimonial el edificio, ha mantenido su estructura y habilitó puestos dedicados a la confitería.",
+        "experience": "Compara los alimentos cocinados para comer allí con los productos de despensa de los otros pasillos."
+      },
+      "zh": {
+        "tip": "以用餐为主时尽量早到，带些小额现金方便在不同摊位结账。",
+        "detail": "市政府将市场建筑视为城市文化遗产，对建筑做过维护，并增设了专门的糖果摊位。",
+        "experience": "可以留意现场烹制的熟食与其他通道里出售的干货有何不同。"
+      }
+    }
+  },
+  "mercado-sauces-9": {
+    "kind": "foodmarket",
+    "area": "north",
+    "access": "sauces",
+    "duration": "25–45",
+    "route": [
+      "Acceso al mercado",
+      "Frutas y flores",
+      "Comida preparada"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pick an entrance to meet at if the group splits up. The market has eleven access points.",
+        "detail": "Guayaquil’s markets department supervises daily cleaning and upkeep. The market also has buyer parking.",
+        "experience": "A visit can be as short as a fruit stop or long enough to compare the seafood, flower and produce aisles."
+      },
+      "es": {
+        "tip": "Acuerda un acceso para reencontrarte con tu grupo. El mercado tiene once entradas.",
+        "detail": "La dirección municipal de mercados supervisa el aseo y mantenimiento diarios. Hay estacionamiento para compradores.",
+        "experience": "Haz una parada corta para comprar fruta o recorre también los pasillos de mariscos, flores y verduras."
+      },
+      "zh": {
+        "tip": "同行人分头采购时，先约好在哪个入口会合。市场共有十一处出入口。",
+        "detail": "瓜亚基尔市市场部门监督日常清洁和维护，市场设有顾客停车区。",
+        "experience": "可只买水果短暂停留，也可花点时间比较海鲜、鲜花和蔬菜区。"
+      }
+    }
+  },
+  "polifuncional-viernes-santo": {
+    "kind": "sports",
+    "area": "south",
+    "access": "dase",
+    "duration": "45–90",
+    "route": [
+      "Entrada al centro comunitario",
+      "Zonas deportivas",
+      "Piscina infantil"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose a visit time around the activity you want. The sports facilities, pool and workshops follow their own schedules.",
+        "detail": "The former Viernes Santo park reopened as a DASE centre in November 2025 after rehabilitation of its recreation and sports areas.",
+        "experience": "The space works for a short family outing or a longer visit around a booked activity. Use the entrance as a meeting point."
+      },
+      "es": {
+        "tip": "Elige el horario según tu actividad. Las canchas, la piscina y los talleres tienen su propia programación.",
+        "detail": "El antiguo parque Viernes Santo reabrió como centro DASE en noviembre de 2025 tras la rehabilitación de sus zonas recreativas y deportivas.",
+        "experience": "Puedes hacer una visita familiar breve o quedarte más tiempo para una actividad programada. Usa la entrada como punto de encuentro."
+      },
+      "zh": {
+        "tip": "按最想参加的项目安排时间，运动场地、戏水池和工作坊各有自己的时段。",
+        "detail": "原圣周五公园的休闲与运动设施经整修，于 2025 年 11 月以 DASE 社区中心的形式重新开放。",
+        "experience": "可以带家人短停，也可以围绕一项预约活动安排稍长的游览，把入口设为会合点。"
+      }
+    }
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "kind": "shrine",
+    "area": "puntilla",
+    "access": "shrine",
+    "duration": "20–40",
+    "route": [
+      "Acceso desde La Dorada",
+      "Fachada de la capilla",
+      "Puerta de la capilla"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow travel time along Vía a Samborondón and check the official calendar if your visit falls on the eighteenth of the month.",
+        "detail": "Schoenstatt Ecuador lists the chapel as its Ciudad Celeste shrine and publishes the local pastoral contact and service times.",
+        "experience": "Take time to notice the compact chapel façade and the approach through the grounds before or after worship."
+      },
+      "es": {
+        "tip": "Calcula el traslado por la vía a Samborondón y consulta el calendario si vas el día 18 del mes.",
+        "detail": "Schoenstatt Ecuador identifica el recinto como santuario de Ciudad Celeste y publica el contacto pastoral y el horario de las celebraciones.",
+        "experience": "Observa la fachada compacta de la capilla y el recorrido exterior antes o después de la celebración."
+      },
+      "zh": {
+        "tip": "沿桑博龙东大道出行时预留车程，每月十八日到访可先看当天礼拜日程。",
+        "detail": "厄瓜多尔圣雄斯塔特机构将其列为蔚蓝城圣堂，并公布牧灵联络方式和弥撒场次。",
+        "experience": "可在礼拜前后观察小圣堂紧凑的立面和通往入口的室外路径。"
+      }
+    }
+  },
+  "parque-bicentenario-samborondon": {
+    "kind": "garden",
+    "area": "puntilla",
+    "access": "bicentenario",
+    "duration": "35–60",
+    "route": [
+      "Redondel de Ciudad Celeste",
+      "Laguna",
+      "Zona infantil"
+    ],
+    "text": {
+      "en": {
+        "tip": "If travelling with children, put the lagoon first and leave time for the playground. Bring water for the open sections.",
+        "detail": "The park opened in June 2024. The public parks company of Samborondón administers this site as well as the Historical Park.",
+        "experience": "At the lagoon, pause to see how the planted banks and open lawn frame the water before walking over to the play area."
+      },
+      "es": {
+        "tip": "Si vas con niños, empieza por la laguna y deja tiempo para los juegos. Lleva agua para los tramos abiertos.",
+        "detail": "El parque abrió en junio de 2024. La empresa pública de parques de Samborondón administra tanto este lugar como el Parque Histórico.",
+        "experience": "En la laguna, observa cómo las orillas plantadas y el césped enmarcan el agua antes de acercarte a los juegos."
+      },
+      "zh": {
+        "tip": "带孩子可先看人工湖，并留时间在游乐区停留。开阔步道日晒时可带水。",
+        "detail": "公园于 2024 年 6 月开放，与瓜亚基尔历史公园同由桑博龙东市政公园公共企业管理。",
+        "experience": "走到湖边，可先观察栽有植物的湖岸和开阔草坪怎样围住水面，再转去游乐区。"
+      }
+    }
+  },
+  "teatro-centro-de-arte": {
+    "kind": "theatre",
+    "area": "coast",
+    "access": "arts",
+    "duration": "90–150",
+    "route": [
+      "Entrada del centro de arte",
+      "Vestíbulo del teatro",
+      "Sala indicada en el boleto"
+    ],
+    "text": {
+      "en": {
+        "tip": "Check the hall and start time before arranging your return trip, especially for an evening performance.",
+        "detail": "The Fundación Inge Brückmann manages the arts centre, which combines a public performance programme with arts education.",
+        "experience": "Check both the main auditorium and the experimental theatre listings. Their programmes and seating formats can differ."
+      },
+      "es": {
+        "tip": "Comprueba la sala y la hora de inicio antes de organizar el regreso, sobre todo si la función es nocturna.",
+        "detail": "La Fundación Inge Brückmann gestiona el centro, que combina la programación escénica abierta al público con la formación artística.",
+        "experience": "Consulta la cartelera de la sala principal y de la experimental. La programación y la distribución de asientos pueden variar."
+      },
+      "zh": {
+        "tip": "安排行程前先看清剧场与开演时间；夜间演出可提前安排返程。",
+        "detail": "英格·布吕克曼基金会负责管理艺术中心，中心对公众举办演出，也开展艺术教学。",
+        "experience": "主剧场和实验剧场都有各自的节目单，选场时可一并比较演出和座位布局。"
+      }
+    }
+  },
+  "plaza-lagos": {
+    "kind": "shopping",
+    "area": "puntilla",
+    "access": "lagos",
+    "duration": "45–90",
+    "route": [
+      "Sector Jardín",
+      "Paseo del Malecón",
+      "Sector Isla"
+    ],
+    "text": {
+      "en": {
+        "tip": "Browse the operator’s directory to choose an open shop or restaurant, and reserve ahead for a specific dinner time.",
+        "detail": "Plaza Lagos Town Center publishes a directory grouped into Jardín, Malecón and Isla. Use those names when arranging a meeting point.",
+        "experience": "The waterfront is easiest to use for orientation. Take a short loop along the water before choosing where to eat."
+      },
+      "es": {
+        "tip": "Usa el directorio para elegir un local abierto y reserva si quieres cenar a una hora concreta.",
+        "detail": "Plaza Lagos Town Center agrupa su directorio en Jardín, Malecón e Isla. Usa esos nombres para acordar un punto de encuentro.",
+        "experience": "La orilla sirve de referencia. Da una vuelta corta junto al agua antes de elegir dónde comer."
+      },
+      "zh": {
+        "tip": "先通过广场目录挑选当天营业的商家。想在指定时段用晚餐，可以提早订位。",
+        "detail": "运营方的商家目录分为花园区、滨水区与岛区，与同行人约地方时可直接报区名。",
+        "experience": "以水岸辨认方向最直观，沿湖走一小圈，再决定去哪里用餐。"
+      }
+    }
+  },
+  "puerto-hondo": {
+    "kind": "wetland",
+    "area": "coast",
+    "access": "hondo",
+    "duration": "45–90",
+    "route": [
+      "Área recreativa pública",
+      "Paseo del estero",
+      "Borde del manglar"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan the shore walk first. Allow separate time for water activities, which depend on conditions and local services.",
+        "detail": "Guayaquil’s municipality maintains recreation facilities and runs conservation activities in Puerto Hondo. Pool access and independent outings have separate arrangements.",
+        "experience": "Look along the edges of the estuary for mangrove roots and birds, then return to the recreation area rather than continuing into work or boat-loading spaces."
+      },
+      "es": {
+        "tip": "Planea primero el paseo por tierra. Reserva tiempo adicional para actividades acuáticas, que dependen de las condiciones y los servicios locales.",
+        "detail": "El Municipio mantiene instalaciones recreativas y organiza actividades de conservación en Puerto Hondo. La piscina y las excursiones independientes tienen sus propias condiciones.",
+        "experience": "Busca raíces y aves en los bordes del estero y regresa al área recreativa al llegar a zonas de carga de embarcaciones."
+      },
+      "zh": {
+        "tip": "先安排岸边步行，另外留出水上活动时间，并按现场条件和当地服务安排。",
+        "detail": "瓜亚基尔市政府维护当地休闲设施，也在洪多港开展红树林保护活动。戏水区和独立水上项目各有自己的安排。",
+        "experience": "在水缘观察红树林根系和鸟类，到船只装卸区附近折返公共休闲区。"
+      }
+    }
+  },
+  "mercado-caraguay": {
+    "kind": "foodmarket",
+    "area": "south",
+    "access": "caraguay",
+    "duration": "30–50",
+    "route": [
+      "Acceso por calle H",
+      "Pasillos minoristas de pescado",
+      "Puestos de mariscos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan an early visit to browse, and check the retail schedule if travelling on a holiday.",
+        "detail": "The city manages the municipal market. According to the city, the site hosted fairs in the 1960s and was adapted for seafood sales in the early 1990s.",
+        "experience": "Look for the albacore used in encebollado and ask sellers what is in season. The market receives catch by river as well as by road."
+      },
+      "es": {
+        "tip": "Ve temprano si quieres recorrer con tiempo y consulta el horario minorista si vas en feriado.",
+        "detail": "El Municipio gestiona el mercado. Según la ciudad, el recinto acogió ferias en la década de 1960 y se adaptó para vender mariscos a principios de los noventa.",
+        "experience": "Busca la albacora que se usa para el encebollado y pregunta qué productos están de temporada. La pesca llega por río y por carretera."
+      },
+      "zh": {
+        "tip": "想从容逛摊可早些到，节假日出发前查一下零售营业时段。",
+        "detail": "市市场部门负责管理。市政府资料记载，这里在二十世纪六十年代举办集市，到九十年代初逐步转为海鲜市场。",
+        "experience": "可以找找做洋葱鱼汤用的长鳍金枪鱼，再问问哪几种海产正当季。市场通过河运和公路收货。"
+      }
+    }
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "kind": "sports",
+    "area": "south",
+    "access": "malvinas",
+    "duration": "25–45",
+    "route": [
+      "Acceso en Coviem",
+      "Placa conmemorativa",
+      "Canchas y juegos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a quiet moment at the plaque before heading to the recreation area. Check court availability if your visit is for sport.",
+        "detail": "Guayaquil’s municipal government renamed the former Parque Coviem and reopened it in October 2026 after repairs linked to the court-ordered measures of reparation.",
+        "experience": "The memorial and the renovated playing areas explain the park’s two roles. Give families space and keep off courts when organised games are in progress."
+      },
+      "es": {
+        "tip": "Deja un momento para leer la placa antes de pasar a la zona recreativa. Consulta si hay cancha disponible si tu objetivo es jugar.",
+        "detail": "El Municipio de Guayaquil cambió el nombre del antiguo parque Coviem y lo reabrió en octubre de 2026 después de una rehabilitación vinculada a medidas judiciales de reparación.",
+        "experience": "La placa y las canchas renovadas reflejan las dos funciones del parque. Deja espacio a las familias y respeta los partidos organizados."
+      },
+      "zh": {
+        "tip": "先留一点时间读纪念牌，再去休闲区。如果主要为打球而来，先查看场地是否空闲。",
+        "detail": "瓜亚基尔市政府为原科维耶姆公园更名，并在落实法院裁定的补救措施、翻修场地后，于 2026 年 10 月重新开放。",
+        "experience": "纪念牌和翻修后的球场分别体现了公园的纪念与休闲功能。遇到家庭访客或正在进行的比赛时，请给他们留出空间。"
+      }
+    }
+  },
+  "iglesia-san-agustin": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "augustine",
+    "duration": "20–35",
+    "route": [
+      "Esquina de Luis Urdaneta",
+      "Fachada desde el parque",
+      "Entrada del templo"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a short exterior visit if a service is in progress. For Mass, use the parish’s own schedule.",
+        "detail": "The Augustinian Order administers the parish and traces its earlier temples through several locations in the historic centre.",
+        "experience": "From the park side, compare the scale of the towers with the surrounding streets before walking on to Parque Centenario."
+      },
+      "es": {
+        "tip": "Si hay una celebración, dedica una parada breve al exterior. Para asistir a misa, consulta el horario parroquial.",
+        "detail": "La Orden de San Agustín administra la parroquia y documenta sus antiguas sedes en distintos puntos del centro histórico.",
+        "experience": "Desde el parque compara la escala de los campanarios con las calles vecinas antes de continuar al Parque Centenario."
+      },
+      "zh": {
+        "tip": "遇到礼拜时可先从外面观察建筑。想参加弥撒，请查看堂区公布的场次。",
+        "detail": "奥古斯丁会管理堂区，并记录了早期教堂在历史中心的不同旧址。",
+        "experience": "从公园一侧对照钟楼和周边街道的尺度，再步行前往百年纪念公园。"
+      }
+    }
+  },
+  "iglesia-san-alejo": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "15–30",
+    "route": [
+      "Lado del parque Juan Montalvo",
+      "Frente de San Alejo",
+      "Puertas del templo"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit the church before continuing to the waterfront. If the doors are closed, the park-side view still shows the façade.",
+        "detail": "The Archdiocese of Guayaquil lists San Alejo as a parish. Older accounts describe the original wooden church in the city's southern district.",
+        "experience": "Look for the symmetrical church front and compare it with the dense commercial streets immediately around the park."
+      },
+      "es": {
+        "tip": "Visita la iglesia antes de continuar a la ribera. Si las puertas están cerradas, desde el parque sigues teniendo una buena vista frontal.",
+        "detail": "La Arquidiócesis de Guayaquil incluye a San Alejo en su directorio parroquial. Las reseñas históricas sitúan el templo original de madera en el sector sur de la ciudad.",
+        "experience": "Observa la simetría del frente y compárala con las calles comerciales que rodean el parque."
+      },
+      "zh": {
+        "tip": "可先看教堂再去河岸。遇到堂门关闭时，从公园一侧仍能看见完整立面。",
+        "detail": "瓜亚基尔总教区把圣阿莱霍列为堂区。地方史资料记载，早期的木构教堂建在当时的城南。",
+        "experience": "看一看教堂立面的对称布局，再与公园四周密集的商业街作比较。"
+      }
+    }
+  },
+  "santuario-divino-nino-duran": {
+    "kind": "shrine",
+    "area": "duran",
+    "access": "divino",
+    "duration": "25–45",
+    "route": [
+      "Acceso por Pedro Menéndez",
+      "Fachada del santuario",
+      "Puertas principales"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose a weekday morning for a shorter prayer or architecture stop. If going for worship, confirm the service time on the sanctuary’s page.",
+        "detail": "The Diocese of San Jacinto lists the rector of the co-cathedral. The sanctuary publishes its parish office and Mass schedule.",
+        "experience": "Spend a moment at the front of the building, then look toward the altar from the nave when the parish is admitting visitors."
+      },
+      "es": {
+        "tip": "Para una visita breve de oración o arquitectura, elige una mañana laborable. Si vas a misa, consulta la hora en la página del santuario.",
+        "detail": "La Diócesis de San Jacinto identifica al rector de la concatedral. El santuario publica los horarios de su despacho y de las celebraciones.",
+        "experience": "Dedica un momento al frente del edificio y observa el altar desde la nave cuando la parroquia permita el ingreso."
+      },
+      "zh": {
+        "tip": "想短暂停留、祈祷或看建筑，可选择工作日早晨。专程参加弥撒时，先查圣堂公布的场次。",
+        "detail": "圣哈辛托教区名录列有共主教座堂的负责人。圣堂也公布堂区办公室与礼拜时间。",
+        "experience": "先在入口外观察整座建筑，开放入内时，再从中殿看向祭坛。"
+      }
+    }
+  },
+  "malecon-roberto-gilbert": {
+    "kind": "riverfront",
+    "area": "duran",
+    "access": "gilbert",
+    "duration": "20–45",
+    "route": [
+      "Acceso a la terminal Durán",
+      "Baranda del río",
+      "Regreso hacia la Aerovía"
+    ],
+    "text": {
+      "en": {
+        "tip": "Choose daylight and allow time for the return trip. If travelling by cable car, check the last service independently of the walkway.",
+        "detail": "The Prefecture identifies the malecón as a local attraction. For waterfront access notices consult the Municipality of Durán; Aerovía publishes its own service details through the transport authority.",
+        "experience": "Use the promenade for a view across the Guayas from its eastern bank. Watch for the Santay bridge near the terminal without assuming it is part of the walking route."
+      },
+      "es": {
+        "tip": "Haz el paseo de día y reserva tiempo para regresar. Si usas la Aerovía, consulta su última salida por separado.",
+        "detail": "La Prefectura identifica el malecón como un atractivo de Durán. Consulta al Municipio por accesos y a la autoridad de tránsito por el servicio de la Aerovía.",
+        "experience": "Desde el paseo mira el Guayas desde su orilla oriental. Cerca de la terminal se distingue el puente hacia Santay; el recorrido del malecón se mantiene en tierra firme."
+      },
+      "zh": {
+        "tip": "建议白天散步，并留出返程时间。乘缆车往返时，另外查看当天末班车。",
+        "detail": "瓜亚斯省政府将滨河步道列为杜兰景点。步道通行安排可向杜兰市政府查询，空中缆车运营信息由交通机构发布。",
+        "experience": "在这里可从河东岸眺望瓜亚斯河。缆车站附近还可看见通往桑泰岛的桥，滨河散步路线沿东岸折返。"
+      }
+    }
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "kind": "theatre",
+    "area": "south",
+    "access": "civico",
+    "duration": "75–150",
+    "route": [
+      "Acceso al Parque Forestal",
+      "Explanada del teatro",
+      "Entrada señalizada"
+    ],
+    "text": {
+      "en": {
+        "tip": "A park visit fits before an evening show. Check when doors open and reserve enough time to cross the park and find the correct entrance.",
+        "detail": "The Guayaquil Symphony Orchestra publishes concerts at this venue. The theatre belongs to the cultural complex within Parque Forestal.",
+        "experience": "Notice how the low entrance canopy opens onto the forecourt while the main theatre volume rises behind it."
+      },
+      "es": {
+        "tip": "Puedes pasear por el parque antes de una función nocturna. Revisa la apertura de puertas y reserva tiempo para llegar al ingreso correcto.",
+        "detail": "La Orquesta Sinfónica de Guayaquil publica conciertos en este recinto, que forma parte del conjunto cultural del Parque Forestal.",
+        "experience": "Observa cómo la marquesina baja conecta la explanada con el acceso y el volumen principal se eleva detrás."
+      },
+      "zh": {
+        "tip": "晚场前可以先逛森林公园。提前查看开门时刻，给步行和找入口留出时间。",
+        "detail": "瓜亚基尔交响乐团通过官方节目单发布在此举办的演出，剧院位于森林公园的文化建筑群内。",
+        "experience": "站在广场上，可观察低矮的入口雨棚如何连向门厅，以及后方抬高的剧场主体。"
+      }
+    }
+  },
+  "iglesia-san-jose": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "20–35",
+    "route": [
+      "Acera de Eloy Alfaro",
+      "Fachada junto a Manabí",
+      "Lateral de la nave"
+    ],
+    "text": {
+      "en": {
+        "tip": "Visit by daylight if architecture is the focus. Keep the entrance clear when people gather for worship.",
+        "detail": "The Jesuits commissioned the church. The Archdiocese of Guayaquil took responsibility for its care in 2020.",
+        "experience": "The nave dates to 1903–1905 and the façade to 1925–1926. Following the pavement makes it easier to see how the separate phases meet."
+      },
+      "es": {
+        "tip": "Ve de día si tu prioridad es la arquitectura. Deja libre el acceso cuando se congreguen los fieles.",
+        "detail": "La Compañía de Jesús impulsó el templo. La Arquidiócesis de Guayaquil asumió su cuidado en 2020.",
+        "experience": "La nave se construyó entre 1903 y 1905 y la fachada entre 1925 y 1926. Desde la acera se distingue dónde se encuentran ambas etapas."
+      },
+      "zh": {
+        "tip": "主要看建筑时，可安排白天到访。信众聚集时，请留出入口通道。",
+        "detail": "教堂由耶稣会主持兴建，瓜亚基尔总教区于 2020 年接管照管工作。",
+        "experience": "中殿建于 1903 至 1905 年，正立面建于 1925 至 1926 年。沿人行道走一段，更容易看清两期建筑的衔接。"
+      }
+    }
+  },
+  "parque-espana": {
+    "kind": "garden",
+    "area": "south",
+    "access": "park",
+    "duration": "15–30",
+    "route": [
+      "Esquina de Chile y Portete",
+      "Lado de Chimborazo",
+      "Borde de General Gómez"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan it as a short daytime stop. Follow any signs about which garden paths are open.",
+        "detail": "The Guayaquil municipal parks company, Parques EP, lists Parque España among the central public spaces it maintains.",
+        "experience": "Look along Chile and Chimborazo to see how the park opens a green space within the surrounding blocks."
+      },
+      "es": {
+        "tip": "Haz una parada breve de día y sigue los avisos sobre los senderos habilitados.",
+        "detail": "Parques EP incluye al Parque España entre los espacios públicos céntricos de Guayaquil que mantiene.",
+        "experience": "Mira desde Chile y Chimborazo cómo el parque abre un espacio verde entre las manzanas del barrio."
+      },
+      "zh": {
+        "tip": "建议安排为白天的短暂停留，园内步道开放范围以现场标识为准。",
+        "detail": "瓜亚基尔市公园机构 Parques EP 将西班牙公园列入其维护的市中心公共空间。",
+        "experience": "从智利街和钦博拉索街两侧观察，可以看出公园如何在连续的城市街块之间留出绿地。"
+      }
+    }
+  },
+  "centro-cultural-mz14": {
+    "kind": "museum",
+    "area": "historic",
+    "access": "mz14",
+    "duration": "35–75",
+    "route": [
+      "Esquina de 9 de Octubre",
+      "Entrada de MZ14",
+      "Sala indicada para la actividad"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the programme to choose a visit. Leave time before a screening or performance to find the correct room and check in if it requires registration.",
+        "detail": "MZ14 is a cultural centre of the Universidad de las Artes. It brings exhibitions and live programmes into a former commercial building in the historic centre.",
+        "experience": "Compare the corner elevation with the side facing Calle Panamá, then see how the active cultural programme makes use of rooms in the heritage building."
+      },
+      "es": {
+        "tip": "Elige la visita según la programación. Reserva tiempo para encontrar la sala y registrarte si la función o proyección lo requiere.",
+        "detail": "MZ14 es un centro cultural de la Universidad de las Artes. Combina exposiciones y actividades en vivo en un antiguo edificio comercial del centro histórico.",
+        "experience": "Compara la esquina con el frente de calle Panamá y fíjate en cómo las salas del edificio se usan para la programación cultural actual."
+      },
+      "zh": {
+        "tip": "先查活动日程。看演出或放映时预留找场地及办理预约签到的时间。",
+        "detail": "MZ14 由瓜亚基尔艺术大学管理，这栋历史城区内的原商业建筑如今用于展览和现场活动。",
+        "experience": "对照街角与巴拿马街一侧的外立面，再看看历史建筑内部如何布置当代展览和活动。"
+      }
+    }
+  },
+  "plaza-de-los-teatros": {
+    "kind": "square",
+    "area": "historic",
+    "access": "public",
+    "duration": "15–35",
+    "route": [
+      "Esquina de Imbabura",
+      "Espacio abierto para funciones",
+      "Lado de Tomás Martínez"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair the square with the cacao museum if you have a spare hour and check the museum’s own access separately.",
+        "detail": "Municipal cultural heritage staff organise public programmes here, and Parques EP lists the square among the central spaces it maintains.",
+        "experience": "Pause in the square to see how a street-scale public space becomes an outdoor stage during city festivals."
+      },
+      "es": {
+        "tip": "Combínala con el Museo Nacional del Cacao si tienes una hora libre y consulta aparte el acceso del museo.",
+        "detail": "La Dirección de Patrimonio Cultural ha organizado actividades públicas en la plaza y Parques EP la incluye entre los espacios céntricos que mantiene.",
+        "experience": "Observa cómo el espacio abierto de la calle se convierte en escenario durante los festivales de la ciudad."
+      },
+      "zh": {
+        "tip": "手头有一小时，可连同国家可可博物馆一起安排，博物馆的入场时间单独查看。",
+        "detail": "市文化遗产部门在此组织过公共文化活动，市公园机构 Parques EP 将广场列入日常维护范围。",
+        "experience": "留意街道间的开阔空间及周边步行区域，节庆时这一段会布置成露天舞台。"
+      }
+    }
+  },
+  "polifuncional-puerto-lisa": {
+    "kind": "sports",
+    "area": "south",
+    "access": "lisa",
+    "duration": "45–90",
+    "route": [
+      "Entrada por Octava y Venezuela",
+      "Área recreativa",
+      "Zona acuática"
+    ],
+    "text": {
+      "en": {
+        "tip": "If the family wants to swim, check pool hours and bring a change of clothes. Allow time to get back to the main road after the visit.",
+        "detail": "The Municipality of Guayaquil offers recreational and community services at the complex through its municipal departments, including DASE.",
+        "experience": "The complex links water play, sports and community services on one site. Decide which area your group wants to use before setting a meeting point by the entrance."
+      },
+      "es": {
+        "tip": "Si vas en familia a nadar, consulta el horario de piscina y lleva ropa de cambio. Calcula tiempo para regresar a la vía principal.",
+        "detail": "El Municipio de Guayaquil presta servicios comunitarios y recreativos en el recinto a través de sus dependencias, entre ellas DASE.",
+        "experience": "El recinto reúne juegos acuáticos, deporte y servicios de barrio. Elige con tu grupo el área que visitarás y acuerda un punto de encuentro cerca de la entrada."
+      },
+      "zh": {
+        "tip": "带孩子下水前先看开放时段，并带一套干衣服。结束后给返回主路留点时间。",
+        "detail": "瓜亚基尔市政府通过 DASE 等部门在这里提供休闲设施和社区服务。",
+        "experience": "园区把水上游乐、运动和社区服务集中在一起。同行人分开活动时，可先选好区域，再约在入口附近会合。"
+      }
+    }
+  },
+  "biblioteca-de-las-artes": {
+    "kind": "library",
+    "area": "historic",
+    "access": "artsLibrary",
+    "duration": "35–65",
+    "route": [
+      "Esquina de Pichincha y Aguirre",
+      "Acceso de la biblioteca",
+      "Zona de lectura"
+    ],
+    "text": {
+      "en": {
+        "tip": "Go on a weekday if you want to spend time in the collections. Take note of earlier closing times for individual rooms.",
+        "detail": "The Universidad de las Artes runs the library. Karl Kohn designed the building as the Banco de Descuento headquarters, and the library opened here in 2019.",
+        "experience": "Compare the restrained modernist exterior with the scale of the interior. Link the visit with the distinct municipal library on Pedro Carbo if you want to see two different collections."
+      },
+      "es": {
+        "tip": "Para dedicar tiempo a las colecciones, ve entre semana. Ten en cuenta que algunas salas cierran antes que la biblioteca.",
+        "detail": "La Universidad de las Artes gestiona la biblioteca. Karl Kohn proyectó el edificio para el Banco de Descuento y la biblioteca abrió aquí en 2019.",
+        "experience": "Compara el exterior modernista con la escala interior. Si quieres ver dos colecciones distintas, enlaza la visita con la Biblioteca Municipal en Pedro Carbo."
+      },
+      "zh": {
+        "tip": "想花时间查阅馆藏，可以安排工作日到访，并留意某些阅览区比图书馆更早关闭。",
+        "detail": "艺术图书馆由瓜亚基尔艺术大学管理。建筑原为折扣银行总部，由卡尔·科恩设计，2019 年以图书馆身份开放。",
+        "experience": "比一比简洁的现代主义立面和室内空间尺度。如果想看两套不同馆藏，可再去佩德罗·卡尔沃街的市立图书馆。"
+      }
+    }
+  },
+  "santuario-cristo-del-consuelo": {
+    "kind": "shrine",
+    "area": "south",
+    "access": "services",
+    "duration": "20–40",
+    "route": [
+      "Esquina de Lizardo García y calle A",
+      "Frente del santuario",
+      "Escalinata del santuario"
+    ],
+    "text": {
+      "en": {
+        "tip": "For a church visit, a regular weekday is simpler. On Good Friday expect street closures and allow time to walk the final stretch.",
+        "detail": "The parish coordinates worship at the sanctuary. The city publishes traffic and event details for the annual procession.",
+        "experience": "Use the main doorway as a starting point to understand the neighbourhood procession. Visit the separate Monumento de la Fe only if your itinerary includes the other end of the route."
+      },
+      "es": {
+        "tip": "Para visitar el templo, elige un día laborable habitual. El Viernes Santo, prevé cierres y tiempo para hacer el último tramo a pie.",
+        "detail": "La parroquia coordina el culto en el santuario. El Municipio publica el operativo y los cambios de tráfico de la procesión.",
+        "experience": "En la puerta principal se entiende el punto de partida de la procesión barrial. Si te interesa el otro extremo del recorrido, visita por separado el Monumento de la Fe."
+      },
+      "zh": {
+        "tip": "只想看教堂，普通工作日比较方便。圣周五有道路管制，可多留时间走完最后一段。",
+        "detail": "圣堂内的礼拜由当地堂区安排。每年巡游的现场安排和交通变更由市政府发布。",
+        "experience": "从圣堂正门可辨认街区巡游的起点。如果还想看路线另一端，可把信仰纪念碑作为另一站。"
+      }
+    }
+  },
+  "espacio-muegano-teatro": {
+    "kind": "theatre",
+    "area": "historic",
+    "access": "muegano",
+    "duration": "55–100",
+    "route": [
+      "Acceso desde Tomás Martínez",
+      "Callejón Magallanes",
+      "Puerta del Teatro Muégano"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a walk along Calle Panamá first, then use the theatre’s event notice to check the start time and any reservation instructions.",
+        "detail": "The independent Muégano Teatro group runs the space, which opened in 2018. Cultural mapping lists the venue separately from the nearby municipal performance plaza.",
+        "experience": "Look for the intimate entrance at alley level. The small indoor setting offers a different experience from nearby outdoor festival programming."
+      },
+      "es": {
+        "tip": "Pasea primero por la calle Panamá y usa el anuncio del teatro para confirmar la hora y las instrucciones de reserva.",
+        "detail": "El colectivo independiente Muégano Teatro gestiona este espacio, inaugurado en 2018. El directorio cultural registra el recinto por separado de la plaza municipal cercana.",
+        "experience": "Busca la entrada a nivel del callejón. La sala interior de pequeño formato ofrece una experiencia distinta de los festivales al aire libre del entorno."
+      },
+      "zh": {
+        "tip": "可以先走一段巴拿马街，再按剧场公告确认开演时间和预约方式。",
+        "detail": "独立团体穆埃加诺剧团运营这个于 2018 年启用的场地。当地文化场地名录将其与附近的市政广场分别列出。",
+        "experience": "留意小巷街面上尺度不大的入口。小型室内剧场的观演体验与附近的露天节庆场地各有特色。"
+      }
+    }
+  },
+  "monumento-de-la-fe": {
+    "kind": "monument",
+    "area": "south",
+    "access": "monumentFe",
+    "duration": "20–35",
+    "route": [
+      "Acceso desde Francisco Paredes Herrera",
+      "Explanada pública del monumento",
+      "Escultura y base"
+    ],
+    "text": {
+      "en": {
+        "tip": "For a short architecture visit, use daylight. For Good Friday, check that year’s procession route and road closures before choosing a drop-off point.",
+        "detail": "The city publishes the annual procession arrangements and lists this site as the destination. Access to the grounds and event arrangements can operate separately.",
+        "experience": "Look up at how the figure sits above the stepped base. During a procession, leave the arrival route clear and watch from a public viewing edge."
+      },
+      "es": {
+        "tip": "Para una visita corta, ve de día. En Viernes Santo consulta el recorrido y los cierres del año antes de decidir dónde bajarte.",
+        "detail": "El Municipio publica el operativo anual de la procesión e identifica el monumento como punto de llegada. El acceso al recinto y el operativo del evento tienen condiciones propias.",
+        "experience": "Mira cómo se eleva la figura sobre su base escalonada. Durante la procesión deja libre la llegada y observa desde un lateral público."
+      },
+      "zh": {
+        "tip": "只想短暂停留看纪念碑，可安排白天到访。圣周五请先查该年的巡游路线和封路安排，再选下车点。",
+        "detail": "瓜亚基尔市政府发布年度巡游安排，并将纪念碑列为终点。场地日常开放与活动当天的通行安排分别核对。",
+        "experience": "抬头看雕像与阶梯式基座的关系。巡游期间请让出队伍抵达的通道，从公共观赏区域观看。"
+      }
+    }
+  },
+  "iglesia-la-victoria": {
+    "kind": "parish",
+    "area": "historic",
+    "access": "services",
+    "duration": "15–35",
+    "route": [
+      "Esquina de Quito y 10 de Agosto",
+      "Vista desde el lado del parque",
+      "Puerta de la parroquia La Victoria"
+    ],
+    "text": {
+      "en": {
+        "tip": "An exterior stop fits between other visits in the centre. If attending a service, check with the parish about the day’s worship times.",
+        "detail": "The Discalced Carmelites list and serve the parish. Local historical accounts trace a church on this street back to nineteenth-century maps.",
+        "experience": "Compare the central doorway with the slim towers. Keep the church entrance separate on your map even when visiting the park opposite."
+      },
+      "es": {
+        "tip": "La visita exterior encaja entre otras paradas del centro. Si quieres asistir a una celebración, consulta a la parroquia los horarios del día.",
+        "detail": "Los Carmelitas Descalzos incluyen y atienden esta parroquia. Las reseñas históricas señalan un templo en esta calle en planos del siglo XIX.",
+        "experience": "Compara la puerta central con las torres esbeltas. Usa el punto de la iglesia aunque también visites el parque de enfrente."
+      },
+      "zh": {
+        "tip": "看外观可与市中心其他站点串联。想参加礼拜时，可向堂区查询当天场次。",
+        "detail": "赤足加尔默罗会负责堂区服务。地方历史资料记载，十九世纪的城市地图上已可见这条街的教堂。",
+        "experience": "留意正门与两旁细长塔楼的比例。即使同时逛对面的公园，两处也可以分别导航。"
+      }
+    }
+  },
+  "palacio-de-cristal": {
+    "kind": "civic",
+    "area": "historic",
+    "access": "crystalPalace",
+    "duration": "25–50",
+    "route": [
+      "Acceso sur del Malecón",
+      "Fachada del antiguo mercado",
+      "Ingreso de eventos del Palacio de Cristal"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair an exterior visit with Plaza Olmedo and then head north along the main promenade. Allow more time and check entry arrangements if attending an event.",
+        "detail": "Fundación Malecón 2000 includes the Crystal Palace in its event venues. The early twentieth-century South Market was retained as a riverside landmark and adapted to exhibition use.",
+        "experience": "Notice the exposed iron structure and glass infill. From the surrounding plaza, you can follow the repeated bays along the façade even when the event space is closed."
+      },
+      "es": {
+        "tip": "Combina la visita exterior con la Plaza Olmedo y sigue hacia el norte por el paseo principal. Reserva más tiempo y consulta las condiciones de acceso si vas a una feria.",
+        "detail": "Fundación Malecón 2000 incluye al Palacio de Cristal entre sus recintos de eventos. El antiguo Mercado Sur de principios del siglo XX se conservó como edificio ribereño y se adaptó para exposiciones.",
+        "experience": "Fíjate en el hierro a la vista y los paneles de vidrio. Desde la plaza se aprecia la repetición de los módulos aunque el recinto esté cerrado."
+      },
+      "zh": {
+        "tip": "看完外观可串联奥尔梅多广场，再沿滨河长廊向北走。参加活动时请多留入场时间，提前查看具体安排。",
+        "detail": "马雷孔 2000 基金会将水晶宫列入活动场地。二十世纪初的原南市场保留为滨河地标，并改作展览设施。",
+        "experience": "留意外露的铁骨架和玻璃嵌板。场馆关门时，从广场仍能沿立面观察重复排列的结构单元。"
+      }
+    }
   }
 }
