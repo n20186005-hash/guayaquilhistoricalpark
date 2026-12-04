@@ -23,6 +23,8 @@ export const placeMap = (place: NearbyPlace) => {
 };
 
 const authorities: Record<string, { name: string; url: string }> = {
+  ingeArts: { name: "Fundación Inge Brückmann – Promotora de Arte y Cultura", url: "https://www.teatrocentrodearte.org/contacto" },
+  plazaLagos: { name: "Plaza Lagos Town Center", url: "https://www.plazalagos.com.ec/" },
   parksSambo: { name: "Empresa Pública Municipal de Parques de Samborondón", url: "https://epmpsamborondon.gob.ec/" },
   dase: { name: "Empresa Pública de Desarrollo, Acción Social y Educación (DASE EP)", url: "https://guayaquil.gob.ec/polifuncional-viernes-santo-recuperacion-espacio-onu/" },
   schoenstatt: { name: "Schoenstatt Ecuador", url: "https://schoenstatt.ec/santuarios" },

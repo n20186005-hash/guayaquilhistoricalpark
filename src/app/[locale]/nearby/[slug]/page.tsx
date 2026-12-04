@@ -8,9 +8,9 @@ import { areaTransit, areas, getVisit, kinds, operatorNotes, practicalLabels, vi
 import { locales, siteUrl } from "@/i18n/guides";
 
 const faqPrompts = {
-  en: { heading: "Frequently asked questions", time: "How much time should I set aside?", route: "How should I plan my route?", photo: "Where can I take a photo?" },
-  es: { heading: "Preguntas frecuentes", time: "¿Cuánto tiempo conviene reservar?", route: "¿Cómo organizo el recorrido?", photo: "¿Desde dónde puedo tomar una foto?" },
-  zh: { heading: "常见问题", time: "建议留多少时间？", route: "怎样安排游览顺序？", photo: "在哪里拍照合适？" },
+  en: { heading: "Frequently asked questions", time: "How much time should I set aside?", route: "How should I plan my route?", photo: "Where can I take a photo?", hours: "When can I go?" },
+  es: { heading: "Preguntas frecuentes", time: "¿Cuánto tiempo conviene reservar?", route: "¿Cómo organizo el recorrido?", photo: "¿Desde dónde puedo tomar una foto?", hours: "¿Cuándo puedo ir?" },
+  zh: { heading: "常见问题", time: "建议留多少时间？", route: "怎样安排游览顺序？", photo: "在哪里拍照合适？", hours: "什么时候可以去？" },
 };
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -166,6 +166,7 @@ export default async function NearbyAttraction({ params }: Props) {
         <section id="faq">
           <h2>{faq.heading}</h2>
           <h3>{text.question}</h3><p>{text.answer}</p>
+          <h3>{faq.hours}</h3><p>{hours}</p>
           <h3>{faq.time}</h3><p>{visit.duration} {copy.minutes}. {copy.editorial}</p>
           <h3>{faq.route}</h3><p>{text.walk}</p>
           <h3>{faq.photo}</h3><p>{text.photo}</p>

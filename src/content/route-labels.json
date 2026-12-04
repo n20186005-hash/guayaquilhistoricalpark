@@ -506,5 +506,61 @@
   "Zona infantil": {
     "en": "Children’s playground",
     "zh": "儿童游乐区"
+  },
+  "Entrada del centro de arte": {
+    "en": "Arts centre entrance",
+    "zh": "艺术中心入口"
+  },
+  "Vestíbulo del teatro": {
+    "en": "Theatre foyer",
+    "zh": "剧院门厅"
+  },
+  "Sala indicada en el boleto": {
+    "en": "Hall listed on the ticket",
+    "zh": "门票标注的剧场"
+  },
+  "Sector Jardín": {
+    "en": "Jardín section",
+    "zh": "花园区"
+  },
+  "Paseo del Malecón": {
+    "en": "Malecón promenade",
+    "zh": "滨水步道"
+  },
+  "Sector Isla": {
+    "en": "Isla section",
+    "zh": "岛区"
+  },
+  "Área recreativa pública": {
+    "en": "Public recreation area",
+    "zh": "公共休闲区"
+  },
+  "Borde del manglar": {
+    "en": "Mangrove edge",
+    "zh": "红树林边缘"
+  },
+  "Acceso por calle H": {
+    "en": "Calle H entrance",
+    "zh": "H 街入口"
+  },
+  "Pasillos minoristas de pescado": {
+    "en": "Retail seafood aisles",
+    "zh": "鱼类零售通道"
+  },
+  "Puestos de mariscos": {
+    "en": "Shellfish stalls",
+    "zh": "海鲜摊位"
+  },
+  "Acceso en Coviem": {
+    "en": "Coviem entrance",
+    "zh": "科维耶姆入口"
+  },
+  "Placa conmemorativa": {
+    "en": "Memorial plaque",
+    "zh": "纪念牌"
+  },
+  "Canchas y juegos": {
+    "en": "Courts and play area",
+    "zh": "球场与游乐区"
   }
 }

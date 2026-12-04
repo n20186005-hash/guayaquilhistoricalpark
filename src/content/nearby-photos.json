@@ -282,5 +282,25 @@
   "parque-bicentenario-samborondon": {
     "src": "/nearby/parque-bicentenario-samborondon.webp",
     "source": "https://www.eluniverso.com/guayaquil/comunidad/asi-es-el-parque-bicentenario-de-samborondon-este-el-horario-y-areas-que-dispone-nota/"
+  },
+  "teatro-centro-de-arte": {
+    "src": "/nearby/teatro-centro-de-arte.webp",
+    "source": "https://www.teatrocentrodearte.org/teatrocentrodearte"
+  },
+  "plaza-lagos": {
+    "src": "/nearby/plaza-lagos.webp",
+    "source": "https://www.clave.com.ec/plaza-lagos-guayaquils-hot-spot/"
+  },
+  "puerto-hondo": {
+    "src": "/nearby/puerto-hondo.webp",
+    "source": "https://www.expreso.ec/guayaquil/guayaquil-puerto-hondo-perla-desperdiciada-230920.html"
+  },
+  "mercado-caraguay": {
+    "src": "/nearby/mercado-caraguay.webp",
+    "source": "https://www.expreso.ec/guayaquil/caraguay-historia-alla-mariscos-143677.html"
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "src": "/nearby/parque-cuatro-ninos-malvinas.webp",
+    "source": "https://guayaquil.gob.ec/parque-cuatro-ninos-malvinas-reparacion-integral/"
   }
 }

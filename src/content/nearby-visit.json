@@ -2080,5 +2080,145 @@
         "experience": "走到湖边，可先观察栽有植物的湖岸和开阔草坪怎样围住水面，再转去游乐区。"
       }
     }
+  },
+  "teatro-centro-de-arte": {
+    "kind": "theatre",
+    "area": "coast",
+    "access": "arts",
+    "duration": "90–150",
+    "route": [
+      "Entrada del centro de arte",
+      "Vestíbulo del teatro",
+      "Sala indicada en el boleto"
+    ],
+    "text": {
+      "en": {
+        "tip": "Check the hall and start time before arranging your return trip, especially for an evening performance.",
+        "detail": "The Fundación Inge Brückmann manages the arts centre, which combines a public performance programme with arts education.",
+        "experience": "Check both the main auditorium and the experimental theatre listings. Their programmes and seating formats can differ."
+      },
+      "es": {
+        "tip": "Comprueba la sala y la hora de inicio antes de organizar el regreso, sobre todo si la función es nocturna.",
+        "detail": "La Fundación Inge Brückmann gestiona el centro, que combina la programación escénica abierta al público con la formación artística.",
+        "experience": "Consulta la cartelera de la sala principal y de la experimental. La programación y la distribución de asientos pueden variar."
+      },
+      "zh": {
+        "tip": "安排行程前先看清剧场与开演时间；夜间演出可提前安排返程。",
+        "detail": "英格·布吕克曼基金会负责管理艺术中心，中心对公众举办演出，也开展艺术教学。",
+        "experience": "主剧场和实验剧场都有各自的节目单，选场时可一并比较演出和座位布局。"
+      }
+    }
+  },
+  "plaza-lagos": {
+    "kind": "shopping",
+    "area": "puntilla",
+    "access": "lagos",
+    "duration": "45–90",
+    "route": [
+      "Sector Jardín",
+      "Paseo del Malecón",
+      "Sector Isla"
+    ],
+    "text": {
+      "en": {
+        "tip": "Browse the operator’s directory to choose an open shop or restaurant, and reserve ahead for a specific dinner time.",
+        "detail": "Plaza Lagos Town Center publishes a directory grouped into Jardín, Malecón and Isla. Use those names when arranging a meeting point.",
+        "experience": "The waterfront is easiest to use for orientation. Take a short loop along the water before choosing where to eat."
+      },
+      "es": {
+        "tip": "Usa el directorio para elegir un local abierto y reserva si quieres cenar a una hora concreta.",
+        "detail": "Plaza Lagos Town Center agrupa su directorio en Jardín, Malecón e Isla. Usa esos nombres para acordar un punto de encuentro.",
+        "experience": "La orilla sirve de referencia. Da una vuelta corta junto al agua antes de elegir dónde comer."
+      },
+      "zh": {
+        "tip": "先通过广场目录挑选当天营业的商家。想在指定时段用晚餐，可以提早订位。",
+        "detail": "运营方的商家目录分为花园区、滨水区与岛区，与同行人约地方时可直接报区名。",
+        "experience": "以水岸辨认方向最直观，沿湖走一小圈，再决定去哪里用餐。"
+      }
+    }
+  },
+  "puerto-hondo": {
+    "kind": "wetland",
+    "area": "coast",
+    "access": "hondo",
+    "duration": "45–90",
+    "route": [
+      "Área recreativa pública",
+      "Paseo del estero",
+      "Borde del manglar"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan the shore walk first. Allow separate time for water activities, which depend on conditions and local services.",
+        "detail": "Guayaquil’s municipality maintains recreation facilities and runs conservation activities in Puerto Hondo. Pool access and independent outings have separate arrangements.",
+        "experience": "Look along the edges of the estuary for mangrove roots and birds, then return to the recreation area rather than continuing into work or boat-loading spaces."
+      },
+      "es": {
+        "tip": "Planea primero el paseo por tierra. Reserva tiempo adicional para actividades acuáticas, que dependen de las condiciones y los servicios locales.",
+        "detail": "El Municipio mantiene instalaciones recreativas y organiza actividades de conservación en Puerto Hondo. La piscina y las excursiones independientes tienen sus propias condiciones.",
+        "experience": "Busca raíces y aves en los bordes del estero y regresa al área recreativa al llegar a zonas de carga de embarcaciones."
+      },
+      "zh": {
+        "tip": "先安排岸边步行，另外留出水上活动时间，并按现场条件和当地服务安排。",
+        "detail": "瓜亚基尔市政府维护当地休闲设施，也在洪多港开展红树林保护活动。戏水区和独立水上项目各有自己的安排。",
+        "experience": "在水缘观察红树林根系和鸟类，到船只装卸区附近折返公共休闲区。"
+      }
+    }
+  },
+  "mercado-caraguay": {
+    "kind": "foodmarket",
+    "area": "south",
+    "access": "caraguay",
+    "duration": "30–50",
+    "route": [
+      "Acceso por calle H",
+      "Pasillos minoristas de pescado",
+      "Puestos de mariscos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan an early visit to browse, and check the retail schedule if travelling on a holiday.",
+        "detail": "The city manages the municipal market. According to the city, the site hosted fairs in the 1960s and was adapted for seafood sales in the early 1990s.",
+        "experience": "Look for the albacore used in encebollado and ask sellers what is in season. The market receives catch by river as well as by road."
+      },
+      "es": {
+        "tip": "Ve temprano si quieres recorrer con tiempo y consulta el horario minorista si vas en feriado.",
+        "detail": "El Municipio gestiona el mercado. Según la ciudad, el recinto acogió ferias en la década de 1960 y se adaptó para vender mariscos a principios de los noventa.",
+        "experience": "Busca la albacora que se usa para el encebollado y pregunta qué productos están de temporada. La pesca llega por río y por carretera."
+      },
+      "zh": {
+        "tip": "想从容逛摊可早些到，节假日出发前查一下零售营业时段。",
+        "detail": "市市场部门负责管理。市政府资料记载，这里在二十世纪六十年代举办集市，到九十年代初逐步转为海鲜市场。",
+        "experience": "可以找找做洋葱鱼汤用的长鳍金枪鱼，再问问哪几种海产正当季。市场通过河运和公路收货。"
+      }
+    }
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "kind": "sports",
+    "area": "south",
+    "access": "malvinas",
+    "duration": "25–45",
+    "route": [
+      "Acceso en Coviem",
+      "Placa conmemorativa",
+      "Canchas y juegos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow a quiet moment at the plaque before heading to the recreation area. Check court availability if your visit is for sport.",
+        "detail": "Guayaquil’s municipal government renamed the former Parque Coviem and reopened it in October 2026 after repairs linked to the court-ordered measures of reparation.",
+        "experience": "The memorial and the renovated playing areas explain the park’s two roles. Give families space and keep off courts when organised games are in progress."
+      },
+      "es": {
+        "tip": "Deja un momento para leer la placa antes de pasar a la zona recreativa. Consulta si hay cancha disponible si tu objetivo es jugar.",
+        "detail": "El Municipio de Guayaquil cambió el nombre del antiguo parque Coviem y lo reabrió en octubre de 2026 después de una rehabilitación vinculada a medidas judiciales de reparación.",
+        "experience": "La placa y las canchas renovadas reflejan las dos funciones del parque. Deja espacio a las familias y respeta los partidos organizados."
+      },
+      "zh": {
+        "tip": "先留一点时间读纪念牌，再去休闲区。如果主要为打球而来，先查看场地是否空闲。",
+        "detail": "瓜亚基尔市政府为原科维耶姆公园更名，并在落实法院裁定的补救措施、翻修场地后，于 2026 年 10 月重新开放。",
+        "experience": "纪念牌和翻修后的球场分别体现了公园的纪念与休闲功能。遇到家庭访客或正在进行的比赛时，请给他们留出空间。"
+      }
+    }
   }
 }

@@ -2710,5 +2710,196 @@
         "answer": "可以，两处同在蔚蓝城片区。去公园使用第一个环岛定位，去圣堂使用拉多拉达的景点定位。"
       }
     }
+  },
+  {
+    "slug": "teatro-centro-de-arte",
+    "names": {
+      "en": "León Febres-Cordero Theatre and Arts Centre",
+      "es": "Teatro Centro de Arte León Febres-Cordero",
+      "zh": "莱昂·费夫雷斯·科尔德罗艺术中心剧院"
+    },
+    "address": "Av. Carlos Julio Arosemena, km 4.5 vía a la Costa",
+    "manager": "ingeArts",
+    "source": "https://www.teatrocentrodearte.org/teatrocentrodearte",
+    "related": [
+      "parque-central-los-ceibos",
+      "plaza-guayarte"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil’s Teatro Centro de Arte stages concerts, plays and other cultural events in a complex with a main auditorium and an experimental theatre.",
+        "walk": "Arrive at the Avenida Carlos Julio Arosemena entrance, check your ticket for the hall, and use the foyer to find your seating section.",
+        "photo": "Frame the name on the exterior before the show. Ask the venue about photography inside.",
+        "question": "Is this the same venue as the theatre in Parque Forestal?",
+        "answer": "Use the full name Teatro Centro de Arte León Febres-Cordero and the km 4.5 pin. Teatro Centro Cívico Eloy Alfaro is a separate venue."
+      },
+      "es": {
+        "history": "El Teatro Centro de Arte de Guayaquil presenta conciertos, teatro y otras actividades culturales en un complejo con sala principal y sala experimental.",
+        "walk": "Llega por la avenida Carlos Julio Arosemena, mira en la entrada qué sala figura en tu boleto y localiza tu sector desde el vestíbulo.",
+        "photo": "Encuadra el nombre del teatro en la fachada antes de la función. Consulta las reglas de fotografía interior.",
+        "question": "¿Es el mismo recinto que el teatro del Parque Forestal?",
+        "answer": "Usa el nombre completo Teatro Centro de Arte León Febres-Cordero y el punto del km 4,5. El Teatro Centro Cívico Eloy Alfaro está en otro lugar."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术中心剧院设有主剧场和实验剧场，定期举办音乐会、戏剧和其他文化活动。",
+        "walk": "从卡洛斯·胡利奥·阿罗塞梅纳大道入口抵达，进门核对票上的剧场，再通过门厅找到座位区域。",
+        "photo": "开演前可把外墙上的剧院名称拍下来。室内拍摄规则请向剧院咨询。",
+        "question": "这里是森林公园里的那座剧院吗？",
+        "answer": "导航时输入莱昂·费夫雷斯·科尔德罗艺术中心剧院全名，认准 4.5 公里处的定位。埃洛伊·阿尔法罗市民中心剧院位于另一处。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-lagos",
+    "names": {
+      "en": "Plaza Lagos Town Center",
+      "es": "Plaza Lagos Town Center",
+      "zh": "拉戈斯湖畔广场"
+    },
+    "address": "Km 6.5 vía Puntilla–Samborondón",
+    "manager": "plazaLagos",
+    "source": "https://www.plazalagos.com.ec/",
+    "related": [
+      "teatro-sanchez-aguilar",
+      "parque-bicentenario-samborondon"
+    ],
+    "city": "Samborondón",
+    "text": {
+      "en": {
+        "history": "Plaza Lagos is a lakeside dining and shopping complex on the Samborondón corridor, with pedestrian passages linking its garden, waterfront and island sections.",
+        "walk": "Enter from km 6.5, walk from the garden section to the lakeside promenade, then continue toward the island-side shops.",
+        "photo": "Photograph the reflections and buildings from the promenade and leave a clear route past the restaurant terraces.",
+        "question": "Can I go just for a walk or coffee?",
+        "answer": "You can use the plaza as a short lakeside stop. Check the individual café or restaurant before planning around a meal."
+      },
+      "es": {
+        "history": "Plaza Lagos es un complejo comercial y gastronómico junto al agua, con pasos peatonales entre los sectores Jardín, Malecón e Isla.",
+        "walk": "Entra por el km 6,5, camina desde Jardín al paseo del Malecón y continúa hacia los locales del sector Isla.",
+        "photo": "Fotografía los reflejos y edificios desde el paseo y deja libre el paso junto a las terrazas.",
+        "question": "¿Puedo pasar solo a caminar o tomar un café?",
+        "answer": "Puedes hacer una parada breve junto al lago. Consulta el horario del café o restaurante si vas a organizar la visita alrededor de una comida."
+      },
+      "zh": {
+        "history": "拉戈斯广场位于桑博龙东交通走廊上，步行通道把花园区、滨水区和岛区的餐厅与商铺连在一起。",
+        "walk": "从公路 6.5 公里处进入，由花园区走到滨水步道，然后去岛区的商铺。",
+        "photo": "从步道拍摄建筑与水中倒影，经过餐厅露台时给行人留出空间。",
+        "question": "可以只来走走或喝咖啡吗？",
+        "answer": "可以把这里排作湖边短停。如果想顺便用餐，先看咖啡馆或餐厅自己的营业时间。"
+      }
+    }
+  },
+  {
+    "slug": "puerto-hondo",
+    "names": {
+      "en": "Puerto Hondo Mangrove Recreation Area",
+      "es": "Balneario de Puerto Hondo",
+      "zh": "洪多港红树林休闲区"
+    },
+    "address": "Recinto Puerto Hondo, acceso desde Vía a la Costa",
+    "manager": "city",
+    "source": "https://www.rts.com.ec/noticia/conocemos-el-centro-recreacional-puerto-hondo/",
+    "related": [
+      "cerro-blanco",
+      "parque-lago"
+    ],
+    "text": {
+      "en": {
+        "history": "Puerto Hondo is a waterside community west of Guayaquil with an estuary boardwalk and family recreation next to the mangroves.",
+        "walk": "Turn off Vía a la Costa for the community, start at the public recreation area, and follow the visitor walkway to the estuary edge.",
+        "photo": "From the walkway, frame the water and the mangrove roots when the tide exposes them.",
+        "question": "Can I hire a kayak on the day?",
+        "answer": "Ask at the visitor area about current operators, available sessions and life jackets before planning the outing around a paddle."
+      },
+      "es": {
+        "history": "Puerto Hondo es un recinto ribereño al oeste de Guayaquil, con paseo junto al estero y espacios recreativos cerca del manglar.",
+        "walk": "Toma el desvío de la vía a la Costa hacia el recinto, empieza en el área recreativa pública y sigue el paseo hasta el borde del estero.",
+        "photo": "Desde el paseo, encuadra el agua y las raíces del manglar cuando queden al descubierto con la marea.",
+        "question": "¿Puedo alquilar un kayak el mismo día?",
+        "answer": "Pregunta en el área de visitantes por los operadores activos, los turnos y los chalecos antes de organizar la salida alrededor del remo."
+      },
+      "zh": {
+        "history": "洪多港是瓜亚基尔西面的滨水社区，河口步道和家庭休闲区紧邻红树林。",
+        "walk": "从海岸公路转入洪多港社区，先到公共休闲区，再沿访客步道走到河口边。",
+        "photo": "退潮露出红树林根系时，从步道把树根和水面一起拍下来。",
+        "question": "到现场能租皮划艇吗？",
+        "answer": "如果行程以划船为主，先在访客区询问当天营业的服务方、场次和救生衣。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-caraguay",
+    "names": {
+      "en": "Caraguay Municipal Market",
+      "es": "Mercado Municipal Caraguay",
+      "zh": "卡拉瓜伊市政市场"
+    },
+    "address": "Calle H y General Robles, ingreso por Av. Domingo Comín",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/dia-pescador-ecuatoriano-mercado-caraguay-mantiene-vivo-trabajo-tradicion/",
+    "related": [
+      "mercado-central",
+      "parque-forestal"
+    ],
+    "text": {
+      "en": {
+        "history": "Caraguay’s seafood market links Guayaquil’s Barrio Cuba with the fisheries of the Gulf of Guayaquil, with retail stalls beside the working wholesale and dock areas.",
+        "walk": "Approach via Avenida Domingo Comín, enter at Calle H and General Robles, and stay in the public retail aisles to browse the fish and shellfish stalls.",
+        "photo": "Look for the market sign outside. For stall photographs, ask the vendor and keep the aisle clear.",
+        "question": "Which part should I use for a small purchase?",
+        "answer": "Use the retail stalls. Wholesale and delivery areas are set up for bulk purchases and have separate hours."
+      },
+      "es": {
+        "history": "El mercado de mariscos Caraguay conecta el Barrio Cuba con la pesca del golfo de Guayaquil. Los puestos minoristas quedan junto a zonas de mayoreo y muelle de trabajo.",
+        "walk": "Llega por la avenida Domingo Comín, entra por la calle H y General Robles y recorre los pasillos públicos de pescados y mariscos.",
+        "photo": "Busca el letrero del mercado en el exterior. Si quieres fotografiar un puesto, pregunta al vendedor y deja libre el pasillo.",
+        "question": "¿Dónde compro una cantidad pequeña?",
+        "answer": "Ve a los puestos minoristas. Las áreas mayoristas y de descarga tienen su propio horario y atienden compras de volumen."
+      },
+      "zh": {
+        "history": "卡拉瓜伊海鲜市场连起古巴街区与瓜亚基尔湾的渔业。零售摊位旁还有独立的批发区和作业码头。",
+        "walk": "沿多明戈·科明大道进来，在 H 街与罗夫莱斯将军街交会处入场，走对公众开放的鱼虾零售通道。",
+        "photo": "先在外面找市场招牌取景。若想拍摊位，先问摊主，并给通道留出空间。",
+        "question": "只想少量购买，该去哪里？",
+        "answer": "请选择零售摊位。批发与卸货区域约定了各自的作业时段，主要面向大宗采购。"
+      }
+    }
+  },
+  {
+    "slug": "parque-cuatro-ninos-malvinas",
+    "names": {
+      "en": "Cuatro Niños de las Malvinas Memorial Park",
+      "es": "Parque Los Cuatro Niños de las Malvinas",
+      "zh": "马尔维纳斯四孩纪念公园"
+    },
+    "address": "Calle 47A SO y Av. Sixto Durán Borrero, ciudadela Coviem",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-cuatro-ninos-malvinas-reparacion-integral/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-forestal"
+    ],
+    "text": {
+      "en": {
+        "history": "In the Coviem neighbourhood, this renovated public park combines sports courts and play areas with a memorial to Ismael, Josué, Nehemías and Steven.",
+        "walk": "Use the Coviem address, pause at the memorial plaque, then follow the park paths toward the rebuilt courts and play area.",
+        "photo": "Photograph the park layout from a public path and leave space for visitors at the memorial plaque.",
+        "question": "What name should I use to find the park?",
+        "answer": "Use Parque Los Cuatro Niños de las Malvinas and add Coviem. Older listings may still use Parque Coviem."
+      },
+      "es": {
+        "history": "En la ciudadela Coviem, este parque público renovado reúne canchas, juegos y una placa en memoria de Ismael, Josué, Nehemías y Steven.",
+        "walk": "Llega a la dirección en Coviem, detente en la placa y sigue los senderos hacia las canchas y juegos renovados.",
+        "photo": "Fotografía el conjunto desde un sendero público y deja espacio a las personas que visitan la placa.",
+        "question": "¿Con qué nombre busco el parque?",
+        "answer": "Escribe Parque Los Cuatro Niños de las Malvinas y añade Coviem. Algunos mapas antiguos aún muestran Parque Coviem."
+      },
+      "zh": {
+        "history": "这座翻修后的社区公园位于科维耶姆住宅区，设有球场和游乐区，并立碑纪念伊斯梅尔、何苏埃、内赫米亚斯和史蒂文。",
+        "walk": "按科维耶姆社区的地址抵达，先在纪念牌前停留，再沿园路前往翻修后的球场和游乐区。",
+        "photo": "从公共步道拍公园全景，并给在纪念牌前停留的访客留出空间。",
+        "question": "在地图上应该搜什么名称？",
+        "answer": "搜索 Parque Los Cuatro Niños de las Malvinas，并加上 Coviem。旧地图有时仍叫它 Parque Coviem。"
+      }
+    }
   }
 ]
