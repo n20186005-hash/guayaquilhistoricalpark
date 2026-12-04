@@ -23,6 +23,9 @@ export const placeMap = (place: NearbyPlace) => {
 };
 
 const authorities: Record<string, { name: string; url: string }> = {
+  uartesLibrary: { name: "Universidad de las Artes · Biblioteca de las Artes", url: "https://biblioteca.uartes.edu.ec/inicio/ayuda/horarios/" },
+  cristoParish: { name: "Parroquia Cristo del Consuelo", url: "https://www.rts.com.ec/noticia/padre-benigno-reyes-semana-santa-es-el-centro-de-nuestra-fe-el-corazon-del-cristiano/" },
+  muegano: { name: "Muégano Teatro", url: "https://sensorial.org.ec/mapeo/teatro/espacios-de-presentacion-teatro/" },
   uartes: { name: "Universidad de las Artes · MZ14", url: "https://mz14.uartes.edu.ec/inicio/programacion/" },
   orchestra: { name: "Orquesta Sinfónica de Guayaquil", url: "https://osg.gob.ec/eventos/" },
   augustine: { name: "Orden de San Agustín Ecuador", url: "https://agustinos.ec/parroquia-san-agustin-guayaquil/" },

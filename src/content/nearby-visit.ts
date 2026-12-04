@@ -31,6 +31,8 @@ export const areas = {
 
 const access = {
   en: {
+    artsLibrary: ["Monday 08:00–17:00, Tuesday–Friday 08:00–18:00, Saturday 09:00–17:00. The El Telégrafo collection and Sala Ría have separate hours.", "General opening hours apply to the public. Consult the library for borrowing and special collection requirements."],
+    muegano: ["Opening follows the doors-open time in the event listing.", "Ticket prices and reservation instructions appear on the event announcement."],
     mz14: ["Check the MZ14 programme for exhibition and venue hours. The entrance can vary by event.", "The programme lists admission or registration arrangements for each event."],
     lisa: ["The city’s published schedule lists the aquatic area Tuesday through Sunday, 08:30–16:00, and sports spaces daily, 06:00–16:00. Check for changes before leaving.", "Ask the centre about pool access and registration for courses or community services."],
     civico: ["Check the event announcement for the date, door time and entry details.", "Admission follows the organiser’s announcement for each performance."],
@@ -67,6 +69,8 @@ const access = {
     theatre: ["Opening and entry depend on the performance schedule.", "Prices vary by performance and seating. Check the theatre’s programme."],
   },
   es: {
+    artsLibrary: ["Lunes de 08:00 a 17:00, martes a viernes de 08:00 a 18:00 y sábado de 09:00 a 17:00. El Fondo El Telégrafo y Sala Ría tienen horarios propios.", "El horario general es para el público. Consulta con la biblioteca los requisitos para préstamos y colecciones especiales."],
+    muegano: ["El acceso se ajusta a la apertura de puertas de cada actividad.", "Consulta el precio de las entradas y las instrucciones de reserva en el anuncio de la actividad."],
     mz14: ["Consulta la programación de MZ14 para ver los horarios. El ingreso puede variar según la actividad.", "La programación indica cómo ingresar o inscribirse en cada actividad."],
     lisa: ["El horario municipal indica piscina de martes a domingo, de 08:30 a 16:00, y espacios deportivos a diario, de 06:00 a 16:00. Consulta si hay cambios antes de salir.", "Pregunta en el centro por el acceso a la piscina y la inscripción en cursos o servicios comunitarios."],
     civico: ["Revisa el anuncio de la función para ver la fecha, la apertura de puertas y las condiciones de acceso.", "La entrada depende de lo que anuncie el organizador para cada función."],
@@ -103,6 +107,8 @@ const access = {
     theatre: ["El acceso depende de la cartelera de cada función.", "El precio varía por espectáculo y localidad. Consulta la cartelera del teatro."],
   },
   zh: {
+    artsLibrary: ["周一 08:00–17:00，周二至周五 08:00–18:00，周六 09:00–17:00。《电讯报》馆藏和 Sala Ría 展厅另有时段。", "一般开放时段面向公众。借阅手续和特藏使用条件可向图书馆咨询。"],
+    muegano: ["开门时间按各场活动公告安排。", "票价和预约方式请查看该场活动公告。"],
     mz14: ["展览和场馆开放时间请查 MZ14 节目单，入口以各场活动通知为准。", "入场或预约方式见各项活动的节目详情。"],
     lisa: ["市政府公布的时段为戏水区周二至周日 08:30–16:00，运动区每日 06:00–16:00。出发前请查当天安排。", "戏水区入场和社区课程报名请向中心咨询。"],
     civico: ["日期、开门时刻和入场安排请查看该场演出公告。", "入场及票价按主办方发布的各场演出安排。"],
@@ -143,6 +149,7 @@ const access = {
 export function visitAccess(locale: Locale, kind: keyof typeof access.en | keyof typeof newAccess.en) {
   const operator = kind === "river" ? "https://malecon.org.ec/" :
     kind === "perla" || kind === "separate" ? "https://malecon.org.ec/entretenimiento.php" :
+    kind === "artsLibrary" ? "https://biblioteca.uartes.edu.ec/inicio/ayuda/horarios/" :
     kind === "mz14" ? "https://mz14.uartes.edu.ec/inicio/programacion/" :
     kind === "hondo" ? "https://guayaquil.gob.ec/piscinas-municipales-gratuitas-estan-abiertas-publico-enfrentar-altas-temperaturas/" :
     kind === "caraguay" ? "https://guayaquil.gob.ec/wp-content/uploads/2023/06/HORARIO-DE-ATENCION-MERCADOS-MUNICIPALES-2023.pdf" :

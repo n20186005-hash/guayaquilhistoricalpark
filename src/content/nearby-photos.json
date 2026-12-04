@@ -342,5 +342,17 @@
   "polifuncional-puerto-lisa": {
     "src": "/nearby/polifuncional-puerto-lisa.webp",
     "source": "https://www.eluniverso.com/guayaquil/2018/05/22/nota/6771773/parque-acuatico-cerrado-21-dias/"
+  },
+  "biblioteca-de-las-artes": {
+    "src": "/nearby/biblioteca-de-las-artes.webp",
+    "source": "https://www.eluniverso.com/larevista/2019/07/28/nota/7442502/oda-moderno-arquitectura-moderna-guayaquil/"
+  },
+  "santuario-cristo-del-consuelo": {
+    "src": "/nearby/santuario-cristo-del-consuelo.webp",
+    "source": "https://wikimapia.org/14292319/Iglesia-Cristo-Del-Consuelo"
+  },
+  "espacio-muegano-teatro": {
+    "src": "/nearby/espacio-muegano-teatro.webp",
+    "source": "https://www.larepublica.ec/blog/2018/05/10/inauguran-espacio-muegano-teatro-a-cargo-de-santiago-roldos/"
   }
 }

@@ -2500,5 +2500,89 @@
         "experience": "园区把水上游乐、运动和社区服务集中在一起。同行人分开活动时，可先选好区域，再约在入口附近会合。"
       }
     }
+  },
+  "biblioteca-de-las-artes": {
+    "kind": "library",
+    "area": "historic",
+    "access": "artsLibrary",
+    "duration": "35–65",
+    "route": [
+      "Esquina de Pichincha y Aguirre",
+      "Acceso de la biblioteca",
+      "Zona de lectura"
+    ],
+    "text": {
+      "en": {
+        "tip": "Go on a weekday if you want to spend time in the collections. Take note of earlier closing times for individual rooms.",
+        "detail": "The Universidad de las Artes runs the library. Karl Kohn designed the building as the Banco de Descuento headquarters, and the library opened here in 2019.",
+        "experience": "Compare the restrained modernist exterior with the scale of the interior. Link the visit with the distinct municipal library on Pedro Carbo if you want to see two different collections."
+      },
+      "es": {
+        "tip": "Para dedicar tiempo a las colecciones, ve entre semana. Ten en cuenta que algunas salas cierran antes que la biblioteca.",
+        "detail": "La Universidad de las Artes gestiona la biblioteca. Karl Kohn proyectó el edificio para el Banco de Descuento y la biblioteca abrió aquí en 2019.",
+        "experience": "Compara el exterior modernista con la escala interior. Si quieres ver dos colecciones distintas, enlaza la visita con la Biblioteca Municipal en Pedro Carbo."
+      },
+      "zh": {
+        "tip": "想花时间查阅馆藏，可以安排工作日到访，并留意某些阅览区比图书馆更早关闭。",
+        "detail": "艺术图书馆由瓜亚基尔艺术大学管理。建筑原为折扣银行总部，由卡尔·科恩设计，2019 年以图书馆身份开放。",
+        "experience": "比一比简洁的现代主义立面和室内空间尺度。如果想看两套不同馆藏，可再去佩德罗·卡尔沃街的市立图书馆。"
+      }
+    }
+  },
+  "santuario-cristo-del-consuelo": {
+    "kind": "shrine",
+    "area": "south",
+    "access": "services",
+    "duration": "20–40",
+    "route": [
+      "Esquina de Lizardo García y calle A",
+      "Frente del santuario",
+      "Escalinata del santuario"
+    ],
+    "text": {
+      "en": {
+        "tip": "For a church visit, a regular weekday is simpler. On Good Friday expect street closures and allow time to walk the final stretch.",
+        "detail": "The parish coordinates worship at the sanctuary. The city publishes traffic and event details for the annual procession.",
+        "experience": "Use the main doorway as a starting point to understand the neighbourhood procession. Visit the separate Monumento de la Fe only if your itinerary includes the other end of the route."
+      },
+      "es": {
+        "tip": "Para visitar el templo, elige un día laborable habitual. El Viernes Santo, prevé cierres y tiempo para hacer el último tramo a pie.",
+        "detail": "La parroquia coordina el culto en el santuario. El Municipio publica el operativo y los cambios de tráfico de la procesión.",
+        "experience": "En la puerta principal se entiende el punto de partida de la procesión barrial. Si te interesa el otro extremo del recorrido, visita por separado el Monumento de la Fe."
+      },
+      "zh": {
+        "tip": "只想看教堂，普通工作日比较方便。圣周五有道路管制，可多留时间走完最后一段。",
+        "detail": "圣堂内的礼拜由当地堂区安排。每年巡游的现场安排和交通变更由市政府发布。",
+        "experience": "从圣堂正门可辨认街区巡游的起点。如果还想看路线另一端，可把信仰纪念碑作为另一站。"
+      }
+    }
+  },
+  "espacio-muegano-teatro": {
+    "kind": "theatre",
+    "area": "historic",
+    "access": "muegano",
+    "duration": "55–100",
+    "route": [
+      "Acceso desde Tomás Martínez",
+      "Callejón Magallanes",
+      "Puerta del Teatro Muégano"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a walk along Calle Panamá first, then use the theatre’s event notice to check the start time and any reservation instructions.",
+        "detail": "The independent Muégano Teatro group runs the space, which opened in 2018. Cultural mapping lists the venue separately from the nearby municipal performance plaza.",
+        "experience": "Look for the intimate entrance at alley level. The small indoor setting offers a different experience from nearby outdoor festival programming."
+      },
+      "es": {
+        "tip": "Pasea primero por la calle Panamá y usa el anuncio del teatro para confirmar la hora y las instrucciones de reserva.",
+        "detail": "El colectivo independiente Muégano Teatro gestiona este espacio, inaugurado en 2018. El directorio cultural registra el recinto por separado de la plaza municipal cercana.",
+        "experience": "Busca la entrada a nivel del callejón. La sala interior de pequeño formato ofrece una experiencia distinta de los festivales al aire libre del entorno."
+      },
+      "zh": {
+        "tip": "可以先走一段巴拿马街，再按剧场公告确认开演时间和预约方式。",
+        "detail": "独立团体穆埃加诺剧团运营这个于 2018 年启用的场地。当地文化场地名录将其与附近的市政广场分别列出。",
+        "experience": "留意小巷街面上尺度不大的入口。小型室内剧场的观演体验与附近的露天节庆场地各有特色。"
+      }
+    }
   }
 }

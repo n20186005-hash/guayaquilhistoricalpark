@@ -678,5 +678,41 @@
   "Zona acuática": {
     "en": "Aquatic zone",
     "zh": "戏水区"
+  },
+  "Esquina de Pichincha y Aguirre": {
+    "en": "Pichincha and Aguirre corner",
+    "zh": "皮钦查街与阿吉雷街交叉口"
+  },
+  "Acceso de la biblioteca": {
+    "en": "Library entrance",
+    "zh": "图书馆入口"
+  },
+  "Zona de lectura": {
+    "en": "Reading area",
+    "zh": "阅览区"
+  },
+  "Esquina de Lizardo García y calle A": {
+    "en": "Corner of Lizardo García and Calle A",
+    "zh": "利萨尔多·加西亚街与 A 街交叉口"
+  },
+  "Frente del santuario": {
+    "en": "Sanctuary frontage",
+    "zh": "圣堂正面"
+  },
+  "Escalinata del santuario": {
+    "en": "Sanctuary steps",
+    "zh": "圣堂台阶"
+  },
+  "Acceso desde Tomás Martínez": {
+    "en": "Tomás Martínez approach",
+    "zh": "托马斯·马丁内斯街方向入口"
+  },
+  "Callejón Magallanes": {
+    "en": "Callejón Magallanes",
+    "zh": "麦哲伦小巷"
+  },
+  "Puerta del Teatro Muégano": {
+    "en": "Muégano theatre door",
+    "zh": "穆埃加诺剧场门口"
   }
 }

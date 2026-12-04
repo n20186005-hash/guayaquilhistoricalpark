@@ -3283,5 +3283,119 @@
         "answer": "各项服务分开安排。泳池请查看市政公告，课程报名和场地安排可到中心咨询。"
       }
     }
+  },
+  {
+    "slug": "biblioteca-de-las-artes",
+    "names": {
+      "en": "Library of the Arts",
+      "es": "Biblioteca de las Artes",
+      "zh": "艺术图书馆"
+    },
+    "address": "Pichincha y Aguirre",
+    "manager": "uartesLibrary",
+    "source": "https://concurso.uartes.edu.ec/media/normativa_documentacion/2023/07/08/normativa_20237811029.pdf#page=105",
+    "related": [
+      "biblioteca-municipal",
+      "centro-cultural-mz14"
+    ],
+    "text": {
+      "en": {
+        "history": "The Universidad de las Artes turned a former bank at Pichincha and Aguirre into a public arts library. Read in the restored building and explore its collections on art and local cultural history.",
+        "walk": "Begin on the corner of Pichincha and Aguirre to look at the exterior. At the entrance, ask for the reading area or the El Telégrafo collection, depending on your interests.",
+        "photo": "Use the opposite pavement to frame both street elevations. Ask library staff before photographing the reading rooms.",
+        "question": "Can I visit if I am not a student?",
+        "answer": "Yes. The library publishes public opening hours. If you want to consult the El Telégrafo collection or visit Sala Ría, look up that space’s schedule separately."
+      },
+      "es": {
+        "history": "La Universidad de las Artes convirtió un antiguo banco en la esquina de Pichincha y Aguirre en una biblioteca pública especializada en artes. El edificio rehabilitado alberga salas de lectura y fondos sobre la cultura local.",
+        "walk": "Empieza en Pichincha y Aguirre para ver el exterior. Al entrar, pregunta por la sala de lectura o por el Fondo El Telégrafo, según tu interés.",
+        "photo": "Desde la acera opuesta, encuadra los dos frentes. Consulta al personal antes de fotografiar las salas de lectura.",
+        "question": "¿Puedo visitar la biblioteca sin ser estudiante?",
+        "answer": "Sí. La biblioteca publica horarios para el público general. Para consultar el Fondo El Telégrafo o visitar Sala Ría, revisa el horario específico del espacio."
+      },
+      "zh": {
+        "history": "瓜亚基尔艺术大学把皮钦查街与阿吉雷街交会处的原银行大楼改为公共艺术图书馆。修缮后的馆内设有阅览区和本地文化馆藏。",
+        "walk": "先在皮钦查街与阿吉雷街的街角看外观。进门后可按兴趣询问公共阅览区或《电讯报》馆藏的位置。",
+        "photo": "从对面人行道取景，可以把街角两侧的立面拍在一起。进入阅览区拍照前请向工作人员询问。",
+        "question": "不是艺术大学的学生也能进吗？",
+        "answer": "可以，图书馆公布了面向公众的开放时间。《电讯报》馆藏和 Sala Ría 展厅各有时段，需要分别查看。"
+      }
+    }
+  },
+  {
+    "slug": "santuario-cristo-del-consuelo",
+    "names": {
+      "en": "Christ of Consolation Sanctuary",
+      "es": "Santuario Cristo del Consuelo",
+      "zh": "慰藉基督圣堂"
+    },
+    "address": "Lizardo García y calle A",
+    "manager": "cristoParish",
+    "source": "https://guayaquil.gob.ec/fe-seguridad-marcaron-procesion-cristo-consuelo-guayaquil/",
+    "related": [
+      "iglesia-san-jose",
+      "parque-espana"
+    ],
+    "text": {
+      "en": {
+        "history": "The Christ of Consolation Sanctuary in southwest Guayaquil is the starting point of a major Good Friday procession. On an ordinary day, the corner of Lizardo García and calle A is a short visit for the church exterior and worship.",
+        "walk": "Approach along Lizardo García and pause at calle A to see the front. Follow the parish’s directions to enter if the church is open.",
+        "photo": "Frame the church from the opposite pavement and leave the immediate steps clear for worshippers.",
+        "question": "Does the procession finish at the church?",
+        "answer": "The 2026 procession started here and finished at the Monumento de la Fe in Cisne II. Check the city’s route and traffic plan for the year you visit."
+      },
+      "es": {
+        "history": "El Santuario Cristo del Consuelo, al suroeste de Guayaquil, es el punto de salida de una de las grandes procesiones del Viernes Santo. En un día habitual, la esquina de Lizardo García y la calle A permite una parada breve para ver el templo o asistir al culto.",
+        "walk": "Llega por Lizardo García y detente en la calle A para ver el frente. Si el templo abre, sigue las indicaciones parroquiales para entrar.",
+        "photo": "Fotografía el frente desde la acera de enfrente y deja libre la escalinata para los feligreses.",
+        "question": "¿La procesión termina en el templo?",
+        "answer": "En 2026 salió del santuario y terminó en el Monumento de la Fe, en Cisne II. Consulta el recorrido y el plan vial del año de tu visita."
+      },
+      "zh": {
+        "history": "慰藉基督圣堂位于瓜亚基尔西南部，是当地圣周五大型巡游的起点。平日走到利萨尔多·加西亚街和 A 街交叉口，可以短暂停留看教堂外观或参加礼拜。",
+        "walk": "沿利萨尔多·加西亚街到 A 街拐角，先看看教堂正面。圣堂开放时按堂区指引进入。",
+        "photo": "从街对面的人行道拍建筑正面，把门前台阶留给出入的信众。",
+        "question": "巡游会回到这座教堂结束吗？",
+        "answer": "2026 年巡游从圣堂出发，在西斯内二区的信仰纪念碑结束。出发前查一下到访当年的路线和交通安排。"
+      }
+    }
+  },
+  {
+    "slug": "espacio-muegano-teatro",
+    "names": {
+      "en": "Muégano Theatre Space",
+      "es": "Espacio Muégano Teatro",
+      "zh": "穆埃加诺剧场"
+    },
+    "address": "Callejón Magallanes, a la altura de Tomás Martínez",
+    "manager": "muegano",
+    "source": "https://sensorial.org.ec/mapeo/teatro/espacios-de-presentacion-teatro/",
+    "related": [
+      "plaza-de-los-teatros",
+      "centro-cultural-mz14"
+    ],
+    "text": {
+      "en": {
+        "history": "This independent theatre is tucked into Callejón Magallanes, near the Calle Panamá cultural corridor. Muégano stages contemporary performing arts in an intimate venue.",
+        "walk": "Approach from Tomás Martínez and follow the short Callejón Magallanes segment to the named theatre door. For a performance, arrive before the posted door time.",
+        "photo": "Use a pavement-side view of the street-level glass frontage and leave the entrance clear for the audience.",
+        "question": "Can I visit the inside without a performance ticket?",
+        "answer": "Check the programme or contact the venue. Entry is tied to the announced performance, workshop or other public activity."
+      },
+      "es": {
+        "history": "Este teatro independiente ocupa un local del callejón Magallanes, cerca del corredor cultural de la calle Panamá. Muégano presenta artes escénicas contemporáneas en una sala de formato íntimo.",
+        "walk": "Acércate desde Tomás Martínez y sigue el tramo corto del callejón Magallanes hasta la puerta señalizada. Si vas a una función, llega antes de la apertura anunciada.",
+        "photo": "Encuadra la fachada acristalada desde un lateral y deja libre el ingreso para el público.",
+        "question": "¿Puedo ver el interior sin entrada para una función?",
+        "answer": "Consulta la cartelera o contacta con el espacio. El ingreso corresponde a las funciones, talleres u otras actividades públicas anunciadas."
+      },
+      "zh": {
+        "history": "这座独立剧场位于麦哲伦小巷，离巴拿马街文化走廊很近。穆埃加诺剧团在紧凑的室内场地呈现当代表演作品。",
+        "walk": "从托马斯·马丁内斯街走进麦哲伦小巷，找到标有剧场名称的门。看演出时按公告提早到场。",
+        "photo": "可从街面一侧拍摄底层玻璃立面，注意给排队的观众留出进门通道。",
+        "question": "没有演出票能进去看看吗？",
+        "answer": "请先看节目单或联系剧场。室内开放通常随公开演出、工作坊或其他活动安排。"
+      }
+    }
   }
 ]
