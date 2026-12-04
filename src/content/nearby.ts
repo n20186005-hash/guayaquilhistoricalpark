@@ -16,6 +16,15 @@ export const nearbyLanguages = (slug?: string) => ({
 export const placeCity = (place: NearbyPlace) =>
   ("city" in place ? place.city : undefined) ?? (place.slug === "teatro-sanchez-aguilar" ? "Samborondón" : "Guayaquil");
 
+const chineseCities: Partial<Record<string, string>> = {
+  Guayaquil: "瓜亚基尔",
+  "Samborondón": "桑博龙东",
+  "Durán": "杜兰",
+};
+
+export const nearbyCityLabel = (locale: Locale, city: string) =>
+  locale === "zh" ? chineseCities[city] ?? city : city;
+
 export const placeMapQuery = (place: NearbyPlace) =>
   [place.names.es, place.address, placeCity(place), "Ecuador"].join(", ");
 

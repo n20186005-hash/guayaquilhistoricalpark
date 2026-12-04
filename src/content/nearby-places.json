@@ -216,14 +216,14 @@
         "history": "La plaza honra a José Joaquín de Olmedo, figura de la independencia y primer alcalde de Guayaquil.",
         "walk": "Comienza donde la avenida Olmedo llega al malecón, rodea el monumento y sigue hacia la torre.",
         "photo": "Busca un ángulo lateral para mostrar la estatua con el entorno del malecón.",
-        "question": "¿Sirve como inicio del paseo?",
+        "question": "¿Sirve como inicio del Malecón 2000?",
         "answer": "Sí, es un punto de partida meridional para recorrer los monumentos hacia el norte."
       },
       "zh": {
         "history": "广场纪念瓜亚基尔独立运动的重要人物、首任市长何塞·华金·德·奥尔梅多。",
         "walk": "从奥尔梅多大道与河岸交会处绕纪念像一圈，然后沿河向北。",
         "photo": "侧拍雕像，把长廊或河面的空间关系带入构图。",
-        "question": "这里适合作为长廊起点吗？",
+        "question": "这里适合作为马雷孔 2000 滨河长廊的起点吗？",
         "answer": "适合从南往北走，先看奥尔梅多雕像和钟楼。"
       }
     }
@@ -289,14 +289,14 @@
         "answer": "Check the current programme. Permanent collection holdings and works on display are different things."
       },
       "es": {
-        "history": "En el extremo norte del malecón, el MAAC reúne arqueología prehispánica y arte contemporáneo.",
+        "history": "En el extremo norte del Malecón 2000, el MAAC reúne arqueología prehispánica y arte contemporáneo.",
         "walk": "Llega desde Loja, revisa qué salas están abiertas y recorre la sección arqueológica antes de las exposiciones temporales.",
         "photo": "Usa el paseo junto al río para una foto exterior y consulta las reglas dentro de cada sala.",
         "question": "¿Se exhibe toda la colección?",
         "answer": "Consulta la programación. Las piezas que custodia el museo superan las que expone en un momento dado."
       },
       "zh": {
-        "history": "长廊北端的馆舍兼具前西班牙时期考古与当代艺术展览。",
+        "history": "马雷孔 2000 滨河长廊北端的馆舍兼具前西班牙时期考古与当代艺术展览。",
         "walk": "从洛哈街到馆，先核实开放展厅，再决定从考古展或临展开始。",
         "photo": "从滨河步道拍外观；进入展厅后先了解拍摄规则。",
         "question": "馆藏都会公开陈列吗？",
@@ -791,7 +791,7 @@
       },
       "zh": {
         "history": "市政厅位于滨河行政建筑群，外立面庄重，临街可观察柱廊。",
-        "walk": "从十月十日街靠近，沿外墙步行至相邻的行政广场。",
+        "walk": "从八月十日街靠近，沿外墙步行至相邻的行政广场。",
         "photo": "对街适合拍建筑全貌，廊下适合观察柱式和细部。",
         "question": "可以进楼参观吗？",
         "answer": "先按外观游览安排；公开导览和活动以市政府通知为准。"
@@ -966,7 +966,7 @@
     ],
     "text": {
       "en": {
-        "history": "This promenade follows the Estero Salado rather than the Guayas riverfront and is managed by the same waterfront foundation.",
+        "history": "This promenade follows the Estero Salado and is managed by the foundation that also runs Malecón 2000.",
         "walk": "Start near the 5 de Junio bridge and walk the open promenade before deciding whether to continue toward Guayarte.",
         "photo": "Photograph the inlet and bridge together to convey the shape of the estuary.",
         "question": "Which Malecón should I select in Maps?",
@@ -2588,7 +2588,7 @@
       },
       "zh": {
         "history": "这座北瓜亚基尔社区市场集中出售蔬果、鲜花、海鲜和熟食，服务绍塞斯九区居民。",
-        "walk": "任选一个入口进去，先逛水果和鲜花摊，再到熟食区。",
+        "walk": "从绍塞斯九区市场的任一入口进去，先逛水果和鲜花摊，再到熟食区。",
         "photo": "拍摄水果或鲜花陈列前先问摊主，并给入口留出通道。",
         "question": "为什么适合早上来？",
         "answer": "市政府公布市场早上六点开放，往北继续游览前，可先采购水果或找点熟食。"

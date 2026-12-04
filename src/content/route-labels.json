@@ -750,5 +750,213 @@
   "Ingreso de eventos del Palacio de Cristal": {
     "en": "Crystal Palace event entry",
     "zh": "水晶宫活动入口"
+  },
+  "Olmedo": {
+    "en": "Olmedo Square",
+    "zh": "奥尔梅多广场"
+  },
+  "Torre Morisca": {
+    "en": "Moorish Clock Tower",
+    "zh": "摩尔式钟楼"
+  },
+  "La Rotonda": {
+    "en": "La Rotonda Monument",
+    "zh": "拉罗通达纪念碑"
+  },
+  "Av. 9 de Octubre": {
+    "en": "9 de Octubre Avenue",
+    "zh": "十月九日大道"
+  },
+  "Calle Aguirre": {
+    "en": "Aguirre Street",
+    "zh": "阿吉雷街"
+  },
+  "Sector Junín": {
+    "en": "Junín section",
+    "zh": "胡宁路段"
+  },
+  "Av. Olmedo": {
+    "en": "Olmedo Avenue",
+    "zh": "奥尔梅多大道"
+  },
+  "Malecón y Loja": {
+    "en": "Malecón and Loja",
+    "zh": "滨河大道与洛哈街交会处"
+  },
+  "Calle Loja": {
+    "en": "Loja Street",
+    "zh": "洛哈街"
+  },
+  "Plaza Colón": {
+    "en": "Colón Square",
+    "zh": "科隆广场"
+  },
+  "Numa Pompilio Llona": {
+    "en": "Numa Pompilio Llona Street",
+    "zh": "努马·蓬皮利奥·约纳街"
+  },
+  "Puerto Santa Ana": {
+    "en": "Puerto Santa Ana waterfront",
+    "zh": "圣安娜港滨水区"
+  },
+  "Vicente Rocafuerte": {
+    "en": "Vicente Rocafuerte Street",
+    "zh": "比森特·罗卡富埃尔特街"
+  },
+  "Astillero 1": {
+    "en": "Astillero 1 building",
+    "zh": "阿斯蒂列罗 1 号楼"
+  },
+  "Panamá e Imbabura": {
+    "en": "Panamá and Imbabura junction",
+    "zh": "巴拿马街与因巴布拉街交会处"
+  },
+  "Calle Panamá": {
+    "en": "Panamá Street",
+    "zh": "巴拿马街"
+  },
+  "Calle Chile": {
+    "en": "Chile Street",
+    "zh": "智利街"
+  },
+  "Parque Seminario": {
+    "en": "Seminario Park",
+    "zh": "塞米纳里奥公园"
+  },
+  "Clemente Ballén": {
+    "en": "Clemente Ballén Street",
+    "zh": "克莱门特·巴连街"
+  },
+  "Calle Pichincha": {
+    "en": "Pichincha Street",
+    "zh": "皮钦查街"
+  },
+  "Pasaje Arosemena": {
+    "en": "Arosemena Passage",
+    "zh": "阿罗塞梅纳通道"
+  },
+  "Calle 10 de Agosto": {
+    "en": "10 de Agosto Street",
+    "zh": "八月十日街"
+  },
+  "Plaza de la Administración": {
+    "en": "Administration Square",
+    "zh": "行政广场"
+  },
+  "Sucre y Pedro Carbo": {
+    "en": "Sucre and Pedro Carbo junction",
+    "zh": "苏克雷街与佩德罗·卡尔沃街交会处"
+  },
+  "Pichincha 500": {
+    "en": "500 Pichincha Street",
+    "zh": "皮钦查街 500 号"
+  },
+  "Av. 9 de Octubre y Carchi": {
+    "en": "9 de Octubre Avenue and Carchi Street",
+    "zh": "十月九日大道与卡尔奇街交会处"
+  },
+  "Villa Rosa Herlinda": {
+    "en": "Villa Rosa Herlinda mansion",
+    "zh": "罗莎·埃尔琳达别墅"
+  },
+  "Puente 5 de Junio": {
+    "en": "5 de Junio Bridge",
+    "zh": "六月五日桥"
+  },
+  "Carlos Julio Arosemena": {
+    "en": "Carlos Julio Arosemena Avenue",
+    "zh": "卡洛斯·胡利奥·阿罗塞梅纳大道"
+  },
+  "Plaza Guayarte": {
+    "en": "Guayarte Square",
+    "zh": "瓜亚尔特广场"
+  },
+  "Av. Quito y El Oro": {
+    "en": "Quito Avenue and El Oro Street",
+    "zh": "基多大道与埃尔奥罗街交会处"
+  },
+  "Teatro Centro Cívico": {
+    "en": "Civic Centre Theatre",
+    "zh": "市民中心剧院"
+  },
+  "Av. Paseo del Parque": {
+    "en": "Paseo del Parque Avenue",
+    "zh": "公园大道"
+  },
+  "Vía a Samborondón": {
+    "en": "Vía a Samborondón road",
+    "zh": "桑博龙东公路"
+  },
+  "Calixto Romero": {
+    "en": "Calixto Romero Street",
+    "zh": "卡利克斯托·罗梅罗街"
+  },
+  "Parque Calixto Romero": {
+    "en": "Calixto Romero Park",
+    "zh": "卡利克斯托·罗梅罗公园"
+  },
+  "Pedro Carbo": {
+    "en": "Pedro Carbo Street",
+    "zh": "佩德罗·卡尔沃街"
+  },
+  "Plaza San Francisco": {
+    "en": "San Francisco Square",
+    "zh": "圣弗朗西斯科广场"
+  },
+  "Julián Coronel": {
+    "en": "Julián Coronel Avenue",
+    "zh": "胡利安·科罗内尔大道"
+  },
+  "Sector Julián Coronel": {
+    "en": "Julián Coronel area",
+    "zh": "胡利安·科罗内尔片区"
+  },
+  "Av. Barcelona": {
+    "en": "Barcelona Avenue",
+    "zh": "巴塞罗那大道"
+  },
+  "Av. Quito": {
+    "en": "Quito Avenue",
+    "zh": "基多大道"
+  },
+  "Av. de las Américas": {
+    "en": "Las Américas Avenue",
+    "zh": "美洲大道"
+  },
+  "Durán": {
+    "en": "Durán terminal",
+    "zh": "杜兰终点站"
+  },
+  "Av. Samuel Cisneros": {
+    "en": "Samuel Cisneros Avenue",
+    "zh": "萨穆埃尔·西斯内罗斯大道"
+  },
+  "Malecón y Aguirre": {
+    "en": "Malecón and Aguirre junction",
+    "zh": "滨河大道与阿吉雷街交会处"
+  },
+  "República de Guayaquil y Pedro Carbo": {
+    "en": "República de Guayaquil and Pedro Carbo junction",
+    "zh": "瓜亚基尔共和国街与佩德罗·卡尔沃街交会处"
+  },
+  "Casa de la Cultura": {
+    "en": "House of Culture",
+    "zh": "文化之家"
+  },
+  "Eloy Alfaro y Cañar": {
+    "en": "Eloy Alfaro and Cañar junction",
+    "zh": "埃洛伊·阿尔法罗大道与卡尼亚尔街交会处"
+  },
+  "Complejo Jambelí": {
+    "en": "Jambelí Naval Complex",
+    "zh": "汉贝利海军综合区"
+  },
+  "José Santiago Castillo": {
+    "en": "José Santiago Castillo Street",
+    "zh": "何塞·圣地亚哥·卡斯蒂略街"
+  },
+  "Plaza Baquerizo": {
+    "en": "Baquerizo Square",
+    "zh": "巴克里索广场"
   }
 }

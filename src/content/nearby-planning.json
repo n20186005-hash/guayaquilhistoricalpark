@@ -1,0 +1,462 @@
+{
+  "malecon-2000": {
+    "en": "If walking one way, enter near Plaza Olmedo and finish at the gardens. For a shorter visit, use the 9 de Octubre entrance and choose one riverfront segment.",
+    "es": "Si caminas en un solo sentido, entra cerca de Plaza Olmedo y termina en los jardines. Para una visita corta, entra por 9 de Octubre y elige un tramo.",
+    "zh": "想单向游览，可从奥尔梅多广场附近进、在北段花园结束。时间短就从十月九日大道进，只逛一段河岸。"
+  },
+  "rotonda": {
+    "en": "Start at the 9 de Octubre entrance and look back from the promenade to see how the monument frames the avenue’s river end. Continue south for the clock tower.",
+    "es": "Empieza por 9 de Octubre y mira desde el paseo cómo el monumento enmarca el remate de la avenida. Sigue al sur hacia la torre.",
+    "zh": "从十月九日大道入口到河边，回望纪念碑如何框住大道尽头。下一站钟楼在南侧。"
+  },
+  "torre-morisca": {
+    "en": "Use Aguirre Street as the meeting point. Look up from the base for the clock and upper details, then step toward the river to frame the entire tower.",
+    "es": "Queda en la calle Aguirre. Mira el reloj y los detalles superiores desde la base y aléjate hacia el río para ver la torre completa.",
+    "zh": "在阿吉雷街入口会合。先从塔底看钟面和顶部细节，再退向河边取全景。"
+  },
+  "la-perla": {
+    "en": "If the group includes people who prefer to stay on the ground, agree on a meeting point by the ticket area before boarding. The northern gardens make an outdoor stop before or after the ride.",
+    "es": "Si parte del grupo se queda en tierra, fija un punto de encuentro junto a la taquilla antes de subir. Los jardines del norte sirven para un paseo antes o después.",
+    "zh": "有人不想乘摩天轮时，登舱前在售票区附近约好会合点。乘坐前后可到北段花园走走。"
+  },
+  "jardines-malecon": {
+    "en": "Use the Junín sector to reach the gardens directly. Pause at the lagoons before following the paths toward La Perla, where the river view opens up.",
+    "es": "Entra por el sector Junín. Haz una pausa junto a las lagunas antes de seguir los senderos hacia La Perla, donde se abre la vista al río.",
+    "zh": "从胡宁路段直达花园。先在水池旁停一停，再沿园路走向摩天轮，那里能看到开阔河面。"
+  },
+  "plaza-olmedo": {
+    "en": "Meet beside the monument rather than at a generic Malecón pin. The Crystal Palace makes a separate short stop if you want to see the former market building.",
+    "es": "Queda junto al monumento en vez de marcar todo el Malecón. El Palacio de Cristal es otra parada breve si quieres ver el antiguo mercado.",
+    "zh": "约在纪念像旁，比只发滨河长廊总定位明确。想看原南市场建筑，可把水晶宫另排一站。"
+  },
+  "museo-miniatura": {
+    "en": "At the Loja entrance, ask for the miniature museum by name. Keep time for the dioramas, then use the open MAAC forecourt to regroup.",
+    "es": "En el acceso de Loja, pregunta por el Museo en Miniatura. Reserva tiempo para los dioramas y usa la explanada del MAAC para reunirte al salir.",
+    "zh": "从洛哈街入口到达后，直接问微缩博物馆。看完场景模型，可到 MAAC 前广场和同行人会合。"
+  },
+  "maac": {
+    "en": "Decide whether you want archaeology or contemporary exhibitions first. Both can be combined with a waterfront walk from Calle Loja, while the miniature museum has its own entrance information.",
+    "es": "Elige primero entre arqueología y exposiciones contemporáneas. Combina la visita con el paseo desde Loja y localiza por separado el Museo en Miniatura.",
+    "zh": "先决定主看考古展还是当代艺术展。从洛哈街出来可接滨河散步；微缩博物馆请另核对入口。"
+  },
+  "las-penas": {
+    "en": "Begin at Plaza Colón and take Numa Pompilio Llona toward Puerto Santa Ana. Add the hill stairs separately if you want the lookout, since that changes the effort and timing.",
+    "es": "Empieza en Plaza Colón y toma Numa Pompilio Llona hacia Puerto Santa Ana. Añade la escalinata por separado si quieres el mirador y prepara más tiempo.",
+    "zh": "从科隆广场走努马·蓬皮利奥·约纳街去圣安娜港。想上观景台，可另安排登山阶梯并多留时间。"
+  },
+  "cerro-santa-ana": {
+    "en": "Choose the stair climb before leaving Plaza Colón. If you are travelling with someone who skips stairs, agree to meet again at the base.",
+    "es": "Decide si subirás la escalinata antes de salir de Plaza Colón. Si alguien prefiere evitar peldaños, fija el encuentro abajo.",
+    "zh": "离开科隆广场前先决定是否登阶。同行人若想避开楼梯，可约在山脚会合。"
+  },
+  "faro-santa-ana": {
+    "en": "Allow time for the descent after the last viewpoint. From the upper plaza, frame the river first, then look at the lighthouse from an unobstructed corner.",
+    "es": "Deja tiempo para bajar después del mirador. En la plaza superior, encuadra primero el río y busca luego un rincón despejado para ver el faro.",
+    "zh": "在山顶观景后给下阶梯留时间。可先拍瓜亚斯河，再从开阔处看灯塔全貌。"
+  },
+  "plaza-colon": {
+    "en": "Use the square as a meeting point before choosing between the fire museum, the heritage street and the hill stairs.",
+    "es": "Usa la plaza como punto de encuentro antes de elegir entre el museo del bombero, la calle patrimonial y la escalinata.",
+    "zh": "可以在广场会合，再选择去消防博物馆、历史街道或登山阶梯。"
+  },
+  "museo-bomberos": {
+    "en": "Look for the museum door facing the Plaza Colón area. Reserve time for the vehicles and equipment displays before taking the outdoor route into Las Peñas.",
+    "es": "Busca el ingreso del museo junto a Plaza Colón. Reserva tiempo para los vehículos y equipos antes de continuar al aire libre hacia Las Peñas.",
+    "zh": "在科隆广场一带找博物馆入口。先留时间看消防车辆与器材，再步行去拉斯佩尼亚斯。"
+  },
+  "puerto-santa-ana": {
+    "en": "Use the river edge to orient the walk, and the Astillero building names to find specific museums. If meeting for dinner, share the venue door rather than the whole waterfront.",
+    "es": "Usa la orilla para orientarte y los nombres de los edificios Astillero para los museos. Para cenar, comparte la puerta del local en vez del malecón entero.",
+    "zh": "散步沿河辨方向，找博物馆则认准阿斯蒂列罗楼名。若约晚餐，发餐厅入口比发整段水岸更准确。"
+  },
+  "museo-julio-jaramillo": {
+    "en": "At Puerto Santa Ana, locate Astillero 1 before looking for the second floor. If time is short, focus on the sections most closely linked to Jaramillo’s career and local popular music.",
+    "es": "En Puerto Santa Ana, localiza Astillero 1 antes de subir al segundo piso. Si tienes poco tiempo, prioriza las secciones de Jaramillo y la música popular.",
+    "zh": "在圣安娜港先辨认阿斯蒂列罗 1 号楼，再找二楼。时间紧可先看与哈拉米约生涯及本地流行音乐相关的展陈。"
+  },
+  "calle-panama": {
+    "en": "Use Imbabura as the cacao museum stop and Tomás Martínez to find the outdoor performance area. A restaurant or theatre reservation has its own door and time.",
+    "es": "Usa Imbabura para el museo del cacao y Tomás Martínez para el espacio de funciones al aire libre. Un restaurante o teatro tiene su propia entrada y hora.",
+    "zh": "到因巴布拉街找可可博物馆，到托马斯·马丁内斯街辨认露天演出区。餐厅与剧场各有入口和预约时间。"
+  },
+  "museo-cacao": {
+    "en": "Enter at Panamá and Imbabura for the museum. Leave the street photos and the neighbouring open plaza for after the indoor exhibits so you can work around the gallery schedule.",
+    "es": "Entra por Panamá e Imbabura. Deja las fotos callejeras y la plaza vecina para después de las salas y adapta el paseo al horario del museo.",
+    "zh": "从巴拿马街和因巴布拉街交会处入馆。可先看室内展陈，把街景与附近广场留到出馆后，方便配合场馆时段。"
+  },
+  "parque-seminario": {
+    "en": "See the iguanas from the park paths and give them space. To photograph the cathedral as well, use the park edge facing the church instead of stepping into the street.",
+    "es": "Observa las iguanas desde los senderos y dales espacio. Para incluir la catedral, usa el borde del parque frente al templo.",
+    "zh": "在园路上观察鬣蜥，给动物留出空间。想连主教座堂一起拍，可在面向教堂的公园边缘取景。"
+  },
+  "catedral": {
+    "en": "Begin at the park facing the cathedral for the whole façade. Walk to Clemente Ballén for the entrance, and keep the architecture visit separate from any service in progress.",
+    "es": "Empieza desde el parque para ver la fachada completa. Busca el ingreso por Clemente Ballén y respeta el desarrollo del culto al recorrer el templo.",
+    "zh": "先在对面公园看完整立面，再去克莱门特·巴连街找入口。礼拜进行时，可把建筑参观安排到礼拜前后。"
+  },
+  "plaza-administracion": {
+    "en": "Come in from Pichincha to see the passage framed by civic buildings. Continue toward the Malecón if your next stop is the clock tower or waterfront.",
+    "es": "Entra desde Pichincha para ver el pasaje entre edificios cívicos. Sigue hacia el Malecón si luego quieres visitar la torre o la ribera.",
+    "zh": "从皮钦查街进入，看公共建筑如何围合通道。下一站若是钟楼或河岸，可继续走向滨河长廊。"
+  },
+  "palacio-municipal": {
+    "en": "Use the covered street frontage to see the ground-floor bays, then cross toward the plaza for a wider architectural view. Treat interior access as a separate visit.",
+    "es": "Mira los soportales desde la calle y pasa a la plaza para ver el conjunto. Planifica el acceso interior como visita aparte.",
+    "zh": "沿临街骑楼看底层柱跨，再到广场取整栋建筑的全景。入内参观可单独按开放安排计划。"
+  },
+  "museo-municipal": {
+    "en": "Begin at Sucre and Pedro Carbo. If your visit is short, choose a section of the city timeline rather than rushing through every gallery, then continue to Seminario Park.",
+    "es": "Empieza en Sucre y Pedro Carbo. Para una visita corta, elige una parte de la cronología de la ciudad y sigue luego hacia Parque Seminario.",
+    "zh": "从苏克雷街与佩德罗·卡尔沃街交会处入馆。时间有限可重点看一段城市历史，再前往塞米纳里奥公园。"
+  },
+  "museo-nahim-isaias": {
+    "en": "Find the Pichincha entrance first. Inside, look for display captions explaining the period and use of the pieces before walking on to Administration Square.",
+    "es": "Localiza primero el acceso de Pichincha. Busca las cartelas que explican la época y el uso de las piezas antes de seguir a la Plaza de la Administración.",
+    "zh": "先找皮钦查街入口。参观时可看展签中的年代及用途说明，然后再走去行政广场。"
+  },
+  "parque-centenario": {
+    "en": "Use 9 de Octubre to approach the central column. Walk around its base before exiting toward Carchi if you plan to continue to Presley Norton Museum.",
+    "es": "Entra por 9 de Octubre hasta la columna central. Rodea la base y sal hacia Carchi si vas al Museo Presley Norton.",
+    "zh": "从十月九日大道进入，先绕一圈中央纪念柱。若下一站是普雷斯利·诺顿博物馆，可从卡尔奇街方向离开。"
+  },
+  "museo-presley-norton": {
+    "en": "Look for the villa at Carchi and 9 de Octubre. Take time to see the house from the corner before entering the archaeology galleries.",
+    "es": "Busca la villa en Carchi y 9 de Octubre. Mira la casa desde la esquina antes de entrar a las salas arqueológicas.",
+    "zh": "到卡尔奇街与十月九日大道交会处找别墅。入内看考古展前，可先从街角观察这座房子本身。"
+  },
+  "malecon-salado": {
+    "en": "Start by the 5 de Junio Bridge and check which side of the estuary your next stop is on before crossing. Waterfront paths and bridge approaches are different route segments.",
+    "es": "Empieza junto al puente 5 de Junio y comprueba en qué orilla está tu siguiente parada antes de cruzar. El paseo y el puente son tramos distintos.",
+    "zh": "从六月五日桥边开始，去下一站前先看它在河口哪一侧，再决定是否过桥。滨水步道和桥头接驳分开看。"
+  },
+  "plaza-guayarte": {
+    "en": "Use Carlos Julio Arosemena Avenue for the plaza approach and the Zigzag Bridge as a visual landmark. Check the named restaurant or show venue if meeting others.",
+    "es": "Llega por Carlos Julio Arosemena y usa el puente Zigzag como referencia visual. Si vas a quedar con alguien, identifica el restaurante o sala por su nombre.",
+    "zh": "从卡洛斯·胡利奥·阿罗塞梅纳大道接近广场，用之字桥辨方向。与同行人约见时可直接报餐厅或场地名。"
+  },
+  "parque-forestal": {
+    "en": "Keep the public park and the theatre as two stops. Use the park entrance for a daytime circuit and the event listing for the theatre doors.",
+    "es": "Separa la visita al parque y al teatro. Usa el acceso del parque para caminar de día y el anuncio de la función para llegar a la sala.",
+    "zh": "公园散步和剧院观演可分成两站。白天按公园入口走，观演则核对节目单上的剧院入场门。"
+  },
+  "parque-samanes": {
+    "en": "Pick your sports area or walking circuit before getting dropped off. Use Paseo del Parque as the approach and decide where to meet before the group splits up.",
+    "es": "Elige el área deportiva o el circuito antes de bajarte. Usa Paseo del Parque como acceso y fija dónde quedar si se separa el grupo.",
+    "zh": "下车前先选运动区或步行环线，从公园大道抵达。同行人分头活动前可约定会合点。"
+  },
+  "isla-santay": {
+    "en": "Choose an authorised island approach before leaving the city. Use the access notices for the bridge and make a return plan before following the boardwalks.",
+    "es": "Elige un acceso habilitado antes de salir de la ciudad. Consulta los avisos del puente y organiza el regreso antes de caminar por las pasarelas.",
+    "zh": "离开市区前先选当天开放的登岛入口。查看桥梁通行公告，走上栈道前先安排返程。"
+  },
+  "teatro-sanchez-aguilar": {
+    "en": "Confirm the hall and doors-open time on the ticket. Use the theatre’s La Puntilla entrance rather than a pin for the wider district.",
+    "es": "Comprueba la sala y la apertura de puertas en la entrada. Usa el acceso del teatro en La Puntilla y no una ubicación general del sector.",
+    "zh": "按票面核对剧场和开门时间，导航到拉蓬蒂利亚的剧院入口，避免使用整个片区的定位。"
+  },
+  "antiguo-palacio-samborondon": {
+    "en": "Start at Calixto Romero and look at the old town hall from the square before asking about the rooms upstairs. Save the church and park for stops on the same block.",
+    "es": "Empieza en Calixto Romero y mira el antiguo palacio desde la plaza antes de preguntar por las salas de arriba. La iglesia y el parque quedan en el mismo entorno.",
+    "zh": "先在卡利克斯托·罗梅罗街一侧从广场看旧市政厅，再询问楼上展室。教堂和公园可接在这一站之后。"
+  },
+  "parque-calixto-romero": {
+    "en": "Use the old town hall frontage to find the right square. Cross the park first, then choose whether to continue to the historic building or the church.",
+    "es": "Usa la fachada del antiguo palacio para encontrar la plaza. Cruza el parque y elige si sigues al edificio histórico o al templo.",
+    "zh": "认准对面的旧市政厅找到公园。穿过园地后，再选择去历史建筑还是教堂。"
+  },
+  "iglesia-santa-ana-samborondon": {
+    "en": "Find the church beside Parque Calixto Romero in Samborondón town centre. Allow for a separate stop if you are also visiting the historic park in La Puntilla.",
+    "es": "Busca la iglesia junto al parque Calixto Romero en la cabecera cantonal. Separa el traslado si también vas al Parque Histórico de La Puntilla.",
+    "zh": "在桑博龙东镇中心的卡利克斯托·罗梅罗公园旁找教堂。若同天还去拉蓬蒂利亚的历史公园，要另留车程。"
+  },
+  "museo-uess": {
+    "en": "Use the UEES campus entrance and ask reception for the presidential galleries. Give the museum name rather than only the university name when planning the visit.",
+    "es": "Usa el acceso al campus UEES y pregunta en recepción por las galerías presidenciales. Indica el nombre del museo, no solo el de la universidad.",
+    "zh": "从 UEES 校园入口到接待处，询问总统展厅。安排行程时把博物馆全名和大学地址一起记下。"
+  },
+  "hipodromo": {
+    "en": "For a race meeting, confirm the spectator entrance and programme before heading to Buijo. Leave time to get from the gate to the seating area.",
+    "es": "Para una jornada de carreras, confirma el acceso del público y el programa antes de ir a Buijo. Deja tiempo para llegar de la puerta al graderío.",
+    "zh": "看赛马前先查当天节目和公众入口，再去布伊霍。入场门到看台之间也留点时间。"
+  },
+  "buijo": {
+    "en": "Begin at the entrance to the historic settlement and use the pedestrian streets to approach the river. Arrange the return from the same marked entrance if unfamiliar with the area.",
+    "es": "Empieza en el ingreso al recinto histórico y sigue las calles peatonales hacia la ribera. Si no conoces el sector, organiza el regreso desde el mismo acceso.",
+    "zh": "从历史聚落入口开始，沿步行街去河边。第一次来可约定从同一处标识入口返程。"
+  },
+  "plaza-san-francisco": {
+    "en": "Use the 9 de Octubre and Pedro Carbo crossing to arrive. See the Rocafuerte monument from the public square and treat the facing church as a separate stop.",
+    "es": "Llega por 9 de Octubre y Pedro Carbo. Mira el monumento a Rocafuerte desde la plaza y reserva una parada aparte para la iglesia.",
+    "zh": "从十月九日大道和佩德罗·卡尔沃街交会处到广场。在公共空间看罗卡富埃尔特纪念像，教堂则另作一站。"
+  },
+  "iglesia-san-francisco": {
+    "en": "Start in the square to take in the church frontage before approaching the door. If a service has started, stay on the exterior route around the atrium.",
+    "es": "Empieza en la plaza para mirar la fachada antes de acercarte a la puerta. Si ya hay culto, sigue el recorrido exterior del atrio.",
+    "zh": "先从广场看正面，再到教堂门口。遇礼拜可先留在前庭走外观路线。"
+  },
+  "iglesia-la-merced": {
+    "en": "Approach at the Víctor Manuel Rendón corner, where you can compare the street-facing architecture before stepping up to the porch.",
+    "es": "Acércate por la esquina de Víctor Manuel Rendón para ver la arquitectura hacia la calle antes de llegar al pórtico.",
+    "zh": "从维克托·曼努埃尔·伦东街角抵达，先从临街一侧看立面，再走向门廊。"
+  },
+  "iglesia-santo-domingo": {
+    "en": "Use Vicente Rocafuerte and General Vernaza for the church approach. See the atrium before continuing on foot toward Las Peñas.",
+    "es": "Usa Vicente Rocafuerte y General Vernaza para llegar al templo. Visita primero el atrio y continúa a pie hacia Las Peñas.",
+    "zh": "从比森特·罗卡富埃尔特街与韦尔纳萨将军街靠近教堂。先看前庭，再步行去拉斯佩尼亚斯。"
+  },
+  "cementerio-patrimonial": {
+    "en": "Ask which gate serves the heritage visit before walking the funerary avenues. Follow the visitor route and give space to ceremonies.",
+    "es": "Pregunta qué puerta corresponde al recorrido patrimonial antes de entrar en las avenidas funerarias. Sigue el circuito de visita y respeta las ceremonias.",
+    "zh": "出发前询问历史公墓游览使用哪扇门。进入墓园林荫道后沿访客路线走，并给正在举行的仪式留出空间。"
+  },
+  "cerro-del-carmen": {
+    "en": "Use the Julián Coronel side to locate the hill approach. Include the return descent when deciding how much time to spend at the monument.",
+    "es": "Usa el sector Julián Coronel para ubicar el acceso al cerro. Al calcular la visita al monumento, cuenta también la bajada.",
+    "zh": "先从胡利安·科罗内尔片区辨认上坡入口。安排在纪念碑停留时，要算上下山时间。"
+  },
+  "mercado-artesanal": {
+    "en": "Use Calle Loja to find the craft aisles. If buying a gift, ask about the material and packaging before continuing to the waterfront.",
+    "es": "Usa la calle Loja para ubicar los pasillos de artesanías. Si compras un regalo, pregunta por el material y el embalaje antes de seguir hacia el malecón.",
+    "zh": "从洛哈街进手工艺市场。挑礼物时可问材料和包装，再沿原路线去河岸。"
+  },
+  "museo-barcelona": {
+    "en": "Look for the Barcelona Sporting Club museum by name at Astillero. The Emelec museum has a separate entrance and visit schedule.",
+    "es": "Busca por nombre el museo de Barcelona Sporting Club en Astillero. El Museo Emelec tiene acceso y horario propios.",
+    "zh": "到阿斯蒂列罗建筑群后按巴塞罗那体育俱乐部博物馆全名找场馆。埃梅莱克博物馆另有入口和日程。"
+  },
+  "museo-emelec": {
+    "en": "Use the Emelec museum name when asking for directions at Astillero. A different stop takes you to the club’s Capwell stadium.",
+    "es": "Usa el nombre del Museo Emelec al pedir indicaciones en Astillero. El estadio Capwell del club es otra parada.",
+    "zh": "在阿斯蒂列罗问路时直接报埃梅莱克博物馆。俱乐部的卡普韦尔球场位于另一处。"
+  },
+  "estadio-monumental": {
+    "en": "On game day, set the ticketed gate as your destination and allow time to walk around the stadium perimeter from the drop-off.",
+    "es": "El día del partido, marca la puerta de la entrada y reserva tiempo para caminar por el perímetro desde el punto de bajada.",
+    "zh": "比赛当天使用票面所列大门作为目的地，从下车点绕球场外圈也要留时间。"
+  },
+  "estadio-capwell": {
+    "en": "Use San Martín and Avenida Quito for the outside approach. The entrance on your ticket determines which side to walk toward for the match.",
+    "es": "Usa San Martín y la avenida Quito para acercarte al exterior. La puerta de tu entrada determina hacia qué lado debes caminar.",
+    "zh": "可从圣马丁街与基多大道交会处接近球场外部。进场时按票面所列大门决定往哪一侧走。"
+  },
+  "estadio-modelo": {
+    "en": "Choose the gate listed by the event organiser before arriving on Las Américas. Confirm where a return ride can meet the group after the event.",
+    "es": "Elige el acceso del organizador antes de llegar por Las Américas. Acuerda dónde puede recogerte el vehículo al terminar el evento.",
+    "zh": "到美洲大道前先记下主办方公布的入场门。活动结束后的上车位置也可提前约好。"
+  },
+  "aerovia": {
+    "en": "Choose the station for the direction of travel. In Guayaquil, use the Loja side of the Malecón for E04 and plan the onward walk separately after reaching Durán.",
+    "es": "Elige la estación según el sentido del viaje. En Guayaquil, usa el sector de Loja para E04 y organiza por separado el tramo a pie al llegar a Durán.",
+    "zh": "按乘车方向选站。瓜亚基尔端可从滨河大道与洛哈街一带到 E04，抵达杜兰后的步行接驳另算。"
+  },
+  "estacion-duran": {
+    "en": "Use the railway building as the destination and meet on the public forecourt. If travelling by Aerovía, set up a separate connection from the cable-car terminal.",
+    "es": "Marca el edificio ferroviario y queda en la explanada pública. Si viajas en Aerovía, organiza un enlace aparte desde la terminal.",
+    "zh": "把铁路站房设为目的地，在公共前广场会合。若搭空中缆车到杜兰，从缆车站到铁路站需另行接驳。"
+  },
+  "palacio-gobernacion": {
+    "en": "Use the Aguirre corner for the exterior. Follow the waterfront side first, then the Arosemena Passage for a second angle on the civic block.",
+    "es": "Usa la esquina de Aguirre para ver el exterior. Sigue primero el lado del río y luego el pasaje Arosemena para ver otra cara del conjunto.",
+    "zh": "从阿吉雷街角看外观，先走靠河一侧，再经阿罗塞梅纳通道换个角度看公共建筑群。"
+  },
+  "biblioteca-municipal": {
+    "en": "For a reading-room or group visit, start at the municipal library entrance and confirm which collections are open. The Library of the Arts is a separate institution nearby.",
+    "es": "Para visitar una sala o venir en grupo, usa el acceso municipal y consulta qué fondos están abiertos. La Biblioteca de las Artes es otra institución cercana.",
+    "zh": "想进阅览室或进行团体参观，可从市立图书馆入口询问当天开放的馆藏。附近的艺术图书馆是独立场馆。"
+  },
+  "museo-casa-cultura": {
+    "en": "Use the Casa de la Cultura building as the landmark on 9 de Octubre. Ask specifically for the museum galleries once inside the complex.",
+    "es": "Usa el edificio de la Casa de la Cultura como referencia en 9 de Octubre. Una vez dentro, pregunta por las salas del museo.",
+    "zh": "以十月九日大道上的文化之家建筑为地标。进楼后直接询问博物馆展厅位置。"
+  },
+  "museo-bae": {
+    "en": "At the Jambelí complex, ask for the Calderón gunboat rather than another naval gallery. Follow the staff’s boarding directions, and plan for steps if permitted on board.",
+    "es": "En Jambelí, pregunta por el cañonero Calderón. Sigue las indicaciones de embarque y cuenta con escalones si está habilitada la subida.",
+    "zh": "在汉贝利综合区指明要看卡尔德龙炮舰。开放登舰时按工作人员指引走，并预留上下台阶的时间。"
+  },
+  "jardin-botanico": {
+    "en": "Start from the Cerro Colorado entrance and pick a path length for your group. Save enough daylight to follow the same access back to the road.",
+    "es": "Empieza en el acceso de Cerro Colorado y elige un recorrido cómodo para el grupo. Deja luz suficiente para regresar por el mismo acceso.",
+    "zh": "从塞罗科罗拉多入口开始，按同行人的体力选路线。留足日照时间沿原入口回到公路。"
+  },
+  "cerro-blanco": {
+    "en": "Before leaving Vía a la Costa, confirm the trail name and reservation with the operator. Use the visitor centre rather than an arbitrary pin on the forest boundary.",
+    "es": "Antes de salir por la vía a la Costa, confirma sendero y reserva con el operador. Usa el centro de visitantes como destino.",
+    "zh": "从海岸公路出发前先确认预约和步道名。导航至访客中心，方便到场后接上获准开放的步道。"
+  },
+  "cerro-paraiso": {
+    "en": "Start from the authorised Bellavista-side access. Finish the outward walk at the signed lookout and budget time to return before dusk.",
+    "es": "Empieza en el acceso habilitado por Bellavista. Llega al mirador señalizado y deja tiempo para volver antes del anochecer.",
+    "zh": "从贝亚维斯塔一侧开放入口出发。步行到有标识的观景点后折返，给天黑前下山留时间。"
+  },
+  "parque-lineal": {
+    "en": "Use José Santiago Castillo to enter the Kennedy Norte walkway. Agree on a turnaround point and return by the same entrance if you have arranged a ride.",
+    "es": "Entra al andador de Kennedy Norte por José Santiago Castillo. Fija el punto de vuelta y regresa al mismo acceso si te recogerán allí.",
+    "zh": "从何塞·圣地亚哥·卡斯蒂略街进入肯尼迪北区线性公园。若约车原地接人，走前先定折返点。"
+  },
+  "parque-lago": {
+    "en": "Set the Chongón entrance at km 26 first, then choose the recreation area or reservoir viewpoint. Check individual sector hours before linking them.",
+    "es": "Marca primero el acceso de Chongón en el km 26 y elige área recreativa o mirador. Consulta los horarios de cada sector antes de enlazarlos.",
+    "zh": "先定位冲贡 26 公里处入口，再选游憩区或水库观景点。想串联两处时分别查看开放时段。"
+  },
+  "zoologico-pantanal": {
+    "en": "Use the kilometre 23 entrance on Vía a Daule. At arrival, find out how the marked group circuit starts and leave time to complete it before your return ride.",
+    "es": "Usa el acceso del kilómetro 23 de la vía a Daule. Pregunta al llegar cómo empieza el circuito grupal y deja tiempo para completarlo antes del regreso.",
+    "zh": "从道莱公路 23 公里处入园。到场先问团队游览路线从哪里开始，再安排足够时间走完后乘车返回。"
+  },
+  "plaza-baquerizo": {
+    "en": "Use the 5 de Junio Bridge as the approach landmark, then continue from the plaza to the Salado promenade only after identifying the pedestrian connection.",
+    "es": "Usa el puente 5 de Junio como referencia y pasa de la plaza al paseo del Salado después de localizar el enlace peatonal.",
+    "zh": "以六月五日桥辨认广场位置。确认人行接驳后，再从广场继续走萨拉多滨水步道。"
+  },
+  "parque-jerusalen": {
+    "en": "For the shortest circuit, see the scale model and follow the monument’s bronze panels in order. Leave the longer garden loop for after those two stops.",
+    "es": "Para un circuito breve, mira la maqueta y sigue en orden las placas de bronce. Deja la vuelta larga por el jardín para después.",
+    "zh": "想走最短一圈，先看城市模型，再按顺序读纪念碑铜牌。还有时间再绕花园步道。"
+  },
+  "parque-bellavista": {
+    "en": "With children, begin by identifying the pavilion and play area. When continuing to the stadium, recheck the venue’s gate because the park and stadium are separate stops.",
+    "es": "Con niños, identifica primero la glorieta y los juegos. Si luego vas al estadio, revisa la puerta del recinto: es una parada distinta.",
+    "zh": "带孩子可先辨认凉亭和游乐区。接着去球场时再核对球场入口，公园和球场是两站。"
+  },
+  "parque-chile": {
+    "en": "If you have just half an hour, keep to the planters and playground, using the seating area as a meeting point before heading to Noguchi.",
+    "es": "Si solo tienes media hora, recorre las jardineras y los juegos. Usa las bancas para quedar antes de salir hacia Noguchi.",
+    "zh": "只有半小时可在花池和游乐区之间走走。离开前在长椅旁会合，再往诺古奇街方向走。"
+  },
+  "parque-central-los-ceibos": {
+    "en": "If part of the group is going to jog, use the play area as the meeting point and keep the track itself for moving through the park.",
+    "es": "Si parte del grupo va a trotar, fija el encuentro en los juegos y deja la pista libre para quienes siguen en movimiento.",
+    "zh": "同行人有的跑步、有的休息时，可约在游乐区旁会面，把跑道留作通行和慢跑。"
+  },
+  "mercado-central": {
+    "en": "If your priority is a meal, go early and finish the visit in the prepared-food section so purchases do not have to travel around the rest of the market.",
+    "es": "Si tu prioridad es comer, ve temprano y termina en los puestos de comida preparada para evitar llevar la compra por todo el mercado.",
+    "zh": "想吃一餐可早点来，把熟食区留到最后，买完就能用餐或离开，不用提着食物继续逛。"
+  },
+  "mercado-sauces-9": {
+    "en": "Visit the produce and flower aisles before the cooked-food stalls. If meeting friends afterwards, agree on a particular door because the market has several.",
+    "es": "Pasa por frutas y flores antes de la comida preparada. Si vas a quedar con alguien después, indica una puerta concreta: hay varios accesos.",
+    "zh": "可先走水果和鲜花区，再到熟食摊。出场后要约人见面时报具体哪扇门，市场有多个入口。"
+  },
+  "polifuncional-viernes-santo": {
+    "en": "Choose either the pool or a scheduled class as the anchor of the visit. Confirm each additional area separately if you are bringing a group.",
+    "es": "Elige la piscina o un taller programado como actividad principal. Si vas con un grupo, consulta por separado cada espacio adicional.",
+    "zh": "把戏水或预约课程选作主要活动。带团体来时，想加用其他区域可提前分别询问。"
+  },
+  "santuario-schoenstatt-ciudad-celeste": {
+    "en": "If you want a quiet chapel visit, work around the published worship times. Combine the outdoor part with the nearby park only after checking the route between the two entrances.",
+    "es": "Para una visita tranquila, organiza el horario en torno a los oficios. Si añades el parque, comprueba antes el traslado entre ambos accesos.",
+    "zh": "想安静看圣堂，可错开已公布的礼拜场次。若接着逛公园，请先查两处入口之间的接驳。"
+  },
+  "parque-bicentenario-samborondon": {
+    "en": "Choose the lagoon as the first stop and the play area as the last. It leaves an easy place to regroup before returning to the Ciudad Celeste roundabout.",
+    "es": "Empieza junto a la laguna y termina en los juegos. Así queda un punto de encuentro claro antes de volver al redondel de Ciudad Celeste.",
+    "zh": "可先到人工湖，最后去儿童区。返回蔚蓝城环岛前，就近找一个位置会合。"
+  },
+  "teatro-centro-de-arte": {
+    "en": "For an evening visit, decide where your driver can collect you after the performance. Check the venue in the listing because the civic theatre is in a different part of the city.",
+    "es": "Para una función nocturna, acuerda dónde te recogerán. Comprueba el recinto en la cartelera: el teatro cívico está en otra zona.",
+    "zh": "晚场可提前约好散场上车点，并核对节目单上的场馆全名，市民中心剧院位于另一区域。"
+  },
+  "plaza-lagos": {
+    "en": "If joining someone at a restaurant, plan the lakeside loop before the reservation and send the section name from the directory as your meeting point.",
+    "es": "Si vas a quedar para comer, recorre el lago antes de la reserva y comparte el nombre del sector que figura en el directorio.",
+    "zh": "约好用餐的话，可以在订位时间前沿湖走一圈。再按商家目录中的分区与同行人会合。"
+  },
+  "puerto-hondo": {
+    "en": "Plan the estuary walk as your main visit and decide about a water outing once you reach the recreation area. Use the same land entrance to organise the return.",
+    "es": "Planea el paseo por el estero como visita principal y decide si sales al agua cuando llegues al área recreativa. Organiza la vuelta por el mismo acceso terrestre.",
+    "zh": "可把河口步道设为主要行程，到休闲区后再决定是否参加水上活动。返程仍按陆路入口安排。"
+  },
+  "mercado-caraguay": {
+    "en": "For a first visit, start at the street entrance and stay with the retail stalls. Leave the wholesale activity and dock lanes clear as you choose what to buy.",
+    "es": "En una primera visita, entra desde la calle y mantente en los puestos minoristas. Deja libres las zonas de mayoreo y paso al muelle.",
+    "zh": "第一次来从街面入口走，主要逛公共零售摊。挑选海鲜时让出批发和码头装卸通道。"
+  },
+  "parque-cuatro-ninos-malvinas": {
+    "en": "Visit the plaque before the sports area. If the group separates, meet at the entrance so the memorial space stays open for other visitors.",
+    "es": "Ve primero a la placa y luego a las canchas. Si el grupo se separa, queda en la entrada para mantener libre el espacio conmemorativo.",
+    "zh": "可先停留看纪念牌，再去球场。同行人若分开活动，可约在门口见，给纪念区留出空间。"
+  },
+  "iglesia-san-agustin": {
+    "en": "Pair an exterior stop with Parque Centenario if you are already in central Guayaquil. When the nave is open, compare its longitudinal view with the façade you saw from the park.",
+    "es": "Si ya estás en el centro, combina el exterior con el Parque Centenario. Si la nave está abierta, compara su eje interior con la fachada vista desde el parque.",
+    "zh": "在市中心可把教堂外观和百年纪念公园排在一起。中殿开放时，可对照室内纵深与从公园一侧看到的立面。"
+  },
+  "iglesia-san-alejo": {
+    "en": "Make the park side your first viewpoint. After the church stop, take Olmedo toward the river if you intend to start the southern Malecón walk.",
+    "es": "Empieza la observación desde el lado del parque. Tras la iglesia, toma Olmedo hacia el río si vas a empezar el paseo sur del Malecón.",
+    "zh": "先在公园一侧看外立面。看完教堂，若要从南端走滨河长廊，可沿奥尔梅多大道去河边。"
+  },
+  "santuario-divino-nino-duran": {
+    "en": "On a regular visit, approach from Pedro Menéndez and see the main frontage before checking the parish schedule. Reserve separate time for the railway or cable-car stop.",
+    "es": "En un día habitual, llega por Pedro Menéndez y mira el frente antes de consultar el horario parroquial. Deja tiempo aparte para la estación o la Aerovía.",
+    "zh": "平日从佩德罗·梅嫩德斯街抵达，先看正面再查堂区安排。去铁路站或缆车站的行程单独留时间。"
+  },
+  "malecon-roberto-gilbert": {
+    "en": "Pick a turnaround point on the riverwalk before starting. If you have arrived by Aerovía, count the return to the platform separately from walking time.",
+    "es": "Elige un punto de vuelta antes de comenzar el paseo. Si llegaste en Aerovía, cuenta por separado el regreso a la terminal.",
+    "zh": "散步前先选好折返点。如果是乘空中缆车抵达，回到站台所需时间另计。"
+  },
+  "teatro-centro-civico-eloy-alfaro": {
+    "en": "When combining the theatre and park, leave the open-air walk for before the show and check exactly which foyer is admitting the audience.",
+    "es": "Si combinas teatro y parque, haz el paseo al aire libre antes de la función y verifica por qué vestíbulo entra el público.",
+    "zh": "把公园与剧院串联时，可先在室外散步，再核对当场观众是从哪个门厅入场。"
+  },
+  "iglesia-san-jose": {
+    "en": "Start the architecture stop near Manabí, where you can look at the façade before following the side of the nave. Continue toward San Alejo only after returning to the main sidewalk.",
+    "es": "Empieza cerca de Manabí para ver el frente antes de seguir el lateral de la nave. Si vas a San Alejo, vuelve primero a la acera principal.",
+    "zh": "从马纳维街附近开始，先看正立面再沿中殿外侧走。想接着去圣阿莱霍，可先返回大道的人行道。"
+  },
+  "parque-espana": {
+    "en": "Use the main crossing to orient the park stop, then leave from the same side if someone is collecting you. Keep Parque Chile as a separate pin if visiting both.",
+    "es": "Usa el cruce principal para orientarte y sal por el mismo lado si te recogerán. Si incluyes Parque Chile, marca ambos puntos por separado.",
+    "zh": "先按主路口找公园。若有人来接，可从抵达的一侧离开。想顺路看智利公园，请分别标两处地图位置。"
+  },
+  "centro-cultural-mz14": {
+    "en": "An exhibition and a screening can use different rooms and doors. Read the event title first, then use the 9 de Octubre or riverside-side entrance noted in that listing.",
+    "es": "Una exposición y una proyección pueden usar salas y puertas diferentes. Revisa primero la actividad y sigue el ingreso de 9 de Octubre o del lado del malecón que indique la ficha.",
+    "zh": "展览和放映可能用不同场地与入口。先认准活动名称，再按场次告示走十月九日大道或河岸一侧的门。"
+  },
+  "plaza-de-los-teatros": {
+    "en": "For a festival, use an edge of the public square to watch without blocking Calle Panamá. On a quiet day, stop briefly before moving on to the cacao museum or MZ14.",
+    "es": "Durante un festival, mira desde un lateral sin bloquear Panamá. En un día tranquilo, haz una pausa antes de seguir al museo del cacao o a MZ14.",
+    "zh": "节庆时可在公共广场边缘观看，给巴拿马街留出通道。平日可短暂停留，再接可可博物馆或 MZ14。"
+  },
+  "polifuncional-puerto-lisa": {
+    "en": "Set the aquatic area or the sports space as your main stop. Bring only what you need for that activity and agree to meet again at the Octava and Venezuela entrance.",
+    "es": "Elige el área acuática o el espacio deportivo como parada principal. Lleva lo necesario para esa actividad y queda al final en la entrada de Octava y Venezuela.",
+    "zh": "先选戏水或运动区作为主要活动，按项目带物品。结束时可约在第八街与委内瑞拉街入口会合。"
+  },
+  "biblioteca-de-las-artes": {
+    "en": "Pick the collection or reading room first. You can save the exterior architecture for afterwards if a specialist room closes earlier than the library.",
+    "es": "Elige primero el fondo o sala. Si una colección cierra antes que la biblioteca, deja la observación del exterior para después.",
+    "zh": "先选馆藏或阅览区。若专门阅览室闭馆较早，可把看建筑外观留到查阅结束后。"
+  },
+  "santuario-cristo-del-consuelo": {
+    "en": "On a normal visit, see the tower from across the street before approaching the entrance. On Good Friday, treat the procession route as a separate trip with its own street closures.",
+    "es": "En un día habitual, mira la torre desde la acera de enfrente antes de acercarte al ingreso. En Viernes Santo, organiza aparte el recorrido y sus desvíos.",
+    "zh": "平日可先从对面人行道看塔楼，再走到教堂门前。圣周五请把巡游另作行程，按当年封路方案安排。"
+  },
+  "espacio-muegano-teatro": {
+    "en": "Allow extra time to find the alley entrance before a performance. If there is no public programme that day, the surrounding Calle Panamá corridor still makes an outdoor walk.",
+    "es": "Deja tiempo para encontrar la puerta en el callejón antes de la función. Si no hay programación pública, puedes continuar por el corredor Panamá.",
+    "zh": "看演出前可提早找巷内入口。当天若无公开活动，仍可沿巴拿马街文化走廊散步。"
+  },
+  "monumento-de-la-fe": {
+    "en": "Use the Cisne II address when arranging a drop-off. Give yourself time to see the figure from below and from farther back on the public side before leaving.",
+    "es": "Usa la dirección de Cisne II para fijar la bajada. Mira la figura primero desde abajo y luego desde un punto público más alejado antes de irte.",
+    "zh": "叫车请使用西斯内二区的地址。可先从下方看雕像，再从公共区域后退一些看完整轮廓。"
+  },
+  "iglesia-la-victoria": {
+    "en": "Use the park-side pavement for the wide view and the pedestrian crossing before going to the door. Keep the church stop brief if you are continuing north to Parque Centenario.",
+    "es": "Mira el conjunto desde la acera del parque y cruza por el paso peatonal para acercarte a la puerta. Si sigues hacia el Parque Centenario, haz aquí una parada breve.",
+    "zh": "先从公园一侧的人行道看全景，再走人行横道去堂区门口。还要往北去百年纪念公园时，这里适合短停。"
+  },
+  "palacio-de-cristal": {
+    "en": "For a riverside outing, start with a diagonal exterior view of the former market before walking north. If an exhibition is your main stop, check the registration time first.",
+    "es": "En un paseo ribereño, mira primero el antiguo mercado en diagonal y sigue hacia el norte. Si la exposición es lo principal, comprueba antes la hora de registro.",
+    "zh": "走滨河路线时，可先从斜角看原市场的外立面，再向北散步。若主要来观展，先确认活动登记时间。"
+  }
+}
