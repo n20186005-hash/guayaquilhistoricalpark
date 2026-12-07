@@ -128,7 +128,7 @@ export default async function NearbyAttraction({ params }: Props) {
     hasMap: map,
     inLanguage: lang,
     address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: city, addressCountry: "EC" },
-    ...(photo && { image: siteUrl + photo.src }),
+    ...(photo && { image: new URL(photo.src, siteUrl).href }),
   };
   return (
     <main>

@@ -451,10 +451,6 @@
     "en": "10 de Agosto entrance",
     "zh": "八月十日街入口"
   },
-  "Pasillos del mercado": {
-    "en": "Market aisles",
-    "zh": "市场通道"
-  },
   "Confitería y comida": {
     "en": "Confectionery and food",
     "zh": "糖果和熟食区"
@@ -958,5 +954,17 @@
   "Plaza Baquerizo": {
     "en": "Baquerizo Square",
     "zh": "巴克里索广场"
+  },
+  "Calle Uno, cooperativa Jardines del Salado": {
+    "en": "Calle Uno in Jardines del Salado",
+    "zh": "萨拉多花园社区一号街"
+  },
+  "Sendero junto a la cancha sintética": {
+    "en": "Path beside the synthetic pitch",
+    "zh": "人造草球场旁步道"
+  },
+  "Zona de juegos infantiles": {
+    "en": "Children’s play area",
+    "zh": "儿童游乐区"
   }
 }

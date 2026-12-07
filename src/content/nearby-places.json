@@ -3511,5 +3511,43 @@
         "answer": "普通到访可在公共步道看外观。想进室内，可以挑一场明确面向公众开放的市集或展览。"
       }
     }
+  },
+  {
+    "slug": "parque-lineal-jardines-del-salado",
+    "names": {
+      "en": "Jardines del Salado Linear Park",
+      "es": "Parque Lineal Jardines del Salado",
+      "zh": "萨拉多花园线性公园"
+    },
+    "address": "Calle Uno, cooperativa Jardines del Salado",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/alcaldesa-s-tatiana-coronel-entrega-moderno-parque-lineal-jardines-salado/",
+    "related": [
+      "plaza-guayarte",
+      "puerto-hondo"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil opened this southwest neighbourhood park in July 2026, converting an unpaved site into a public recreation corridor. The synthetic pitch, jogging track, cycle lane and play area offer different ways to use the same short strip.",
+        "walk": "Enter from Calle Uno in the Jardines del Salado cooperative. Follow the pedestrian path past the synthetic pitch and finish by the playground. Use the footpath wherever it runs alongside the cycle lane.",
+        "photo": "From the pedestrian path beside the pitch, frame the track and the recreation area in one view. Keep clear of the cycle lane.",
+        "question": "Is the park a section of the central Malecón del Salado?",
+        "answer": "It is in the Jardines del Salado cooperative in southwest Guayaquil. Give your driver the park’s full name and Calle Uno."
+      },
+      "es": {
+        "history": "Guayaquil inauguró este parque del suroeste en julio de 2026. El antiguo terreno de tierra se transformó en un corredor recreativo con cancha sintética, pista de trote, ciclovía y juegos infantiles.",
+        "walk": "Entra por la calle Uno de la cooperativa Jardines del Salado. Sigue el sendero peatonal junto a la cancha sintética y termina en los juegos. Camina por el sendero donde discurre junto a la ciclovía.",
+        "photo": "Desde el sendero junto a la cancha, encuadra la pista y el espacio recreativo. Deja libre la ciclovía.",
+        "question": "¿El parque forma parte del Malecón del Salado del centro?",
+        "answer": "El parque está en la cooperativa Jardines del Salado, en el suroeste de Guayaquil. Indica al conductor el nombre completo y la calle Uno."
+      },
+      "zh": {
+        "history": "瓜亚基尔市于 2026 年 7 月开放这座西南城区公园，把原先的泥土地改造成一条休闲带。沿途设有人造草球场、跑步道、自行车道和儿童游乐区。",
+        "walk": "从萨拉多花园社区的一号街进入，沿人行步道经过人造草球场，走到儿童游乐区。人行道与自行车道并行时，沿人行道走。",
+        "photo": "站在球场旁的人行步道上，把跑道和休闲区一起收入画面，给自行车道留出通行空间。",
+        "question": "这里是市中心萨拉多滨河长廊的一段吗？",
+        "answer": "公园在瓜亚基尔西南部的萨拉多花园社区。搭车时请提供公园全名和一号街。"
+      }
+    }
   }
 ]

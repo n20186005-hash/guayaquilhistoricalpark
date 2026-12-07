@@ -2668,5 +2668,33 @@
         "experience": "留意外露的铁骨架和玻璃嵌板。场馆关门时，从广场仍能沿立面观察重复排列的结构单元。"
       }
     }
+  },
+  "parque-lineal-jardines-del-salado": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–40",
+    "route": [
+      "Calle Uno, cooperativa Jardines del Salado",
+      "Sendero junto a la cancha sintética",
+      "Zona de juegos infantiles"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a short walk or a family play stop. If your group wants to jog or cycle, agree to meet by the playground.",
+        "detail": "The city added dedicated space for walking, cycling, jogging and exercise when it rebuilt the former unpaved site.",
+        "experience": "Look for the change from the open pitch to the smaller play and exercise areas along the route."
+      },
+      "es": {
+        "tip": "Dedica la visita a un paseo corto o a los juegos en familia. Quienes quieran trotar o pedalear pueden reunirse luego junto a los juegos.",
+        "detail": "En la recuperación del terreno, el Municipio incorporó zonas diferenciadas para caminar, pedalear, trotar y hacer ejercicio.",
+        "experience": "Observa el paso de la cancha abierta a los espacios más pequeños de juegos y ejercicio."
+      },
+      "zh": {
+        "tip": "适合短途散步或带孩子游玩。同行者想跑步或骑车时，可以约在儿童游乐区会合。",
+        "detail": "市政府在改造原泥土地时，为步行、骑车、跑步和健身分别划出了空间。",
+        "experience": "沿步道留意开阔球场与较小的游乐、健身空间如何衔接。"
+      }
+    }
   }
 }
