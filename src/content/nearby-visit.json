@@ -2989,17 +2989,17 @@
     ],
     "text": {
       "en": {
-        "tip": "Stay outside the playing area and head for the picnic zone or board-game tables.",
+        "tip": "Start with the pitch-side walk, then choose between the picnic area and the game tables. On match days, stay clear of the touchline and team benches.",
         "detail": "The rebuilt field opened with a visit by former Barcelona captain Carles Puyol.",
         "experience": "Look for the separate areas for football, volleyball and table games."
       },
       "es": {
-        "tip": "Quédate fuera del terreno de juego y acércate a la zona de picnic o a las mesas de juegos.",
+        "tip": "Comienza por el sendero junto a la cancha y elige después entre el área de picnic y las mesas de juego. Durante un partido, deja libres la línea lateral y las bancas de los equipos.",
         "detail": "El campo renovado se inauguró con la visita de Carles Puyol, ex capitán del Barcelona.",
         "experience": "Observa cómo se distribuyen el fútbol, el vóley y los juegos de mesa."
       },
       "zh": {
-        "tip": "留在球场外，可到野餐区或桌面游戏区活动。",
+        "tip": "先沿足球场边的步道走，再选择到野餐区或游戏桌停留。遇上比赛时，请给边线和球队座席留出通道。",
         "detail": "翻修后的球场开幕时，前巴塞罗那队队长卡莱斯·普约尔到场。",
         "experience": "留意足球、排球和桌面游戏各自使用的空间。"
       }
@@ -3017,17 +3017,17 @@
     ],
     "text": {
       "en": {
-        "tip": "Use block 447 in Los Esteros. Block 445 has its own park and needs a separate map search.",
+        "tip": "Use the paved paths to link the exercise machines with the game tables. Leave time for a round of chess or table tennis if the tables are free.",
         "detail": "The rehabilitation added places to sit and play as well as exercise equipment.",
         "experience": "Notice how the picnic tables and games work as meeting points along the paths."
       },
       "es": {
-        "tip": "Indica la manzana 447 de Los Esteros. La 445 tiene su propio parque y requiere otra búsqueda.",
+        "tip": "Usa las camineras para enlazar las máquinas de ejercicio con las mesas de juego. Si hay una mesa libre, reserva unos minutos para el ajedrez o el ping-pong.",
         "detail": "La rehabilitación añadió espacios de descanso y juegos, además de equipos de ejercicio.",
         "experience": "Fíjate en cómo las mesas de juego y picnic sirven de puntos de reunión junto a las camineras."
       },
       "zh": {
-        "tip": "请说洛斯埃斯特罗斯第 447 街区。第 445 街区也有公园，需要单独导航。",
+        "tip": "沿铺设的步道串联健身器材和游戏桌。如果有空桌，可以留几分钟下棋或打乒乓球。",
         "detail": "公园翻修时同时加入休息空间、桌面游戏和健身设施。",
         "experience": "走到棋桌和野餐桌旁，可以看到步道如何串起这些邻里聚会点。"
       }
@@ -3045,17 +3045,17 @@
     ],
     "text": {
       "en": {
-        "tip": "Use block 1571 and look for its pergola. The covered multi-use court belongs to the separate block 1568 park.",
+        "tip": "Use the pergola as a meeting point. From there, split the visit between the game tables and the calisthenics area, and regroup before heading back to Vía a Daule.",
         "detail": "The July reopening included separate facilities at two different neighbourhood blocks.",
         "experience": "Compare the quieter sitting area beside the pergola with the space for play and exercise."
       },
       "es": {
-        "tip": "Marca la manzana 1571 y busca su pérgola. La cancha multiuso techada pertenece al parque de la manzana 1568.",
+        "tip": "Usa la pérgola como punto de encuentro. Desde allí, reparte la visita entre las mesas de juego y los equipos de calistenia antes de volver hacia la vía a Daule.",
         "detail": "La reapertura de julio incluyó dos parques situados en manzanas distintas del barrio.",
         "experience": "Compara el espacio de descanso junto a la pérgola con las zonas de juego y ejercicio."
       },
       "zh": {
-        "tip": "请定位第 1571 街区，找园内的凉棚。带顶棚的多用途球场在另一个第 1568 街区公园。",
+        "tip": "把凉棚当作会合点，从这里分别前往游戏桌和自重训练区，再集合返回道莱公路。",
         "detail": "社区在 7 月重新开放的两座公园分别位于不同街区。",
         "experience": "走过凉棚时，可比较供人休息的座位区和相邻的游乐、运动区。"
       }

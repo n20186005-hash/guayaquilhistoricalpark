@@ -70,6 +70,7 @@ const sectionCopy = {
     entrance: "Where should I start?",
     admission: "How does admission work?",
     gettingIn: "Find the start of the walk",
+    more: "More nearby attraction guides",
     lookFor: "For recent visitor reports, look at the date and check whether the report covers the entrance, the walk or an event you plan to attend.",
   },
   es: {
@@ -80,6 +81,7 @@ const sectionCopy = {
     entrance: "¿Por dónde empiezo la visita?",
     admission: "¿Cómo funciona el acceso?",
     gettingIn: "Ubica el punto de partida",
+    more: "Más guías de lugares cercanos",
     lookFor: "Al leer comentarios recientes, fíjate en la fecha y en si se refieren al acceso, al recorrido o a un evento que te interese.",
   },
   zh: {
@@ -90,6 +92,7 @@ const sectionCopy = {
     entrance: "从哪里开始游览？",
     admission: "入场和买票怎么安排？",
     gettingIn: "找到步行起点",
+    more: "更多周边专页",
     lookFor: "看近期评价时，可留意评价日期，以及游客说的是哪个入口、哪段路线或哪场活动。",
   },
 };
@@ -164,9 +167,10 @@ export default async function NearbyAttraction({ params }: Props) {
         { label: copy.hour, value: hours },
         { label: copy.ticket, value: price },
         { label: practical.time, value: `${visit.duration} ${copy.minutes}` },
-        { label: practical.location, value: place.address },
+        { label: practical.location, value: <span lang="es">{place.address}</span> },
       ]} />
       <nav className="travel-shell travel-jump-links" aria-label={practical.overview}>
+        <a href="#about-attraction">{labels.about}</a>
         <a href="#basics">{labels.facts}</a>
         <a href="#opening-hours">{copy.hour}</a>
         <a href="#admission">{copy.ticket}</a>
@@ -176,6 +180,21 @@ export default async function NearbyAttraction({ params }: Props) {
         <a href="#faq">{faq.heading}</a>
       </nav>
       <div className="travel-shell guide-body travel-body">
+        <section>
+          <h2>{copy.intro} · {name}</h2>
+          <p>{text.history}</p>
+          <h3>{practical.overview}</h3>
+          <ul>
+            <li>{practical.location} · <span lang="es">{place.address}</span></li>
+            <li>{practical.time} · {visit.duration} {copy.minutes}</li>
+            <li>{copy.ticket} · {price}</li>
+          </ul>
+          <h3>{copy.advice}</h3>
+          <p>{visitText.tip}</p>
+          {plan && <><h3>{sections.plan}</h3><p>{plan}</p></>}
+          <h3>{copy.highlights}</h3>
+          <ul>{visit.route.slice(1).map((stop) => <li key={stop}><RouteStop label={stop} locale={lang} /></li>)}</ul>
+        </section>
         <section id="about-attraction" className="travel-panel">
           <h2>{sections.about(name)}</h2>
           {extra && <p>{extra.management}</p>}
@@ -186,21 +205,6 @@ export default async function NearbyAttraction({ params }: Props) {
           {!management && <p>{labels.authority} · <a href={manager.url}><span lang="es">{manager.name}</span></a></p>}
           {operatorNote && <p>{operatorNote}</p>}
           <p><a href={accessSource}>{practical.source}</a></p>
-        </section>
-        <section>
-          <h2>{copy.intro} · {name}</h2>
-          <p>{text.history}</p>
-          <h3>{practical.overview}</h3>
-          <ul>
-            <li>{practical.location} · {place.address}</li>
-            <li>{practical.time} · {visit.duration} {copy.minutes}</li>
-            <li>{copy.ticket} · {price}</li>
-          </ul>
-          <h3>{copy.advice}</h3>
-          <p>{visitText.tip}</p>
-          {plan && <><h3>{sections.plan}</h3><p>{plan}</p></>}
-          <h3>{copy.highlights}</h3>
-          <ul>{visit.route.slice(1).map((stop) => <li key={stop}><RouteStop label={stop} locale={lang} /></li>)}</ul>
         </section>
         <section className="travel-panel" id="basics">
           <h2>{labels.facts}</h2>
@@ -274,7 +278,7 @@ export default async function NearbyAttraction({ params }: Props) {
         <section id="faq">
           <h2>{faq.heading}</h2>
           <h3>{text.question}</h3><p>{text.answer}</p>
-          {plan && <><h3>{sections.entrance}</h3><p>{plan}</p></>}
+          {(arrival || plan) && <><h3>{sections.entrance}</h3><p>{arrival ?? plan}</p></>}
           {extra && <><h3>{extra.question}</h3><p>{extra.answer}</p></>}
           {accessFaq && <><h3>{accessFaq.question}</h3><p>{accessFaq.answer}</p></>}
           <h3>{sections.admission}</h3><p>{price} <a href="#admission">{copy.ticket}</a></p>
@@ -285,7 +289,7 @@ export default async function NearbyAttraction({ params }: Props) {
         </section>
         {relatedPlaces.length > 0 && (
           <section>
-            <h2>{labels.title}</h2>
+            <h2>{sections.more}</h2>
             <ul className="nearby-cards">
               {relatedPlaces.map((related) => (
                 <li key={related.slug}>
