@@ -1,5 +1,7 @@
 import guidanceData from "@/content/nearby-guidance.json";
 import planningData from "@/content/nearby-planning.json";
+import transitData from "@/content/nearby-transit.json";
+import ratings from "@/content/nearby-ratings.json";
 import { TravelFacts, TravelHero } from "@/components/TravelHero";
 import routeLabels from "@/content/route-labels.json";
 import type { Metadata } from "next";
@@ -51,6 +53,12 @@ const guidance: Partial<Record<string, Record<"en" | "es" | "zh", {
 }>>> = guidanceData;
 
 const planning: Partial<Record<string, Record<Locale, string>>> = planningData;
+const transit: Partial<Record<string, Record<Locale, string>>> = transitData;
+
+const visitorRatings: Partial<Record<string, number[]>> = ratings;
+const ratingSource = "https://www.tripadvisor.com/Tourism-g2651587-Guayas_Province-Vacations.html";
+const ratingObserved = new Date("2026-12-07T12:00:00Z");
+const reviewCountLabels = { en: "reviews", es: "reseñas", zh: "条评价" };
 
 const sectionCopy = {
   en: {
@@ -101,6 +109,13 @@ export default async function NearbyAttraction({ params }: Props) {
   const operatorNote = operatorNotes[place.slug]?.[lang];
   const extra = guidance[place.slug]?.[lang];
   const plan = planning[place.slug]?.[lang];
+  const arrival = transit[place.slug]?.[lang];
+  const rating = visitorRatings[place.slug];
+  const number = new Intl.NumberFormat(lang);
+  const ratingLabel = rating
+    ? `${number.format(rating[0])}/5 · ${number.format(rating[1])} ${reviewCountLabels[lang]}`
+    : null;
+  const ratingDate = new Intl.DateTimeFormat(lang, { dateStyle: "medium", timeZone: "UTC" }).format(ratingObserved);
   const sections = sectionCopy[lang];
   const visitText = visit.text[lang];
   const firstStop = visit.route[0];
@@ -140,7 +155,7 @@ export default async function NearbyAttraction({ params }: Props) {
           <dt>{copy.hour}</dt>
           <dd>{hours}</dd>
         </dl>
-        <a className="travel-review-link" href={map}>{copy.rating}</a>
+        <a className="travel-review-link" href={ratingLabel ? "#reviews" : map}>{ratingLabel ?? copy.rating}</a>
       </TravelHero>
       <TravelFacts items={[
         { label: copy.hour, value: hours },
@@ -206,8 +221,12 @@ export default async function NearbyAttraction({ params }: Props) {
         </div>
         <section id="transport">
           <h2>{labels.transport}</h2>
-          <p>{placeTransit(lang, place)}</p>
-          <p>{areaTransit[lang][visit.area]}</p>
+          {arrival ? <p>{arrival}</p> : (
+            <>
+              <p>{placeTransit(lang, place)}</p>
+              <p>{areaTransit[lang][visit.area]}</p>
+            </>
+          )}
           {firstStop && <p><strong>{sections.gettingIn}</strong> · <RouteStop label={firstStop} locale={lang} /></p>}
           <a href={directions.href}>{practical.route}</a>
         </section>
@@ -241,6 +260,7 @@ export default async function NearbyAttraction({ params }: Props) {
         <section><h2>{copy.stay}</h2><p>{area[1]}</p></section>
         <section id="reviews">
           <h2>{labels.reviews}</h2>
+          {ratingLabel && <p>{ratingLabel} · <a href={ratingSource}>Tripadvisor</a> · <time dateTime="2026-12-07">{ratingDate}</time></p>}
           <p>{sections.lookFor}</p>
           <p><a href={map}>{labels.reviewLink}</a></p>
         </section>

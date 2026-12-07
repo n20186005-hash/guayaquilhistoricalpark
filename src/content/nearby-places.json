@@ -3549,5 +3549,1180 @@
         "answer": "公园在瓜亚基尔西南部的萨拉多花园社区。搭车时请提供公园全名和一号街。"
       }
     }
+  },
+  {
+    "slug": "parque-renacer",
+    "names": {
+      "en": "Renacer Park",
+      "es": "Parque Renacer",
+      "zh": "雷纳塞尔公园"
+    },
+    "address": "Ciudadela Huancavilca, sur de Guayaquil",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-renacer-renovado-43-espacios-recreativos-recuperados/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-cuatro-ninos-malvinas"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil reopened Renacer Park in November 2026 after rebuilding the Huancavilca neighbourhood sports grounds.",
+        "walk": "Start at the Huancavilca neighbourhood entrance. Walk to the multipurpose courts, then continue to the picnic tables.",
+        "photo": "Frame the court and the planted edge from the footpath without crossing the playing surface.",
+        "question": "Is there space for children and adults?",
+        "answer": "Yes. There is a playground, calisthenics equipment and picnic seating."
+      },
+      "es": {
+        "history": "El Municipio reabrió el parque Renacer en noviembre de 2026 tras reconstruir el recinto deportivo de la ciudadela Huancavilca.",
+        "walk": "Empieza en el acceso barrial de Huancavilca. Camina hasta las canchas multiusos y continúa hacia las mesas de picnic.",
+        "photo": "Desde una caminera, encuadra la cancha y el borde ajardinado sin cruzarte con los jugadores.",
+        "question": "¿Hay espacios para niños y adultos?",
+        "answer": "Sí. Hay juegos infantiles, equipos de calistenia y mesas de picnic."
+      },
+      "zh": {
+        "history": "瓜亚基尔市重建了万卡维尔卡社区的运动场地，于 2026 年 11 月重新开放雷纳塞尔公园。",
+        "walk": "从万卡维尔卡社区入口开始，先走到多功能球场，再到野餐桌区。",
+        "photo": "留在步道上，将球场和绿化边缘一起拍进画面，给打球的人留出空间。",
+        "question": "儿童和成人都有活动空间吗？",
+        "answer": "有。这里有儿童游乐设施、健身器械和野餐桌。"
+      }
+    }
+  },
+  {
+    "slug": "parque-brisas-del-rio",
+    "names": {
+      "en": "Brisas del Río Park",
+      "es": "Parque Brisas del Río",
+      "zh": "布里萨斯德尔里奥公园"
+    },
+    "address": "Ciudadela Brisas del Río, norte de Guayaquil",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/brisas-rio-estrena-parque-moderno-parte-plan-recuperacion-espacios-publicos/",
+    "related": [
+      "parque-samanes",
+      "jardin-botanico"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil opened this northern neighbourhood park in January 2026 as part of its public-space programme.",
+        "walk": "Start at the neighbourhood park entrance. Walk to the restored gazebo, then continue to the play area.",
+        "photo": "From the path, look for a view that includes the gazebo roof and a green patch.",
+        "question": "Can I combine a short walk with a picnic?",
+        "answer": "Yes. The park has walking paths and a picnic area."
+      },
+      "es": {
+        "history": "El Municipio inauguró este parque barrial del norte de Guayaquil en enero de 2026 como parte de la recuperación de espacios públicos.",
+        "walk": "Empieza en la entrada de la ciudadela. Camina hasta la glorieta restaurada y continúa hacia el sector de juegos.",
+        "photo": "Desde la caminera, busca una vista que reúna el techo de la glorieta y una de las áreas verdes.",
+        "question": "¿Se puede combinar paseo y picnic?",
+        "answer": "Sí. El parque tiene camineras y un área de picnic."
+      },
+      "zh": {
+        "history": "瓜亚基尔市在公共空间更新项目中修建了这座北部社区公园，于 2026 年 1 月开放。",
+        "walk": "从社区公园入口开始，先走到修复后的凉亭，再到儿童游乐区。",
+        "photo": "站在步道上，把凉亭屋顶与一片绿地纳入构图。",
+        "question": "散步后可以野餐吗？",
+        "answer": "可以。园内有步道和野餐区。"
+      }
+    }
+  },
+  {
+    "slug": "parque-los-esteros-mz-445",
+    "names": {
+      "en": "Los Esteros Park, Block 445",
+      "es": "Parque Los Esteros Mz. 445",
+      "zh": "洛斯埃斯特罗斯 445 街区公园"
+    },
+    "address": "Ciudadela Los Esteros, manzana 445",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/esteros-estrena-parque-moderno-renovado-disfrute-moradores/",
+    "related": [
+      "polifuncional-viernes-santo",
+      "parque-cuatro-ninos-malvinas"
+    ],
+    "text": {
+      "en": {
+        "history": "The city reopened the Block 445 park in February 2026 after refurbishing a space affected by deterioration and pooling water.",
+        "walk": "Start at Block 445 in Los Esteros. Walk to the rubber-surfaced playground, then continue to the chess tables.",
+        "photo": "Photograph the contrast between the rubber and paving from the side path.",
+        "question": "Which number should I use to find the park?",
+        "answer": "Block 445 identifies this park within Ciudadela Los Esteros."
+      },
+      "es": {
+        "history": "La ciudad reabrió este parque de la manzana 445 en febrero de 2026, después de renovar un espacio afectado por el deterioro y los encharcamientos.",
+        "walk": "Empieza en la manzana 445 de Los Esteros. Camina hasta los juegos sobre caucho y continúa hacia las mesas de ajedrez.",
+        "photo": "Fotografía el contraste entre el suelo de caucho y el adoquín desde la caminera lateral.",
+        "question": "¿Qué número debo usar al buscar el parque?",
+        "answer": "La manzana 445 identifica este parque dentro de la ciudadela Los Esteros."
+      },
+      "zh": {
+        "history": "公园因设施老化和地面积水而改造，瓜亚基尔市于 2026 年 2 月重新开放。",
+        "walk": "从洛斯埃斯特罗斯 445 街区开始，先走到橡胶地面的游乐区，再到国际象棋桌区。",
+        "photo": "在侧边步道上拍下砖面与橡胶地面的对比。",
+        "question": "导航时要用哪个街区编号？",
+        "answer": "请选择洛斯埃斯特罗斯社区的 445 街区。"
+      }
+    }
+  },
+  {
+    "slug": "parque-las-jirafas",
+    "names": {
+      "en": "Las Jirafas Park",
+      "es": "Parque Las Jirafas",
+      "zh": "长颈鹿公园"
+    },
+    "address": "Cooperativa 12 de Octubre, Mapasingue Oeste",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-las-jirafas-mapasingue-oeste-espacios-renovados-recreacion/",
+    "related": [
+      "parque-jerusalen",
+      "parque-central-los-ceibos"
+    ],
+    "text": {
+      "en": {
+        "history": "Las Jirafas Park reopened in Mapasingue Oeste in November 2026 after the city restored a deteriorated public space.",
+        "walk": "Start at the 12 de Octubre cooperative entrance. Walk to the multipurpose court, then continue to the chess and picnic tables.",
+        "photo": "Photograph the court and garden from the outer footpath.",
+        "question": "Which neighbourhood should I give a taxi driver?",
+        "answer": "Use Cooperativa 12 de Octubre, Mapasingue Oeste, and the name Parque Las Jirafas."
+      },
+      "es": {
+        "history": "El parque Las Jirafas reabrió en noviembre de 2026 en Mapasingue Oeste, tras la recuperación municipal de un espacio deteriorado.",
+        "walk": "Empieza en el acceso de la cooperativa 12 de Octubre. Camina hasta la cancha multiusos y continúa hacia las mesas de ajedrez y picnic.",
+        "photo": "Fotografía la relación entre la cancha y los jardines desde la caminera exterior.",
+        "question": "¿Qué sector debo indicar al taxista?",
+        "answer": "Di cooperativa 12 de Octubre, Mapasingue Oeste, y el nombre Parque Las Jirafas."
+      },
+      "zh": {
+        "history": "长颈鹿公园位于西马帕西恩格。市政府修复老化的公共空间后，公园于 2026 年 11 月重开。",
+        "walk": "从十月十二日合作社区入口开始，先走到多功能球场，再到国际象棋和野餐桌区。",
+        "photo": "沿外围步道取景，把球场和花坛拍进同一画面。",
+        "question": "搭车时应说哪个社区？",
+        "answer": "请报西马帕西恩格的十月十二日合作社区，以及长颈鹿公园的全名。"
+      }
+    }
+  },
+  {
+    "slug": "parque-carlos-julio-arosemena",
+    "names": {
+      "en": "Carlos Julio Arosemena Park",
+      "es": "Parque Carlos Julio Arosemena",
+      "zh": "卡洛斯·胡利奥·阿罗塞梅纳公园"
+    },
+    "address": "Cooperativa Assad Bucaram, manzana 236, Pascuales",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/pascuales-parque-renovado-deporte-recreacion-familiar/",
+    "related": [
+      "parque-samanes",
+      "parque-guamote"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil handed the rebuilt park back to the residents of Pascuales in October 2026.",
+        "walk": "Start at Block 236 in Assad Bucaram. Continue to the multipurpose court and finish at the volleyball stands.",
+        "photo": "Take a low diagonal from the footpath to show the stands and the lines of the court.",
+        "question": "Does this park have a dedicated volleyball court?",
+        "answer": "Yes. The volleyball court and the multipurpose court are separate."
+      },
+      "es": {
+        "history": "En octubre de 2026, Guayaquil entregó el parque reconstruido a los vecinos de Pascuales.",
+        "walk": "Empieza en la manzana 236 de Assad Bucaram. Continúa hacia la cancha multiuso y termina en los graderíos de vóley.",
+        "photo": "Desde la caminera busca una diagonal baja que muestre los graderíos y las líneas de la cancha.",
+        "question": "¿Hay una cancha exclusiva de vóley?",
+        "answer": "Sí. La cancha de vóley y la multiuso están separadas."
+      },
+      "zh": {
+        "history": "瓜亚基尔市在 2026 年 10 月把重建后的公园交还给帕斯夸莱斯社区使用。",
+        "walk": "从阿萨德·布卡拉姆社区 236 街区开始，先走到多功能球场，再到排球场看台。",
+        "photo": "从步道低角度斜拍看台和球场划线。",
+        "question": "有独立的排球场吗？",
+        "answer": "有。排球场和多功能球场分开。"
+      }
+    }
+  },
+  {
+    "slug": "parque-el-prado",
+    "names": {
+      "en": "El Prado Park",
+      "es": "Parque El Prado",
+      "zh": "埃尔普拉多公园"
+    },
+    "address": "Sector Prosperina, parroquia Tarqui",
+    "city": "Guayaquil",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/alcaldesa-s-entrego-moderno-parque-prado-beneficio-moradores-prosperina/",
+    "related": [
+      "parque-las-jirafas",
+      "parque-central-los-ceibos"
+    ],
+    "text": {
+      "en": {
+        "history": "El Prado was rebuilt as a neighbourhood sports park and reopened to Prosperina residents in June 2026.",
+        "walk": "Start at the Prosperina park entrance. Continue to the synthetic pitch and finish at the multipurpose courts.",
+        "photo": "Photograph the pitch from the stands, keeping the touchline clear.",
+        "question": "Are there restrooms at the park?",
+        "answer": "The municipal reopening lists restrooms and changing rooms. Check the facility schedule before relying on them."
+      },
+      "es": {
+        "history": "El Prado se reconstruyó como parque deportivo barrial y reabrió en junio de 2026 para los vecinos de Prosperina.",
+        "walk": "Empieza en el acceso desde Prosperina. Continúa hacia la cancha sintética y termina en las canchas multiuso.",
+        "photo": "Fotografía la cancha desde los graderíos y deja libre la línea lateral.",
+        "question": "¿Hay baños en el parque?",
+        "answer": "El anuncio municipal indica baños y vestidores. Consulta el horario de las instalaciones antes de contar con ellos."
+      },
+      "zh": {
+        "history": "埃尔普拉多重建为社区运动公园，于 2026 年 6 月向普罗斯佩里纳居民重新开放。",
+        "walk": "从普罗斯佩里纳社区一侧入口开始，先走到人造草球场，再到多功能球场。",
+        "photo": "从看台拍球场，把边线留给比赛。",
+        "question": "公园设有厕所吗？",
+        "answer": "市政府的开放公告列有厕所和更衣室，安排使用前可查设施开放时间。"
+      }
+    }
+  },
+  {
+    "slug": "parque-guamote",
+    "names": {
+      "en": "Guamote Park",
+      "es": "Parque Guamote",
+      "zh": "瓜莫特公园"
+    },
+    "address": "Manzana 314, Pascuales",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-guamote-pascuales-deporte-convivencia-comunitaria/",
+    "related": [
+      "parque-carlos-julio-arosemena",
+      "parque-samanes"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil reopened Guamote Park in October 2026 under a municipal programme for four Pascuales parks.",
+        "walk": "Start at Block 314 in Pascuales. Continue to the covered stands and finish at the exercise and games area.",
+        "photo": "Shoot from the path at the end of the court to include the outline of the roof.",
+        "question": "Is there covered seating at the court?",
+        "answer": "Yes. The city lists covered stands beside the multipurpose court."
+      },
+      "es": {
+        "history": "Guayaquil reabrió el parque Guamote en octubre de 2026 como parte de un programa municipal para cuatro parques de Pascuales.",
+        "walk": "Empieza en la manzana 314 de Pascuales. Continúa hacia los graderíos cubiertos y termina en la zona de ejercicio y juegos.",
+        "photo": "Fotografía la cubierta desde la caminera al extremo de la cancha.",
+        "question": "¿La cancha tiene asientos cubiertos?",
+        "answer": "Sí. El Municipio incluye graderíos cubiertos junto a la cancha multiusos."
+      },
+      "zh": {
+        "history": "瓜亚基尔市于 2026 年 10 月重新开放瓜莫特公园，这是帕斯夸莱斯四座公园更新工程中的一处。",
+        "walk": "从帕斯夸莱斯 314 街区开始，先走到带顶看台，再到健身和桌游区。",
+        "photo": "在球场尽头的步道上取景，把看台顶棚的轮廓拍进去。",
+        "question": "球场有遮顶座位吗？",
+        "answer": "有。市政府列明多功能球场旁设有带顶看台。"
+      }
+    }
+  },
+  {
+    "slug": "parque-stella-maris",
+    "names": {
+      "en": "Stella Maris Park",
+      "es": "Parque Stella Maris",
+      "zh": "斯特拉马里斯公园"
+    },
+    "address": "Av. Domingo Comín, junto al Santuario Stella Maris, parroquia Ximena",
+    "city": "Guayaquil",
+    "manager": "parks",
+    "source": "https://guayaquil.gob.ec/parque-stella-maris-recupera-su-vida-comunitaria-y-deportiva-tras-una-renovacion-integral/",
+    "related": [
+      "parque-cuatro-ninos-malvinas",
+      "mercado-caraguay"
+    ],
+    "text": {
+      "en": {
+        "history": "Parques EP reopened the longstanding Stella Maris neighbourhood park after a major refurbishment in November 2026.",
+        "walk": "Start at the Domingo Comín side by the shrine. Continue to the renovated sports courts and finish at the picnic tables.",
+        "photo": "Photograph the courts from the side path, lining up the painted surface and its surroundings.",
+        "question": "Which sports courts did the city renovate?",
+        "answer": "The city lists three índor courts, two basketball courts and one ecuavóley court."
+      },
+      "es": {
+        "history": "Parques EP reabrió el tradicional parque barrial Stella Maris tras una renovación integral en noviembre de 2026.",
+        "walk": "Empieza en el lado de la avenida Domingo Comín junto al santuario. Continúa hacia las canchas renovadas y termina en las mesas de picnic.",
+        "photo": "Fotografía desde la caminera lateral para encuadrar el pavimento demarcado y su entorno.",
+        "question": "¿Qué canchas se renovaron?",
+        "answer": "El Municipio indica tres canchas de índor, dos de básquet y una de ecuavóley."
+      },
+      "zh": {
+        "history": "市公园公司全面翻修这座老社区公园后，于 2026 年 11 月重新开放。",
+        "walk": "从多明戈科明大道圣所旁的一侧开始，先走到翻修后的球场，再到野餐桌区。",
+        "photo": "在侧边步道拍下划线球场与周围景物。",
+        "question": "市政府翻修了哪些球场？",
+        "answer": "登记为三座小场足球场、两座篮球场和一座厄瓜多尔式排球场。"
+      }
+    }
+  },
+  {
+    "slug": "parque-esperanza-renovada",
+    "names": {
+      "en": "Esperanza Renovada Park",
+      "es": "Parque Esperanza Renovada",
+      "zh": "新希望公园"
+    },
+    "address": "Calle 44 y calle M, Suburbio de Guayaquil",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/municipio-guayaquil-atiende-pedido-comunidad-suburbio-entrega-parque-esperanza-renovada/",
+    "related": [
+      "polifuncional-puerto-lisa",
+      "parque-amistad-suburbio"
+    ],
+    "text": {
+      "en": {
+        "history": "A group of local women known as Las Guerreras del Suburbio campaigned for the recovery of this public space. The rebuilt park opened in February 2025.",
+        "walk": "Start at the corner of Calle 44 and Calle M. Continue to the children’s play area and finish at the covered seating.",
+        "photo": "Use a view from the walkway that puts the shelter and the new plantings together.",
+        "question": "Where is the entrance for a short visit?",
+        "answer": "Start from the intersection of Calle 44 and Calle M and walk into the park from the street edge."
+      },
+      "es": {
+        "history": "Las Guerreras del Suburbio, un grupo de vecinas, impulsaron la recuperación de este espacio. El parque reconstruido abrió en febrero de 2025.",
+        "walk": "Empieza en la esquina de la calle 44 y la M. Continúa hacia los juegos infantiles y termina en las bancas bajo cubierta.",
+        "photo": "Desde la caminera, encuadra la cubierta y la vegetación nueva.",
+        "question": "¿Dónde empiezo una visita corta?",
+        "answer": "Empieza en el cruce de la calle 44 con la M y entra al parque desde el borde de la calle."
+      },
+      "zh": {
+        "history": "自称「郊区女战士」的当地居民推动修复这块公共空间。重建后的公园在 2025 年 2 月开放。",
+        "walk": "从44 街与 M 街街角开始，先走到儿童游乐区，再到有遮顶的长椅。",
+        "photo": "站在步道上，把遮顶结构和新花木拍在一张照片里。",
+        "question": "短游从哪里进入？",
+        "answer": "从 44 街与 M 街交叉口出发，步行进入公园。"
+      }
+    }
+  },
+  {
+    "slug": "parque-amistad-suburbio",
+    "names": {
+      "en": "Amistad Park",
+      "es": "Parque Amistad",
+      "zh": "友谊公园"
+    },
+    "address": "Calle 19 y calle H, Suburbio de Guayaquil",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/parque-inaugurado-alcalde-suburbio-convierte-espacio-familiar-comunitario/",
+    "related": [
+      "polifuncional-puerto-lisa",
+      "parque-esperanza-renovada"
+    ],
+    "text": {
+      "en": {
+        "history": "Guayaquil opened this Suburbio neighbourhood park in April 2025. The site serves families and users of a nearby older-adult centre.",
+        "walk": "Start at the corner of Calle 19 and Calle H. Continue to the children’s play area and finish at the seating by the native trees.",
+        "photo": "Frame the play equipment and a native tree from the path edge while leaving the seats free.",
+        "question": "Can older adults use the recreation area?",
+        "answer": "Yes. The park includes seating and exercise equipment designed for older adults."
+      },
+      "es": {
+        "history": "Guayaquil abrió este parque del Suburbio en abril de 2025. Recibe a familias y a usuarios de un centro de adultos mayores cercano.",
+        "walk": "Empieza en la esquina de la calle 19 y la H. Continúa hacia los juegos infantiles y termina en los asientos junto a los árboles nativos.",
+        "photo": "Desde la caminera, encuadra el juego y un árbol sin ocupar los asientos.",
+        "question": "¿Pueden usarlo los adultos mayores?",
+        "answer": "Sí. Tiene asientos y máquinas de ejercicio pensadas para adultos mayores."
+      },
+      "zh": {
+        "history": "瓜亚基尔市于 2025 年 4 月开放这座郊区社区公园，供家庭和附近长者中心的居民使用。",
+        "walk": "从19 街与 H 街街角开始，先走到儿童游乐区，再到本地树种旁的座椅。",
+        "photo": "沿步道边取景，把一株本地树木与游乐设施一起拍下，给座椅区留出空间。",
+        "question": "长者能使用这里的休闲设施吗？",
+        "answer": "可以。园内有座位和为长者准备的健身器械。"
+      }
+    }
+  },
+  {
+    "slug": "parque-25-de-enero",
+    "names": {
+      "en": "25 de Enero Sports Park",
+      "es": "Parque Cancha Deportiva 25 de Enero",
+      "zh": "一月二十五日体育公园"
+    },
+    "address": "Cooperativa 25 de Enero, Guasmo Norte",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/guasmo-norte-estrena-moderno-parque-deportivo-historica-visita-carles-puyol/",
+    "related": [
+      "parque-forestal",
+      "mercado-caraguay"
+    ],
+    "text": {
+      "en": {
+        "history": "The February 2026 reopening brought a full-size neighbourhood synthetic pitch with stands, plus volleyball and multi-use courts, to this part of Guasmo Norte.",
+        "walk": "Ask to get out at the park in Cooperativa 25 de Enero. Enter by the football pitch, follow its outside edge toward the smaller courts and end near the picnic tables.",
+        "photo": "Frame the pitch and the stands together from the pedestrian perimeter.",
+        "question": "What can I do while a match is on?",
+        "answer": "Stay outside the playing area and head for the picnic zone or board-game tables."
+      },
+      "es": {
+        "history": "La reapertura de febrero de 2026 devolvió al Guasmo Norte una cancha sintética barrial con graderíos, además de canchas de vóley y de uso múltiple.",
+        "walk": "Pide bajar en el parque de la cooperativa 25 de Enero. Entra junto a la cancha de fútbol, bordéala hacia las canchas menores y termina en las mesas de picnic.",
+        "photo": "Encuadra la cancha y los graderíos desde el sendero perimetral.",
+        "question": "¿Qué hago si hay un partido?",
+        "answer": "Quédate fuera del terreno de juego y acércate a la zona de picnic o a las mesas de juegos."
+      },
+      "zh": {
+        "history": "瓜斯莫北区这处社区体育公园于 2026 年 2 月翻新开放，设有带看台的人造草球场，还有排球场和多用途球场。",
+        "walk": "请在一月二十五日社区的体育公园下车。从足球场一侧进入，沿球场外围走向小球场，最后到野餐桌旁休息。",
+        "photo": "站在场边步道上，把球场和看台一同取景。",
+        "question": "碰到比赛时还能做什么？",
+        "answer": "留在球场外，可到野餐区或桌面游戏区活动。"
+      }
+    }
+  },
+  {
+    "slug": "parque-los-esteros-447",
+    "names": {
+      "en": "Los Esteros Park, Block 447",
+      "es": "Parque Los Esteros, manzana 447",
+      "zh": "洛斯埃斯特罗斯第 447 街区公园"
+    },
+    "address": "Manzana 447, ciudadela Los Esteros",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/municipio-entrego-nuevo-parque-esteros-elevo-espacios-recuperados-ciudad/",
+    "related": [
+      "parque-forestal",
+      "mercado-caraguay"
+    ],
+    "text": {
+      "en": {
+        "history": "The city reopened this former neglected neighbourhood park in August 2026, with green paths, picnic spaces and equipment for both exercise and play.",
+        "walk": "Ask for block 447 in Ciudadela Los Esteros. Step onto the park paths at the block, walk past the exercise equipment and end at the chess and table-tennis area.",
+        "photo": "Use the path beside the game tables to show the seating and planting in one frame.",
+        "question": "Which block should I give the driver?",
+        "answer": "Use block 447 in Los Esteros. Block 445 has its own park and needs a separate map search."
+      },
+      "es": {
+        "history": "El Municipio reabrió en agosto de 2026 este parque barrial antes abandonado, con camineras verdes, espacios de picnic y equipos para jugar y hacer ejercicio.",
+        "walk": "Pide bajar en la manzana 447 de la ciudadela Los Esteros. Entra a sus camineras, pasa por las máquinas biosaludables y termina junto a las mesas de ajedrez y ping-pong.",
+        "photo": "Desde el sendero junto a las mesas de juego, encuadra los asientos y la vegetación.",
+        "question": "¿Qué manzana indico al conductor?",
+        "answer": "Indica la manzana 447 de Los Esteros. La 445 tiene su propio parque y requiere otra búsqueda."
+      },
+      "zh": {
+        "history": "瓜亚基尔市于 2026 年 8 月重新开放这座一度闲置的社区公园，添设绿化步道、野餐空间、游乐设施和健身器材。",
+        "walk": "请在洛斯埃斯特罗斯住宅区第 447 街区下车。从该街区进入公园步道，经过户外健身器材，走到棋桌和乒乓球桌旁。",
+        "photo": "从游戏桌旁的步道取景，可同时拍进座位和绿化。",
+        "question": "应该告诉司机哪个街区？",
+        "answer": "请说洛斯埃斯特罗斯第 447 街区。第 445 街区也有公园，需要单独导航。"
+      }
+    }
+  },
+  {
+    "slug": "parque-juan-montalvo-1571",
+    "names": {
+      "en": "Juan Montalvo Park, Block 1571",
+      "es": "Parque Juan Montalvo, manzana 1571",
+      "zh": "胡安·蒙塔尔沃第 1571 街区公园"
+    },
+    "address": "Manzana 1571, Lotes con Servicio Alegría, km 8½ de la vía a Daule",
+    "city": "Guayaquil",
+    "manager": "city",
+    "source": "https://guayaquil.gob.ec/dos-modernos-parques-mejoran-calidad-vida-habitantes-sector-juan-montalvo/",
+    "related": [
+      "parque-samanes",
+      "parque-brisas-del-rio"
+    ],
+    "text": {
+      "en": {
+        "history": "In July 2026 Guayaquil reopened this park in Lotes con Servicio Alegría with a pergola, calisthenics equipment, play space and tables for chess and table tennis.",
+        "walk": "Leave Vía a Daule at km 8½ toward Lotes con Servicio Alegría. Ask to be dropped at block 1571, then follow the park path from the pergola to the game tables and play area.",
+        "photo": "Frame the pergola from the path, with the garden beds in the foreground.",
+        "question": "How do I identify the right park?",
+        "answer": "Use block 1571 and look for its pergola. The covered multi-use court belongs to the separate block 1568 park."
+      },
+      "es": {
+        "history": "En julio de 2026 Guayaquil reabrió este parque de Lotes con Servicio Alegría con pérgola, equipos de calistenia, juegos y mesas de ajedrez y ping-pong.",
+        "walk": "Sal de la vía a Daule a la altura del km 8½ hacia Lotes con Servicio Alegría. Pide bajar en la manzana 1571 y sigue la caminera desde la pérgola hacia las mesas y los juegos.",
+        "photo": "Encuadra la pérgola desde la caminera, con las jardineras en primer plano.",
+        "question": "¿Cómo reconozco este parque?",
+        "answer": "Marca la manzana 1571 y busca su pérgola. La cancha multiuso techada pertenece al parque de la manzana 1568."
+      },
+      "zh": {
+        "history": "瓜亚基尔市于 2026 年 7 月重新开放阿莱格里亚社区的这座公园，增设凉棚、自重训练器材、儿童设施及棋桌和乒乓球桌。",
+        "walk": "从道莱公路 8.5 公里处转入阿莱格里亚社区，在第 1571 街区下车。进入公园后，从凉棚沿步道走向游戏桌和儿童区。",
+        "photo": "从步道拍摄凉棚，可把花坛放在画面前景。",
+        "question": "怎样认出要去的公园？",
+        "answer": "请定位第 1571 街区，找园内的凉棚。带顶棚的多用途球场在另一个第 1568 街区公园。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-tarifa",
+    "names": {
+      "en": "Tarifa Riverwalk – Alberto Franco Franco",
+      "es": "Malecón de Tarifa – Alberto Franco Franco",
+      "zh": "塔里法滨河步道（阿尔韦托·弗兰科）"
+    },
+    "address": "Calle 9 de Octubre, ribera del río Los Tintos, parroquia Tarifa",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/tarifa-celebro-sus-62-anos-de-parroquializacion/",
+    "related": [
+      "puente-peatonal-tarifa-boca-de-cana",
+      "malecon-siglo-xxi-samborondon",
+      "parque-calixto-romero"
+    ],
+    "text": {
+      "en": {
+        "history": "The promenade follows the Los Tintos River. In 2019 the municipality presented recreation improvements and the walking link to Boca de Caña during the parish anniversary.",
+        "walk": "Walk from Calle 9 de Octubre to the riverbank. Follow the waterside path and finish at the footbridge approach.",
+        "photo": "Frame the curve of the shore and the bridge from the path, while keeping pedestrian space clear.",
+        "question": "How do I distinguish it from the promenade in the cantonal capital?",
+        "answer": "Look for Tarifa and the Los Tintos River. Malecón Siglo XXI is in Samborondón town on the Babahoyo."
+      },
+      "es": {
+        "history": "El paseo bordea el río Los Tintos. En 2019 el municipio presentó mejoras recreativas y el paso peatonal hacia Boca de Caña, en el marco del aniversario parroquial.",
+        "walk": "Desde la calle 9 de Octubre busca la ribera. Recorre el sendero junto al agua y termina en el acceso del puente peatonal.",
+        "photo": "Encuadra la curva de la orilla y el puente desde el paseo, dejando libre el paso.",
+        "question": "¿Cómo distinguirlo del malecón de la cabecera cantonal?",
+        "answer": "Busca Tarifa y el río Los Tintos. El Malecón Siglo XXI está en la ciudad de Samborondón, junto al Babahoyo."
+      },
+      "zh": {
+        "history": "步道沿洛斯廷托斯河展开。2019 年，桑博龙东市政府在塔里法设区纪念活动期间介绍了新游憩设施，以及通往博卡德卡尼亚的人行通道。",
+        "walk": "从十月九日街步行到河岸，沿水边走到人行桥入口。",
+        "photo": "在滨河步道上将弯曲的河岸与人行桥同框，给过路行人留出空间。",
+        "question": "怎么与桑博龙东镇中心的滨河步道区分？",
+        "answer": "导航时认准塔里法和洛斯廷托斯河；镇内的二十一世纪滨河步道位于巴瓦奥约河畔。"
+      }
+    }
+  },
+  {
+    "slug": "puente-peatonal-tarifa-boca-de-cana",
+    "names": {
+      "en": "Tarifa–Boca de Caña Footbridge",
+      "es": "Puente peatonal Tarifa–Boca de Caña",
+      "zh": "塔里法—博卡德卡尼亚人行桥"
+    },
+    "address": "Acceso por el Malecón de Tarifa, río Los Tintos",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/inauguracion-del-puente-peatonal-que-une-tarifa-con-boca-de-cana/",
+    "related": [
+      "malecon-tarifa",
+      "malecon-siglo-xxi-samborondon"
+    ],
+    "text": {
+      "en": {
+        "history": "Opened in 2019, this steel bridge gave walkers and cyclists their own crossing of the Los Tintos River, which they had previously shared with road traffic.",
+        "walk": "Start at the Tarifa ramp, cross to Boca de Caña and return the same way if you are meeting your ride in Tarifa.",
+        "photo": "From the entrance apron, look for an oblique angle that includes the structure and both banks.",
+        "question": "Can I cross on a motorcycle?",
+        "answer": "The crossing serves pedestrians and bicycles. Use the road bridge for a motorised journey."
+      },
+      "es": {
+        "history": "El puente metálico abierto en 2019 dio a peatones y ciclistas un cruce propio del río Los Tintos, que antes compartían con el tráfico vehicular.",
+        "walk": "Empieza por la rampa del lado de Tarifa, cruza hasta Boca de Caña y vuelve por el mismo paso si el transporte te espera en Tarifa.",
+        "photo": "Desde la explanada de la entrada, busca una vista oblicua que muestre la estructura y las dos orillas.",
+        "question": "¿Se puede cruzar en moto?",
+        "answer": "El paso está destinado a peatones y bicicletas. Usa el puente vehicular para un trayecto motorizado."
+      },
+      "zh": {
+        "history": "这座钢结构桥于 2019 年开放，让步行和骑行者有了专门的洛斯廷托斯河通道。此前他们需使用机动车桥。",
+        "walk": "从塔里法侧坡道出发，过桥到博卡德卡尼亚；如约车在塔里法等候，可原路折返。",
+        "photo": "在桥头开阔处斜拍，尝试把桥身结构和两岸一起收入画面。",
+        "question": "摩托车可以上桥吗？",
+        "answer": "这座桥供行人和自行车使用。骑摩托车请走机动车桥。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-siglo-xxi-samborondon",
+    "names": {
+      "en": "Samborondón Malecón Siglo XXI",
+      "es": "Malecón Siglo XXI de Samborondón",
+      "zh": "桑博龙东二十一世纪滨河步道"
+    },
+    "address": "Calle Malecón y Calixto Romero, cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.eluniverso.com/guayaquil/2019/11/07/nota/7591352/malecon-tiene-mas-atractivos/",
+    "related": [
+      "terraza-gastronomica-samborondon",
+      "plaza-civica-carlos-lopez-jimenez",
+      "playa-el-encanto-samborondon",
+      "parque-calixto-romero",
+      "malecon-tarifa"
+    ],
+    "text": {
+      "en": {
+        "history": "The Babahoyo River promenade is part of the cantonal capital’s urban renewal. A 2019 extension added recreation space, a pier and an artificial beach to the riverfront.",
+        "walk": "Join the promenade at Malecón and Calixto Romero. Follow the rail by the river and return past the civic square to reach the town centre.",
+        "photo": "Choose an open stretch of railing where you can frame both the Babahoyo and the edge of the walk.",
+        "question": "What short stop pairs with this walk?",
+        "answer": "Return to the centre via Calixto Romero for the central park, Santa Ana Church or the former town hall museum."
+      },
+      "es": {
+        "history": "El paseo del Babahoyo forma parte de la regeneración de la cabecera cantonal. Una ampliación presentada en 2019 sumó una zona recreativa, un muelle y una playa artificial al frente fluvial.",
+        "walk": "Desde el cruce de Malecón y Calixto Romero entra al paseo. Sigue la baranda del río y regresa por la plaza cívica para entrar al centro.",
+        "photo": "Busca una sección abierta de la baranda para encuadrar el Babahoyo y el borde del paseo.",
+        "question": "¿Qué visita corta se puede combinar con el paseo?",
+        "answer": "Desde Calixto Romero vuelve al centro para ver el parque central, la iglesia de Santa Ana o la Casa Museo."
+      },
+      "zh": {
+        "history": "这条巴瓦奥约河步道是桑博龙东镇中心更新的一部分。2019 年公布的扩建工程为岸边新增了游憩场地、码头和人工沙滩。",
+        "walk": "从滨河街与卡利克斯托·罗梅罗街交叉口走上步道，沿河栏杆走一段，再从市民广场一带返回镇中心。",
+        "photo": "找一段视线开阔的栏杆，把巴瓦奥约河面和步道边缘一起拍下来。",
+        "question": "散步后可以顺路去哪？",
+        "answer": "沿卡利克斯托·罗梅罗街回镇中心，可逛中央公园、圣安娜教堂或旧市政厅博物馆。"
+      }
+    }
+  },
+  {
+    "slug": "parque-de-la-madre-samborondon",
+    "names": {
+      "en": "Samborondón Parque de la Madre",
+      "es": "Parque de la Madre de Samborondón",
+      "zh": "桑博龙东母亲公园"
+    },
+    "address": "Diagonal al Palacio Municipal, Malecón y Calixto Romero, cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/galeria-samborondon/parque-de-la-madre/",
+    "related": [
+      "malecon-siglo-xxi-samborondon",
+      "parque-calixto-romero"
+    ],
+    "text": {
+      "en": {
+        "history": "This small park in the cantonal capital sits diagonally across from the municipal offices. Its location makes for a short break between the town streets and the Babahoyo promenade.",
+        "walk": "Start at the municipal offices and use the nearest pedestrian crossing. Follow the internal paths, then return to Calle Malecón for the riverwalk.",
+        "photo": "Use one end of a path to frame the trees and garden space.",
+        "question": "Is this the central Calixto Romero Park?",
+        "answer": "They have separate names and map points. Use Parque de la Madre as your destination and the municipal offices as the arrival landmark."
+      },
+      "es": {
+        "history": "Este pequeño parque de la cabecera cantonal se encuentra en diagonal al Municipio. Su posición lo convierte en un descanso corto entre las calles del centro y el paseo del Babahoyo.",
+        "walk": "Desde el edificio municipal cruza por el acceso peatonal más cercano. Recorre los senderos interiores y vuelve a la calle Malecón para seguir junto al río.",
+        "photo": "Usa un extremo del sendero para enmarcar los árboles y el espacio ajardinado.",
+        "question": "¿Es el parque central Calixto Romero?",
+        "answer": "Son dos paradas con nombre propio. Usa Parque de la Madre como destino y toma el Palacio Municipal como referencia de llegada."
+      },
+      "zh": {
+        "history": "这座小公园位于镇中心，在市政厅的斜对面。它适合在逛完市区街道、前往巴瓦奥约河畔前停留片刻。",
+        "walk": "以市政厅为起点，从最近的人行过街点走进公园。逛完园内步道，再回滨河街接上沿河路线。",
+        "photo": "在步道的一端取景，把树木和花园空间一起拍进画面。",
+        "question": "这里是卡利克斯托·罗梅罗中央公园吗？",
+        "answer": "两座公园有各自的地图点。前往这里请搜索母亲公园，并以市政厅为下车地标。"
+      }
+    }
+  },
+  {
+    "slug": "playa-el-encanto-samborondon",
+    "names": {
+      "en": "El Encanto Freshwater Beach",
+      "es": "Playa El Encanto de Samborondón",
+      "zh": "桑博龙东埃尔恩坎托淡水沙滩"
+    },
+    "address": "Vía perimetral junto al río Babahoyo, sector El Encanto, cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.eluniverso.com/guayaquil/samborondon/playa-de-agua-dulce-un-nuevo-atractivo-turistico-en-la-cabecera-cantonal-de-samborondon-nota/",
+    "related": [
+      "malecon-siglo-xxi-samborondon",
+      "terraza-gastronomica-samborondon"
+    ],
+    "text": {
+      "en": {
+        "history": "This artificial freshwater beach opened on the Babahoyo River in 2021. It combines a sandy shore with a lookout and walking paths along the perimeter road.",
+        "walk": "Enter in the El Encanto area, look out over the river first, then go down to the sand using the open public access points.",
+        "photo": "From the lookout, frame the sand and the bend of the Babahoyo together.",
+        "question": "Is the water salty?",
+        "answer": "This is a freshwater river beach. If you plan to swim, follow the markings and instructions for the day."
+      },
+      "es": {
+        "history": "La playa artificial de agua dulce se inauguró en 2021 en la ribera del río Babahoyo. El diseño combina un tramo de arena, un mirador y senderos junto a la vía perimetral.",
+        "walk": "Entra por el sector El Encanto, observa primero el río desde el mirador y baja hasta la playa por los accesos habilitados.",
+        "photo": "Desde el mirador, encuadra la línea de arena y la curvatura del Babahoyo.",
+        "question": "¿La playa es de agua salada?",
+        "answer": "Es una playa fluvial de agua dulce. Si quieres bañarte, sigue la señalización y las indicaciones del día."
+      },
+      "zh": {
+        "history": "这处人工淡水沙滩于 2021 年在巴瓦奥约河岸开放，设有沙地、观景点和沿环线道路铺设的步道。",
+        "walk": "从埃尔恩坎托一带进入，先在观景点看河景，再沿开放入口下到沙滩。",
+        "photo": "从观景点把沙滩线条和巴瓦奥约河的弯道一起收入画面。",
+        "question": "这里是咸水海滩吗？",
+        "answer": "这是淡水河滩。打算下水时，请按当天的标识和现场指引行事。"
+      }
+    }
+  },
+  {
+    "slug": "terraza-gastronomica-samborondon",
+    "names": {
+      "en": "Samborondón Riverside Food Terrace",
+      "es": "Terraza Gastronómica de Samborondón",
+      "zh": "桑博龙东滨河美食露台"
+    },
+    "address": "Nuevo malecón de la cabecera cantonal, ribera del Babahoyo",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/wp-content/uploads/2024/03/OrdenanzaCanonPorAlquilerDeLocalesComercialesEnPlazaGastronomicaBuijoHistoricoYTerrazaGastronomicaDeSamborondon.pdf#page=8",
+    "related": [
+      "malecon-siglo-xxi-samborondon",
+      "playa-el-encanto-samborondon",
+      "buijo"
+    ],
+    "text": {
+      "en": {
+        "history": "Opened in 2020, this food court gathers several local businesses beside the Babahoyo. The municipal ordinance distinguishes it from the dining plaza in Buijo Histórico.",
+        "walk": "Follow the pedestrian walk from the new river promenade, look around the stalls and choose a table on the terrace.",
+        "photo": "From one end of the terrace, line up the pergola with the river.",
+        "question": "Is this the dining plaza in Buijo Histórico?",
+        "answer": "This terrace is in the cantonal capital beside the Babahoyo. Buijo Histórico is in a different part of Samborondón."
+      },
+      "es": {
+        "history": "El patio de comidas inaugurado en 2020 reúne locales comerciales junto al Babahoyo. La ordenanza cantonal distingue este recinto de la plaza gastronómica de Buijo Histórico.",
+        "walk": "Desde el nuevo malecón entra por el paseo peatonal, recorre los locales y busca una mesa en la terraza.",
+        "photo": "Desde uno de los extremos de la terraza, alinea la pérgola con el río.",
+        "question": "¿Es la plaza gastronómica de Buijo Histórico?",
+        "answer": "La terraza queda en la cabecera cantonal, junto al Babahoyo. Buijo Histórico está en otro sector de Samborondón."
+      },
+      "zh": {
+        "history": "这处餐饮空间于 2020 年开放，集合了巴瓦奥约河畔的本地商家。市政条例将这里与布伊霍历史街区的美食广场分开列出。",
+        "walk": "从新建滨河步道走进美食区，沿摊位看看菜单，再到露台找座位。",
+        "photo": "在露台一端把棚架和河景对齐取景。",
+        "question": "这里是布伊霍历史街区的美食广场吗？",
+        "answer": "这处露台位于桑博龙东镇中心、巴瓦奥约河畔。布伊霍历史街区在本市的另一区域。"
+      }
+    }
+  },
+  {
+    "slug": "monumento-jinete-montuvio-samborondon",
+    "names": {
+      "en": "Montuvio Horseman Monument",
+      "es": "Monumento al Jinete Montuvio",
+      "zh": "蒙图维奥骑手纪念像"
+    },
+    "address": "Vía a la parroquia La Victoria (Salitre), cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/capital-ecuestre/",
+    "related": [
+      "plaza-rodeo-montubio-samborondon",
+      "malecon-siglo-xxi-samborondon"
+    ],
+    "text": {
+      "en": {
+        "history": "The eight-metre equestrian sculpture honours local riders and their relationship with livestock and rural work. It stands by the road to La Victoria.",
+        "walk": "From the road, enter the public space around the monument. Walk along the garden edge for different angles, then return to your pickup point.",
+        "photo": "A low side angle shows the rearing horse, saddle and the rider’s hat.",
+        "question": "What does the monument represent?",
+        "answer": "It shows a Montuvio rider and horse, a reference to Samborondón’s rural equestrian culture."
+      },
+      "es": {
+        "history": "La escultura ecuestre de ocho metros rinde homenaje a los jinetes de la región y su relación con la ganadería y el trabajo rural. Se ubica al pie de la vía a La Victoria.",
+        "walk": "Desde la vía entra al espacio público alrededor del monumento. Recorre el borde ajardinado para cambiar de ángulo y vuelve al punto de recogida.",
+        "photo": "Un ángulo lateral bajo permite ver el caballo encabritado, la montura y al jinete con sombrero.",
+        "question": "¿Qué representa el monumento?",
+        "answer": "Representa al jinete montuvio y su caballo, una referencia a la cultura rural ecuestre de Samborondón."
+      },
+      "zh": {
+        "history": "这座八米高的骑马雕塑坐落在通往拉维多利亚的公路旁，纪念当地骑手，以及马匹在畜牧和乡村劳作中的角色。",
+        "walk": "从公路进入纪念像周围的公共空间，沿花园边缘走几步换角度，再返回约车点。",
+        "photo": "从侧面稍低的位置拍摄，可以看清腾起前蹄的马、马鞍和骑手的帽子。",
+        "question": "纪念像表现的是什么？",
+        "answer": "它表现蒙图维奥骑手和马匹，是桑博龙东乡村马术文化的一处地标。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-rodeo-montubio-samborondon",
+    "names": {
+      "en": "Samborondón Montubio Rodeo Arena",
+      "es": "Plaza de Rodeo Montubio de Samborondón",
+      "zh": "桑博龙东蒙图维奥马术竞技场"
+    },
+    "address": "Plaza de Rodeo Montubio, cabecera cantonal de Samborondón",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.eluniverso.com/vida-estilo/2016/09/04/nota/5779746/nueva-plaza-rodeo-montubio-samborondon/",
+    "related": [
+      "monumento-jinete-montuvio-samborondon",
+      "parque-calixto-romero"
+    ],
+    "text": {
+      "en": {
+        "history": "The Guayas provincial government delivered this rodeo arena in 2016. Its opening brought riders from coastal ranches together and included a parade that started at the Horse Monument.",
+        "walk": "On an event day, enter through the public access, find a place in the stands and leave by the organiser’s marked exit.",
+        "photo": "From the stands, frame both the arena and the spectators’ area to show the venue’s layout.",
+        "question": "Are there shows every day?",
+        "answer": "Rodeos are scheduled events. Check the organiser’s calendar and admission conditions for your chosen date."
+      },
+      "es": {
+        "history": "La Prefectura del Guayas entregó esta plaza de rodeo en 2016. La inauguración reunió a representantes de haciendas de la costa y una cabalgata que salió del Monumento al Caballo.",
+        "walk": "En día de evento, entra por el acceso de público, busca plaza en las gradas y sal por el área indicada por la organización.",
+        "photo": "Desde las gradas, encuadra el ruedo y el espacio del público para mostrar cómo se organiza la plaza.",
+        "question": "¿Hay funciones todos los días?",
+        "answer": "El rodeo funciona por eventos. Consulta la agenda y las condiciones de ingreso del organizador para la fecha elegida."
+      },
+      "zh": {
+        "history": "瓜亚斯省政府于 2016 年交付这座马术竞技场。开幕时沿海牧场的骑手前来参赛，骑马游行从马匹纪念像出发。",
+        "walk": "活动日从观众入口进场，到看台找位置，结束后按主办方指示离场。",
+        "photo": "从看台将沙地竞技区和观众席一起拍入画面，能交代场地的布局。",
+        "question": "这里每天都有表演吗？",
+        "answer": "马术竞技按活动日程举行。出发前可查主办方公布的日期和入场办法。"
+      }
+    }
+  },
+  {
+    "slug": "plaza-civica-carlos-lopez-jimenez",
+    "names": {
+      "en": "Carlos López Jiménez Civic Square",
+      "es": "Plaza Cívica Carlos López Jiménez",
+      "zh": "卡洛斯·洛佩斯·希门尼斯市民广场"
+    },
+    "address": "27QH+Q5R, junto al malecón de la cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/samborondon-recibio-mas-de-15-000-visitantes-durante-el-feriado-por-carnaval/",
+    "related": [
+      "monumento-leyenda-de-barro",
+      "malecon-siglo-xxi-samborondon"
+    ],
+    "text": {
+      "en": {
+        "history": "This open civic square in the cantonal capital hosts ceremonies and festivals. It was a main venue for concerts and competitions during the 2023 Carnival.",
+        "walk": "From the square entrance, walk across the open space towards the riverwalk. On event days, stick to the marked routes.",
+        "photo": "Use the edge of the square to frame the open space and the area where the stage is set up.",
+        "question": "How should I plan a Carnival visit?",
+        "answer": "Check the municipal schedule and the designated pedestrian entrance. If you only want the riverwalk, choose a different time if an event is taking place."
+      },
+      "es": {
+        "history": "La plaza de la cabecera cantonal es un recinto abierto para actos cívicos y festivales. Durante el Carnaval de 2023 fue uno de los escenarios principales de conciertos y concursos.",
+        "walk": "Desde el acceso de la plaza recorre la explanada y continúa al malecón. En días de evento utiliza los pasos delimitados.",
+        "photo": "Desde el borde de la explanada, encuadra su amplitud y las zonas donde se instala el escenario.",
+        "question": "¿Cómo planifico la visita durante Carnaval?",
+        "answer": "Consulta la agenda municipal y el acceso habilitado. Si solo quieres cruzar hacia el malecón, elige otro momento si hay evento."
+      },
+      "zh": {
+        "history": "这座镇中心露天广场用于市政仪式和节庆。2023 年狂欢节期间，这里是音乐会与比赛的主要场地之一。",
+        "walk": "从广场入口穿过开阔地，继续走到滨河步道。举办活动时沿现场划定的人行路线走。",
+        "photo": "站在广场边缘，把开阔地与平日搭建活动舞台的一侧拍入画面。",
+        "question": "狂欢节期间怎么安排？",
+        "answer": "先看市政府公布的活动与开放入口。只想去河边散步的话，可错开活动时段。"
+      }
+    }
+  },
+  {
+    "slug": "monumento-leyenda-de-barro",
+    "names": {
+      "en": "Leyenda de Barro Pottery Monument",
+      "es": "Monumento Leyenda de Barro",
+      "zh": "陶土传说纪念像"
+    },
+    "address": "Junto a la Plaza Cívica Carlos López Jiménez, cabecera cantonal",
+    "city": "Samborondón",
+    "manager": "sambo",
+    "source": "https://www.samborondon.gob.ec/nuevo-monumento-a-la-alfareria/",
+    "related": [
+      "plaza-civica-carlos-lopez-jimenez",
+      "malecon-siglo-xxi-samborondon"
+    ],
+    "text": {
+      "en": {
+        "history": "The municipality opened this tribute to Samborondón’s potters beside the civic square in 2023, with support from ESPOL and its students.",
+        "walk": "Find the faceted red sculpture by the square. Look at it up close, then step back in the pedestrian area for a view of the whole work.",
+        "photo": "Use an oblique angle to capture the sculpture’s faces and a little of the space around it.",
+        "question": "Is it a ceramics museum?",
+        "answer": "It is an outdoor monument to local potters, visible from the area around the civic square."
+      },
+      "es": {
+        "history": "El municipio inauguró junto a la plaza cívica este homenaje a los alfareros de Samborondón en 2023, con apoyo de ESPOL y sus estudiantes.",
+        "walk": "Desde la plaza busca la escultura roja facetada. Obsérvala cerca y después retrocede por el espacio peatonal para ver el conjunto.",
+        "photo": "Busca un ángulo oblicuo que capture las caras de la escultura con algo de espacio alrededor.",
+        "question": "¿Es un museo de cerámica?",
+        "answer": "Es un monumento al aire libre dedicado a los alfareros locales. Se ve desde el entorno de la plaza cívica."
+      },
+      "zh": {
+        "history": "桑博龙东市政府在厄瓜多尔海岸高等理工学院及学生的协助下，于 2023 年在市民广场旁揭幕这座纪念像，致敬本地陶工。",
+        "walk": "从广场找红色的多面雕塑。先走近看细部，再退到人行空间看全貌。",
+        "photo": "选一个斜角拍多个红色切面，画面里适当留出周围空间。",
+        "question": "这里是陶器博物馆吗？",
+        "answer": "这是致敬当地陶工的户外纪念像，从市民广场一带即可看到。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-alfredo-palacios",
+    "names": {
+      "en": "Malecón Alfredo Palacios",
+      "es": "Malecón Alfredo Palacios",
+      "zh": "阿尔弗雷多·帕拉西奥斯滨河长廊"
+    },
+    "address": "Calle Malecón entre Quito y Esmeraldas, detrás de Gran Akí",
+    "city": "Durán",
+    "manager": "duran",
+    "source": "https://duran.gob.ec/wp-content/uploads/transparencia/rendicion-cuentas/2016/RC-Informe-Octubre-2016.pdf#page=38",
+    "related": [
+      "malecon-roberto-gilbert",
+      "isla-santay"
+    ],
+    "text": {
+      "en": {
+        "history": "Durán’s central promenade looks across the Guayas to Guayaquil. Its waterfront landmarks include a lighthouse and a boat-shaped viewpoint.",
+        "walk": "Set off from the Quito end of Calle Malecón, look at the lighthouse from the promenade and pause along the river rail.",
+        "photo": "Use the railing to lead the eye toward the far-bank skyline. The photo shows the promenade in 2010.",
+        "question": "Where should I ask the driver to stop?",
+        "answer": "Say Alfredo Palacios, at Quito and Malecón behind Gran Akí in central Durán."
+      },
+      "es": {
+        "history": "El paseo central de Durán mira hacia Guayaquil por encima del río Guayas. Entre sus hitos están el faro y un mirador con forma de barco.",
+        "walk": "Comienza en el cruce de Quito y Malecón, observa el faro desde el paseo y termina junto a la baranda del río.",
+        "photo": "Usa la baranda para llevar la mirada al perfil urbano de la otra orilla. La foto muestra el paseo en 2010.",
+        "question": "¿Dónde le pido al conductor que me deje?",
+        "answer": "Indica el malecón Alfredo Palacios, en Quito y Malecón, detrás del Gran Akí del centro de Durán."
+      },
+      "zh": {
+        "history": "杜兰市中心的这段长廊隔着瓜亚斯河与瓜亚基尔相望。岸边可以看到灯塔和船形观景台。",
+        "walk": "从基多街与滨河街交叉口出发，在步道上看灯塔外观，最后走到河边护栏。",
+        "photo": "用护栏线条把视线引向对岸天际线。配图摄于 2010 年。",
+        "question": "应请司机在哪里停车？",
+        "answer": "告诉司机去杜兰市中心 Gran Akí 超市后方的阿尔弗雷多·帕拉西奥斯长廊，在基多街与滨河街交叉口下车。"
+      }
+    }
+  },
+  {
+    "slug": "mercado-las-manuelas",
+    "names": {
+      "en": "Las Manuelas Municipal Market",
+      "es": "Mercado Municipal Las Manuelas",
+      "zh": "拉斯马努埃拉斯市政市场"
+    },
+    "address": "Calles Yaguachi y Cuenca",
+    "city": "Durán",
+    "manager": "duran",
+    "source": "https://duran.gob.ec/rendicioncuentas2024/recursos/Informe_RC_2024_V4.pdf#page=65",
+    "related": [
+      "malecon-alfredo-palacios",
+      "malecon-roberto-gilbert"
+    ],
+    "text": {
+      "en": {
+        "history": "This central Durán market received stallholders from the old César Yánez market in 2018. The city still lists Las Manuelas among its municipal markets.",
+        "walk": "Start at Yaguachi and Cuenca, use the main customer entrance and look through the retail aisles.",
+        "photo": "Take an exterior photograph from the pavement. Ask before photographing stallholders.",
+        "question": "Is this the old César Yánez market building?",
+        "answer": "The Las Manuelas building is at Yaguachi and Cuenca. Former César Yánez traders moved here in 2018."
+      },
+      "es": {
+        "history": "Este mercado del centro de Durán recibió comerciantes del antiguo mercado César Yánez en 2018. El Municipio lo incluye en su red de mercados municipales.",
+        "walk": "Empieza en Yaguachi y Cuenca, entra por el acceso principal y recorre los pasillos de venta.",
+        "photo": "Fotografía la fachada desde la acera. Pide permiso antes de fotografiar a un comerciante.",
+        "question": "¿Es el antiguo edificio del mercado César Yánez?",
+        "answer": "El edificio de Las Manuelas queda en Yaguachi y Cuenca. Los comerciantes del César Yánez se mudaron aquí en 2018."
+      },
+      "zh": {
+        "history": "这座杜兰市中心市场在 2018 年接收了原塞萨尔·亚内斯市场的商户。杜兰市把它列入市政市场名录。",
+        "walk": "从亚瓜奇街和昆卡街交叉口走到正门，再沿面向顾客的摊道参观。",
+        "photo": "在人行道拍市场立面，对摊主取景前先征得同意。",
+        "question": "这里是原塞萨尔·亚内斯市场的老楼吗？",
+        "answer": "拉斯马努埃拉斯市场位于亚瓜奇街和昆卡街，原市场的商户在 2018 年搬到这里。"
+      }
+    }
+  },
+  {
+    "slug": "aerovia-estacion-duran",
+    "names": {
+      "en": "Durán Aerovía Station",
+      "es": "Estación Durán de la Aerovía",
+      "zh": "杜兰空中缆车站"
+    },
+    "address": "Malecón Roberto Gilbert, ciudadela Abel Gilbert III",
+    "city": "Durán",
+    "manager": "atm",
+    "source": "https://beta.aeroviagye.com/lista-estaciones/",
+    "related": [
+      "malecon-roberto-gilbert",
+      "aerovia"
+    ],
+    "text": {
+      "en": {
+        "history": "Station E05 is the eastern terminal of the Aerovía cable car. It stands on the riverfront at Abel Gilbert III and connects across the Guayas to Cuatro Mosqueteros.",
+        "walk": "From the promenade enter the station hall, check the fare and follow the platform signs if travelling across the river.",
+        "photo": "From the approach, photograph the station entrance with the cable alignment above it.",
+        "question": "Which Guayaquil station comes next?",
+        "answer": "Cuatro Mosqueteros is the next passenger stop across the river, near Calle Loja and the Guayaquil waterfront."
+      },
+      "es": {
+        "history": "La estación E05 es la terminal oriental de la Aerovía. Está en la ribera de Abel Gilbert III y enlaza por el aire con Cuatro Mosqueteros al otro lado del Guayas.",
+        "walk": "Desde el paseo, entra al vestíbulo, consulta la tarifa y sigue las indicaciones del andén si vas a cruzar.",
+        "photo": "En el acceso exterior, encuadra la entrada y el cable sobre la estación.",
+        "question": "¿Cuál es la siguiente estación en Guayaquil?",
+        "answer": "Cuatro Mosqueteros es la siguiente parada de pasajeros, cerca de la calle Loja y del malecón de Guayaquil."
+      },
+      "zh": {
+        "history": "E05 是空中缆车的东岸终点，位于阿韦尔·希尔韦特三区河畔，横跨瓜亚斯河连接四火枪手站。",
+        "walk": "从长廊走进站厅，查看票价，过河时按站内标识前往乘车站台。",
+        "photo": "从站外引道把入口与头顶的缆索一同拍进去。",
+        "question": "过河后瓜亚基尔的下一站是哪里？",
+        "answer": "四火枪手站是下一座客运站，靠近洛哈街和瓜亚基尔滨河长廊。"
+      }
+    }
+  },
+  {
+    "slug": "catedral-san-jacinto-yaguachi",
+    "names": {
+      "en": "San Jacinto Cathedral of Yaguachi",
+      "es": "Catedral de San Jacinto de Yaguachi",
+      "zh": "亚瓜奇圣哈辛托主教座堂"
+    },
+    "address": "Calle Bolívar, junto al parque central",
+    "city": "Yaguachi",
+    "manager": "yaguachi-diocese",
+    "source": "https://guayas.gob.ec/wp-content/uploads/dmdocuments/infraestructura/BM/2025/Obras/EC-PREFGUAYAS-480063-CW-RFB-Obra%20puente%20Cone-Chobo/EXPEDIENTE-TECNICO/11.%20SOCIALIZACION/5%20INFORME%20DIAGNOSTICO%20SOCIOECONOMICO.pdf#page=24",
+    "related": [
+      "parque-central-yaguachi",
+      "estacion-ferroviaria-yaguachi"
+    ],
+    "text": {
+      "en": {
+        "history": "This church faces the central park in San Jacinto de Yaguachi. Benedict XVI elevated the former minor basilica to cathedral status in 2009.",
+        "walk": "Start on the park side and cross toward the main façade on Bolívar. Step inside during public access and give worshippers room at the entrance.",
+        "photo": "From the plaza side, frame the entrance and upper façade together.",
+        "question": "Can I combine the cathedral and railway station in one walk?",
+        "answer": "Yes. Start at the cathedral by the central park and then set a separate map destination for the station on Mariscal Sucre."
+      },
+      "es": {
+        "history": "El templo se alza frente al parque central de San Jacinto de Yaguachi. Benedicto XVI elevó la antigua basílica menor a la categoría de catedral en 2009.",
+        "walk": "Empieza del lado del parque y cruza hacia la fachada principal en Bolívar. Entra durante el acceso público y deja espacio a los fieles en la puerta.",
+        "photo": "Desde el lado de la plaza encuadra juntos el acceso y la parte superior de la fachada.",
+        "question": "¿Puedo unir la catedral y la estación en un paseo?",
+        "answer": "Sí. Empieza en la catedral frente al parque central y marca por separado la estación de Mariscal Sucre."
+      },
+      "zh": {
+        "history": "教堂正对亚瓜奇市镇中央公园。2009 年，教宗本笃十六世将原小圣殿升为主教座堂。",
+        "walk": "从公园这一侧出发，过街去玻利瓦尔街看正立面。公众开放时可以入内，门口请给礼拜者留出通道。",
+        "photo": "站在广场一侧，把正门和上部立面同时收入画面。",
+        "question": "能把主教座堂和铁路车站排进同一条步行路线吗？",
+        "answer": "可以。先到中央公园对面的座堂，再单独定位马里斯卡尔·苏克雷街上的车站。"
+      }
+    }
+  },
+  {
+    "slug": "parque-central-yaguachi",
+    "names": {
+      "en": "Yaguachi Central Park",
+      "es": "Parque Central de Yaguachi",
+      "zh": "亚瓜奇中央公园"
+    },
+    "address": "Parque Central, frente a la Catedral de San Jacinto, calle Bolívar",
+    "city": "Yaguachi",
+    "manager": "yaguachi",
+    "source": "https://guayas.gob.ec/wp-content/uploads/dmdocuments/infraestructura/BM/2025/Obras/EC-PREFGUAYAS-480063-CW-RFB-Obra%20puente%20Cone-Chobo/EXPEDIENTE-TECNICO/11.%20SOCIALIZACION/5%20INFORME%20DIAGNOSTICO%20SOCIOECONOMICO.pdf#page=24",
+    "related": [
+      "catedral-san-jacinto-yaguachi",
+      "estacion-ferroviaria-yaguachi"
+    ],
+    "text": {
+      "en": {
+        "history": "This civic park faces the Cathedral of San Jacinto, making it a meeting point for a walk through the town centre. Provincial planning records list it as its own attraction.",
+        "walk": "Enter from Bolívar, walk through the park and return to the cathedral-facing edge before crossing the street.",
+        "photo": "Frame the public park in the foreground and the cathedral beyond it from a safe spot inside the square.",
+        "question": "Where can a taxi drop us for the park?",
+        "answer": "Use the cathedral-facing side of the central park on Bolívar."
+      },
+      "es": {
+        "history": "El parque cívico queda frente a la Catedral de San Jacinto y es un punto de encuentro para recorrer el centro. El diagnóstico territorial provincial lo recoge como atractivo propio.",
+        "walk": "Entra por Bolívar, recorre el interior y vuelve al borde frente a la catedral antes de cruzar.",
+        "photo": "Desde un punto seguro dentro del parque, enmarca el espacio público en primer plano y la catedral al fondo.",
+        "question": "¿Dónde puede dejarnos el taxi?",
+        "answer": "Usa el lado del parque que da a la catedral, en la calle Bolívar."
+      },
+      "zh": {
+        "history": "这座市民公园正对圣哈辛托主教座堂，是步行游览镇中心的集合点。省级规划资料将它单独列为一处景点。",
+        "walk": "从玻利瓦尔街进入，在园内转一圈，再回到面对座堂的一侧过街。",
+        "photo": "站在园内安全位置，用公园作前景，把对面的座堂带入画面。",
+        "question": "搭出租车在哪里下车方便？",
+        "answer": "可在玻利瓦尔街靠中央公园、面向主教座堂的一侧下车。"
+      }
+    }
+  },
+  {
+    "slug": "estacion-ferroviaria-yaguachi",
+    "names": {
+      "en": "Yaguachi Railway Station",
+      "es": "Estación Ferroviaria de Yaguachi",
+      "zh": "亚瓜奇铁路车站"
+    },
+    "address": "Calle Mariscal Sucre",
+    "city": "Yaguachi",
+    "manager": "yaguachi",
+    "source": "https://guayas.gob.ec/wp-content/uploads/dmdocuments/infraestructura/BM/2025/Obras/EC-PREFGUAYAS-480063-CW-RFB-Obra%20puente%20Cone-Chobo/EXPEDIENTE-TECNICO/11.%20SOCIALIZACION/5%20INFORME%20DIAGNOSTICO%20SOCIOECONOMICO.pdf#page=24",
+    "related": [
+      "catedral-san-jacinto-yaguachi",
+      "parque-central-yaguachi"
+    ],
+    "text": {
+      "en": {
+        "history": "The station preserves a stop on Ecuador’s Southern Railway network. Historic photographs of Yaguachi railway activity survive in the National Institute of Cultural Heritage archive.",
+        "walk": "Approach from Calle Mariscal Sucre, observe the station from the street and use the pedestrian edge to look along the railway. Keep off the tracks.",
+        "photo": "From the public pavement, place the station building to one side and let the railway alignment run through the frame.",
+        "question": "Can I board a scheduled train here?",
+        "answer": "Plan this as an exterior heritage visit. For an actual ride, look for a dated service announcement before setting out."
+      },
+      "es": {
+        "history": "La estación recuerda una parada del Ferrocarril del Sur. El archivo del Instituto Nacional de Patrimonio Cultural conserva fotografías antiguas de la actividad ferroviaria de Yaguachi.",
+        "walk": "Llega por Mariscal Sucre, observa la estación desde la calle y utiliza el borde peatonal para mirar la línea férrea. Mantente fuera de los rieles.",
+        "photo": "Desde la acera pública, deja el edificio a un lado del encuadre y sigue la línea de la vía.",
+        "question": "¿Se puede tomar aquí un tren regular?",
+        "answer": "Organiza la parada como visita exterior de patrimonio. Para viajar en tren, busca un anuncio de servicio con fecha antes de salir."
+      },
+      "zh": {
+        "history": "这里是厄瓜多尔南方铁路留存的一处站点。国家文化遗产研究所的档案里仍收藏着亚瓜奇铁路早期的照片。",
+        "walk": "从马里斯卡尔·苏克雷街靠近，先站在街边看站房，再沿人行空间观察铁路线，脚下留在轨道之外。",
+        "photo": "从公共人行道取景，把站房放在画面一侧，用铁路线带出纵深。",
+        "question": "现在能在此搭定期火车吗？",
+        "answer": "可把车站安排为铁路遗产外观参观。专程想搭火车时，先找到带日期的班次公告。"
+      }
+    }
+  },
+  {
+    "slug": "malecon-acuatico-yaguachi",
+    "names": {
+      "en": "Yaguachi Water Park Promenade",
+      "es": "Malecón Acuático de Yaguachi",
+      "zh": "亚瓜奇滨河水上公园"
+    },
+    "address": "W833+M5C, calle Malecón, entrada por la vía Guayaquil–Yaguachi",
+    "city": "Yaguachi",
+    "manager": "yaguachi",
+    "source": "https://ec.viajandox.com/yaguachi/malecon-acuatico-yaguachi-A3283",
+    "related": [
+      "parque-central-yaguachi",
+      "estacion-ferroviaria-yaguachi"
+    ],
+    "text": {
+      "en": {
+        "history": "This municipal recreation stop is by the road into Yaguachi. The water play facilities are intended mainly for young children, with a separate indoor-town outing available at the railway station or cathedral.",
+        "walk": "Start at the Calle Malecón entrance, walk around the play area without crossing the wet deck in outdoor shoes, and return by the gate.",
+        "photo": "Photograph the water structures from the dry edge. Give children and families space.",
+        "question": "What should I use as the map destination?",
+        "answer": "Use Malecón Acuático on Calle Malecón at the entrance to Yaguachi, marked W833+M5C."
+      },
+      "es": {
+        "history": "Este espacio municipal de recreación queda junto al ingreso a Yaguachi. Los juegos de agua están pensados principalmente para niños pequeños. En el centro puedes añadir una parada en la estación o la catedral.",
+        "walk": "Comienza en el acceso de la calle Malecón, bordea los juegos sin entrar a la zona mojada con calzado de calle y regresa a la puerta.",
+        "photo": "Fotografía los juegos desde la parte seca y deja espacio a los niños y a sus familias.",
+        "question": "¿Qué destino marco en el mapa?",
+        "answer": "Usa Malecón Acuático, calle Malecón, en la entrada de Yaguachi, con el código W833+M5C."
+      },
+      "zh": {
+        "history": "这座市政休闲场地在进亚瓜奇镇的公路旁，水上设施主要面向年幼儿童。玩水之后可以进镇看车站或座堂。",
+        "walk": "从滨河街入口开始，沿干燥一侧经过戏水区，穿街鞋时避开湿滑池边，最后回到入口。",
+        "photo": "在戏水区干燥的边缘拍设施，给孩子和同行家长留出空间。",
+        "question": "地图上该搜哪里？",
+        "answer": "搜索亚瓜奇入城处滨河街的 Malecón Acuático，位置代码为 W833+M5C。"
+      }
+    }
   }
 ]
