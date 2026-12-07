@@ -20,6 +20,7 @@ const chineseCities: Partial<Record<string, string>> = {
   Guayaquil: "瓜亚基尔",
   "Samborondón": "桑博龙东",
   "Durán": "杜兰",
+  Yaguachi: "亚瓜奇",
 };
 
 export const nearbyCityLabel = (locale: Locale, city: string) =>
@@ -55,6 +56,8 @@ const authorities: Record<string, { name: string; url: string }> = {
   emelec: { name: "Club Sport Emelec", url: "https://emelec.com.ec/" },
   fedeguayas: { name: "Federación Deportiva del Guayas", url: "https://fedeguayas.com.ec/" },
   atm: { name: "Agencia de Tránsito y Movilidad (ATM)", url: "https://atm.gob.ec/movilidad/aerovia/" },
+  yaguachi: { name: "Municipio de San Jacinto de Yaguachi", url: "https://municipiodeyaguachi.gob.ec/municipio/" },
+  "yaguachi-diocese": { name: "Diócesis de San Jacinto", url: "https://diocesisdesanjacinto.org/" },
   duran: { name: "Municipio de Durán", url: "https://duran.gob.ec/" },
   gobguayas: { name: "Gobernación del Guayas", url: "https://www.gobernacionguayas.gob.ec/" },
   cultura: { name: "Casa de la Cultura Ecuatoriana, Núcleo del Guayas", url: "https://casadelacultura.gob.ec/" },

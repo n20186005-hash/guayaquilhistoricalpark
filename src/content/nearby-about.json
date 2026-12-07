@@ -1,0 +1,203 @@
+{
+  "groups": [
+    {
+      "slugs": [
+        "parque-lineal-jardines-del-salado",
+        "parque-renacer",
+        "parque-brisas-del-rio",
+        "parque-los-esteros-mz-445",
+        "parque-las-jirafas",
+        "parque-carlos-julio-arosemena",
+        "parque-guamote",
+        "parque-esperanza-renovada",
+        "parque-amistad-suburbio",
+        "parque-25-de-enero",
+        "parque-los-esteros-447",
+        "parque-juan-montalvo-1571"
+      ],
+      "roles": {
+        "en": "For park maintenance and visitor information, contact",
+        "es": "Para información de visita y mantenimiento, consulta a",
+        "zh": "这处公共空间的维护与到访信息可向以下机构查询："
+      }
+    },
+    {
+      "slugs": [
+        "parque-el-prado",
+        "parque-stella-maris"
+      ],
+      "roles": {
+        "en": "The municipal parks authority responsible for this site is",
+        "es": "La entidad municipal responsable de este parque es",
+        "zh": "这座公园由以下公园机构负责："
+      }
+    },
+    {
+      "slugs": [
+        "malecon-tarifa",
+        "puente-peatonal-tarifa-boca-de-cana",
+        "malecon-siglo-xxi-samborondon",
+        "parque-de-la-madre-samborondon",
+        "playa-el-encanto-samborondon",
+        "terraza-gastronomica-samborondon",
+        "monumento-jinete-montuvio-samborondon",
+        "plaza-rodeo-montubio-samborondon",
+        "plaza-civica-carlos-lopez-jimenez",
+        "monumento-leyenda-de-barro",
+        "malecon-alfredo-palacios",
+        "mercado-las-manuelas",
+        "parque-central-yaguachi",
+        "malecon-acuatico-yaguachi"
+      ],
+      "roles": {
+        "en": "This public space is managed by",
+        "es": "La gestión de este espacio público corresponde a",
+        "zh": "这处公共空间由以下机构负责管理："
+      }
+    },
+    {
+      "slugs": [
+        "aerovia-estacion-duran"
+      ],
+      "roles": {
+        "en": "For station access and service information, contact",
+        "es": "Para el acceso y la información del servicio, consulta a",
+        "zh": "车站出入口与运营信息由以下机构提供："
+      }
+    },
+    {
+      "slugs": [
+        "catedral-san-jacinto-yaguachi"
+      ],
+      "roles": {
+        "en": "The cathedral is part of the jurisdiction of",
+        "es": "La catedral pertenece a la jurisdicción de",
+        "zh": "这座主教座堂隶属于："
+      }
+    },
+    {
+      "slugs": [
+        "estacion-ferroviaria-yaguachi"
+      ],
+      "roles": {
+        "en": "For visitor information about this historic station, contact",
+        "es": "Para información de visita de esta estación histórica, consulta a",
+        "zh": "这座历史车站的到访信息可向以下机构查询："
+      }
+    }
+  ],
+  "faq": {
+    "malecon-tarifa": {
+      "en": {
+        "question": "Can I cross to Boca de Caña on the same visit?",
+        "answer": "Yes. Walk to the Tarifa end of the pedestrian bridge along the riverfront. The crossing is for pedestrians and cyclists."
+      },
+      "es": {
+        "question": "¿Puedo cruzar a Boca de Caña en la misma visita?",
+        "answer": "Sí. Sigue la ribera hasta el acceso de Tarifa al puente. El cruce es para peatones y ciclistas."
+      },
+      "zh": {
+        "question": "同一次游览可以走到博卡德卡尼亚吗？",
+        "answer": "可以。沿河走到人行桥的塔里法一侧入口，步行或骑自行车过桥。"
+      }
+    },
+    "malecon-alfredo-palacios": {
+      "en": {
+        "question": "Which riverwalk should I choose if I arrive by cable car?",
+        "answer": "Roberto Gilbert starts by the cable-car terminal. For Alfredo Palacios, continue separately to Calle Malecón and Quito, behind Gran Akí."
+      },
+      "es": {
+        "question": "¿Qué malecón queda junto a la estación de la Aerovía?",
+        "answer": "Roberto Gilbert comienza junto a la terminal. Para Alfredo Palacios, continúa por separado hasta Malecón y Quito, detrás del Gran Akí."
+      },
+      "zh": {
+        "question": "乘缆车到杜兰，出站就能到这条步道吗？",
+        "answer": "杜兰缆车终点站旁是罗伯托·希尔韦特长廊。去阿尔弗雷多·帕拉西奥斯长廊，要另行前往 Gran Akí 后方的滨河街与基多街交叉口。"
+      }
+    },
+    "parque-lineal-jardines-del-salado": {
+      "en": {
+        "question": "Where should I walk if others in my group are cycling?",
+        "answer": "Stay on the pedestrian path beside the cycle lane. The playground gives both groups a place to meet after circling the pitch."
+      },
+      "es": {
+        "question": "¿Por dónde camino si parte de mi grupo va en bicicleta?",
+        "answer": "Sigue el sendero peatonal paralelo a la ciclovía. Los juegos infantiles sirven de punto de encuentro tras rodear la cancha."
+      },
+      "zh": {
+        "question": "同行的人骑车，我走哪条路？",
+        "answer": "沿自行车道旁的人行步道走。绕过球场后，可以在儿童游乐区会合。"
+      }
+    },
+    "puente-peatonal-tarifa-boca-de-cana": {
+      "en": {
+        "question": "Can I ask a taxi to take me across the bridge?",
+        "answer": "Ask the driver to drop you at the Tarifa riverwalk. Use the bridge on foot or by bicycle to reach the Boca de Caña bank."
+      },
+      "es": {
+        "question": "¿Puedo pedir al taxi que cruce el puente?",
+        "answer": "Pide que te deje en el malecón de Tarifa. Cruza a pie o en bicicleta hasta la orilla de Boca de Caña."
+      },
+      "zh": {
+        "question": "出租车能过桥吗？",
+        "answer": "请在塔里法河岸步道下车，从这里步行或骑自行车过桥，到达博卡德卡尼亚一侧。"
+      }
+    },
+    "malecon-siglo-xxi-samborondon": {
+      "en": {
+        "question": "Can I combine the promenade with the old town hall?",
+        "answer": "Start by Calle Calixto Romero and visit the historic square and museum while the museum is open. Then continue to the walkway by the river."
+      },
+      "es": {
+        "question": "¿Puedo combinar el paseo con el antiguo palacio municipal?",
+        "answer": "Empieza por Calixto Romero y visita la plaza y el museo durante el horario del museo. Después sigue hasta el paseo junto al río."
+      },
+      "zh": {
+        "question": "可以把滨河步道与旧市政厅排在同一次游览吗？",
+        "answer": "从罗梅罗街一带出发，在博物馆开放时先逛历史广场和旧市政厅，再步行前往河岸。"
+      }
+    },
+    "mercado-las-manuelas": {
+      "en": {
+        "question": "Which entrance should I use if I only want to browse the market?",
+        "answer": "Start on the Yaguachi Street side at Cuenca and enter through the public market entrance. Follow the retail aisles inside."
+      },
+      "es": {
+        "question": "¿Por dónde entro si solo quiero recorrer el mercado?",
+        "answer": "Empieza por la calle Yaguachi, a la altura de Cuenca, y entra por el acceso público. Sigue los pasillos de venta al por menor."
+      },
+      "zh": {
+        "question": "只想逛市场，从哪里进去？",
+        "answer": "从亚瓜奇街与昆卡街交叉口一侧走到市场的公众入口，进入后沿零售通道逛。"
+      }
+    },
+    "aerovia-estacion-duran": {
+      "en": {
+        "question": "Is this station the same as the railway station?",
+        "answer": "Use the Aerovía terminal in Abel Gilbert III for the cable car. The historic railway station in central Durán is a separate stop."
+      },
+      "es": {
+        "question": "¿Es la misma estación que la del tren?",
+        "answer": "Para el teleférico, usa la terminal de la Aerovía en Abel Gilbert III. La estación ferroviaria histórica del centro de Durán es otra parada."
+      },
+      "zh": {
+        "question": "这里和杜兰火车站是同一个地方吗？",
+        "answer": "空中缆车在 Abel Gilbert III 的终点站上下车。杜兰市中心的历史铁路车站是另外一站。"
+      }
+    },
+    "estacion-ferroviaria-yaguachi": {
+      "en": {
+        "question": "Can I visit the station as part of a walk through central Yaguachi?",
+        "answer": "Plan an exterior stop at the station. Continue to the central park and cathedral on foot, and treat any railway service as a separate trip."
+      },
+      "es": {
+        "question": "¿Puedo incluir la estación en un paseo por el centro de Yaguachi?",
+        "answer": "Planea una parada exterior en la estación. Continúa a pie hacia el parque central y la catedral, y organiza cualquier viaje en tren por separado."
+      },
+      "zh": {
+        "question": "能把车站排进亚瓜奇镇中心的步行路线吗？",
+        "answer": "可以先从街上看车站外观，再步行前往中央公园和主教座堂。乘火车需要另行安排。"
+      }
+    }
+  }
+}

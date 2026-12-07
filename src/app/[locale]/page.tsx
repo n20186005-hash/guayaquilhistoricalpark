@@ -532,6 +532,7 @@ const nearbyHomeSlugs = ["teatro-sanchez-aguilar", "puerto-santa-ana", "las-pena
 const newNearbyHomeSlugs = [
   "parque-bicentenario-samborondon", "santuario-schoenstatt-ciudad-celeste", "biblioteca-de-las-artes",
   "centro-cultural-mz14", "palacio-de-cristal", "malecon-roberto-gilbert",
+  "parque-lineal-jardines-del-salado", "malecon-tarifa", "malecon-siglo-xxi-samborondon", "malecon-alfredo-palacios",
 ];
 const newNearbyHeading = { en: "New visitor guides", es: "Nuevas guías de visita", zh: "新增景点攻略" };
 

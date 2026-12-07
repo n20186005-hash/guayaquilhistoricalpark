@@ -366,5 +366,129 @@
   "palacio-de-cristal": {
     "src": "/nearby/palacio-de-cristal.webp",
     "source": "https://ec.viajandox.com/guayaquil/palacio-de-cristal-A129"
+  },
+  "parque-lineal-jardines-del-salado": {
+    "src": "/nearby/parque-lineal-jardines-del-salado.webp",
+    "source": "https://guayaquil.gob.ec/alcaldesa-s-tatiana-coronel-entrega-moderno-parque-lineal-jardines-salado/"
+  },
+  "parque-renacer": {
+    "src": "/nearby/parque-renacer.webp",
+    "source": "https://guayaquil.gob.ec/parque-renacer-renovado-43-espacios-recreativos-recuperados/"
+  },
+  "parque-brisas-del-rio": {
+    "src": "/nearby/parque-brisas-del-rio.webp",
+    "source": "https://guayaquil.gob.ec/brisas-rio-estrena-parque-moderno-parte-plan-recuperacion-espacios-publicos/"
+  },
+  "parque-los-esteros-mz-445": {
+    "src": "/nearby/parque-los-esteros-mz-445.webp",
+    "source": "https://guayaquil.gob.ec/esteros-estrena-parque-moderno-renovado-disfrute-moradores/"
+  },
+  "parque-las-jirafas": {
+    "src": "/nearby/parque-las-jirafas.webp",
+    "source": "https://guayaquil.gob.ec/parque-las-jirafas-mapasingue-oeste-espacios-renovados-recreacion/"
+  },
+  "parque-carlos-julio-arosemena": {
+    "src": "/nearby/parque-carlos-julio-arosemena.webp",
+    "source": "https://guayaquil.gob.ec/pascuales-parque-renovado-deporte-recreacion-familiar/"
+  },
+  "parque-el-prado": {
+    "src": "/nearby/parque-el-prado.webp",
+    "source": "https://guayaquil.gob.ec/alcaldesa-s-entrego-moderno-parque-prado-beneficio-moradores-prosperina/"
+  },
+  "parque-guamote": {
+    "src": "/nearby/parque-guamote.webp",
+    "source": "https://guayaquil.gob.ec/parque-guamote-pascuales-deporte-convivencia-comunitaria/"
+  },
+  "parque-stella-maris": {
+    "src": "/nearby/parque-stella-maris.webp",
+    "source": "https://guayaquil.gob.ec/parque-stella-maris-recupera-su-vida-comunitaria-y-deportiva-tras-una-renovacion-integral/"
+  },
+  "parque-esperanza-renovada": {
+    "src": "/nearby/parque-esperanza-renovada.webp",
+    "source": "https://guayaquil.gob.ec/municipio-guayaquil-atiende-pedido-comunidad-suburbio-entrega-parque-esperanza-renovada/"
+  },
+  "parque-amistad-suburbio": {
+    "src": "/nearby/parque-amistad-suburbio.webp",
+    "source": "https://guayaquil.gob.ec/parque-inaugurado-alcalde-suburbio-convierte-espacio-familiar-comunitario/"
+  },
+  "parque-25-de-enero": {
+    "src": "/nearby/parque-25-de-enero.webp",
+    "source": "https://guayaquil.gob.ec/guasmo-norte-estrena-moderno-parque-deportivo-historica-visita-carles-puyol/"
+  },
+  "parque-los-esteros-447": {
+    "src": "/nearby/parque-los-esteros-447.webp",
+    "source": "https://guayaquil.gob.ec/municipio-entrego-nuevo-parque-esteros-elevo-espacios-recuperados-ciudad/"
+  },
+  "parque-juan-montalvo-1571": {
+    "src": "/nearby/parque-juan-montalvo-1571.webp",
+    "source": "https://guayaquil.gob.ec/dos-modernos-parques-mejoran-calidad-vida-habitantes-sector-juan-montalvo/"
+  },
+  "malecon-tarifa": {
+    "src": "/nearby/malecon-tarifa.webp",
+    "source": "https://www.samborondon.gob.ec/galeria-samborondon/malecon-tarifa/"
+  },
+  "puente-peatonal-tarifa-boca-de-cana": {
+    "src": "/nearby/puente-peatonal-tarifa-boca-de-cana.webp",
+    "source": "https://www.eluniverso.com/noticias/2019/08/11/nota/7465743/puente-enlaza-tarifa-recintos-agricolas/"
+  },
+  "malecon-siglo-xxi-samborondon": {
+    "src": "/nearby/malecon-siglo-xxi-samborondon.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Maleconsamborondon.jpg"
+  },
+  "parque-de-la-madre-samborondon": {
+    "src": "/nearby/parque-de-la-madre-samborondon.webp",
+    "source": "https://www.samborondon.gob.ec/galeria-samborondon/parque-de-la-madre/"
+  },
+  "playa-el-encanto-samborondon": {
+    "src": "/nearby/playa-el-encanto-samborondon.webp",
+    "source": "https://www.eluniverso.com/guayaquil/samborondon/playa-de-agua-dulce-un-nuevo-atractivo-turistico-en-la-cabecera-cantonal-de-samborondon-nota/"
+  },
+  "terraza-gastronomica-samborondon": {
+    "src": "/nearby/terraza-gastronomica-samborondon.webp",
+    "source": "https://www.eluniverso.com/guayaquil/2020/09/18/nota/7982353/samborondon-estrena-terraza-gastronomica-variada-oferta-12-locales/"
+  },
+  "monumento-jinete-montuvio-samborondon": {
+    "src": "/nearby/monumento-jinete-montuvio-samborondon.webp",
+    "source": "https://www.eluniverso.com/noticias/2015/10/31/nota/5214512/samborondon-apunta-ecuestre-sus-60-anos-historia-cantonal/"
+  },
+  "plaza-rodeo-montubio-samborondon": {
+    "src": "/nearby/plaza-rodeo-montubio-samborondon.webp",
+    "source": "https://www.eluniverso.com/vida-estilo/2016/09/04/nota/5779746/nueva-plaza-rodeo-montubio-samborondon/"
+  },
+  "plaza-civica-carlos-lopez-jimenez": {
+    "src": "/nearby/plaza-civica-carlos-lopez-jimenez.webp",
+    "source": "https://www.expreso.ec/guayaquil/don-medardo-y-sus-players-gratis-en-samborondon-por-feriado-de-carnaval-2026-274148.html"
+  },
+  "monumento-leyenda-de-barro": {
+    "src": "/nearby/monumento-leyenda-de-barro.webp",
+    "source": "https://www.fadcom.espol.edu.ec/archive/es/noticias/leyendas-de-barro-un-homenaje-la-alfarer%C3%ADa-en-samborond%C3%B3n"
+  },
+  "malecon-alfredo-palacios": {
+    "src": "/nearby/malecon-alfredo-palacios.webp",
+    "source": "https://www.flickr.com/photos/pleonvalenciaecuador/5420720136"
+  },
+  "mercado-las-manuelas": {
+    "src": "/nearby/mercado-las-manuelas.webp",
+    "source": "https://www.extra.ec/noticia/actualidad/cabecillas-criminales-disputan-control-mercado-duran-124693.html"
+  },
+  "aerovia-estacion-duran": {
+    "src": "/nearby/aerovia-estacion-duran.webp",
+    "source": "https://www.eluniverso.com/comunidad/guayaquil/taxi-enlace-servicio-que-unira-sectores-perifericos-de-duran-con-la-aerovia-nota/"
+  },
+  "catedral-san-jacinto-yaguachi": {
+    "src": "/nearby/catedral-san-jacinto-yaguachi.webp",
+    "source": "https://es.wikiloc.com/rutas-a-pie/yaguachi-nuevo-45099002"
+  },
+  "parque-central-yaguachi": {
+    "src": "/nearby/parque-central-yaguachi.webp",
+    "source": "https://es.wikiloc.com/rutas-a-pie/yaguachi-nuevo-45099002"
+  },
+  "estacion-ferroviaria-yaguachi": {
+    "src": "/nearby/estacion-ferroviaria-yaguachi.webp",
+    "source": "https://es.wikiloc.com/rutas-a-pie/yaguachi-nuevo-45099002"
+  },
+  "malecon-acuatico-yaguachi": {
+    "src": "/nearby/malecon-acuatico-yaguachi.webp",
+    "source": "https://ec.viajandox.com/yaguachi/malecon-acuatico-yaguachi-A3283"
   }
 }

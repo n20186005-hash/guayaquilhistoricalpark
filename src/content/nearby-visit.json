@@ -2668,5 +2668,873 @@
         "experience": "留意外露的铁骨架和玻璃嵌板。场馆关门时，从广场仍能沿立面观察重复排列的结构单元。"
       }
     }
+  },
+  "parque-lineal-jardines-del-salado": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–40",
+    "route": [
+      "Calle Uno, cooperativa Jardines del Salado",
+      "Sendero junto a la cancha sintética",
+      "Zona de juegos infantiles"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a short walk or a family play stop. If your group wants to jog or cycle, agree to meet by the playground.",
+        "detail": "The city added dedicated space for walking, cycling, jogging and exercise when it rebuilt the former unpaved site.",
+        "experience": "Look for the change from the open pitch to the smaller play and exercise areas along the route."
+      },
+      "es": {
+        "tip": "Dedica la visita a un paseo corto o a los juegos en familia. Quienes quieran trotar o pedalear pueden reunirse luego junto a los juegos.",
+        "detail": "En la recuperación del terreno, el Municipio incorporó zonas diferenciadas para caminar, pedalear, trotar y hacer ejercicio.",
+        "experience": "Observa el paso de la cancha abierta a los espacios más pequeños de juegos y ejercicio."
+      },
+      "zh": {
+        "tip": "适合短途散步或带孩子游玩。同行者想跑步或骑车时，可以约在儿童游乐区会合。",
+        "detail": "市政府在改造原泥土地时，为步行、骑车、跑步和健身分别划出了空间。",
+        "experience": "沿步道留意开阔球场与较小的游乐、健身空间如何衔接。"
+      }
+    }
+  },
+  "parque-renacer": {
+    "kind": "sports",
+    "area": "south",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "el acceso barrial de Huancavilca",
+      "las canchas multiusos",
+      "las mesas de picnic"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a short visit with a picnic break. Use the exercise equipment near the recreation areas for a workout.",
+        "detail": "The city retained two multipurpose courts and one volleyball court and added calisthenics, table tennis, chess and children's play equipment.",
+        "experience": "Compare the open courts with the planters and benches along the new footpaths."
+      },
+      "es": {
+        "tip": "Organiza una visita corta con una pausa de picnic. Para hacer ejercicio, usa los equipos junto a las zonas recreativas.",
+        "detail": "La obra conservó dos canchas de uso múltiple y una de vóley, y sumó calistenia, tenis de mesa, ajedrez y juegos infantiles.",
+        "experience": "Compara el espacio abierto de las canchas con las jardineras y bancas de las nuevas camineras."
+      },
+      "zh": {
+        "tip": "适合安排一次短游，中途在野餐区停留；想运动可以使用休闲区旁的健身器械。",
+        "detail": "改造保留了两座多功能球场和一座排球场，并增设街头健身、乒乓球、国际象棋和儿童游乐设施。",
+        "experience": "沿新步道看看宽阔球场如何与花坛、长椅相接。"
+      }
+    }
+  },
+  "parque-brisas-del-rio": {
+    "kind": "garden",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la entrada de la ciudadela",
+      "la glorieta restaurada",
+      "el sector de juegos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair a short walk with a rest near the gazebo. Concrete paths connect the recreation spaces.",
+        "detail": "The city restored the gazebo and perimeter fencing and added concrete paths, rubber play surfaces, exercise stations and picnic space.",
+        "experience": "Use the restored gazebo as a landmark between the different activity areas."
+      },
+      "es": {
+        "tip": "Combina un paseo corto con una pausa cerca de la glorieta. Las camineras de hormigón unen los espacios de recreación.",
+        "detail": "La obra renovó la glorieta y el cerramiento. Agregó camineras de hormigón, piso de caucho para los juegos y zonas de ejercicio y picnic.",
+        "experience": "Fíjate en cómo la glorieta recuperada sirve de punto de orientación entre las áreas de actividad."
+      },
+      "zh": {
+        "tip": "散步后可在凉亭附近休息。硬质步道把几个休闲区连接起来。",
+        "detail": "工程修复了凉亭和围栏，新增混凝土步道、游乐区橡胶地面、健身设施和野餐区。",
+        "experience": "留意修复后的凉亭如何成为各个活动区之间的辨认地标。"
+      }
+    }
+  },
+  "parque-los-esteros-mz-445": {
+    "kind": "garden",
+    "area": "south",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la manzana 445 de Los Esteros",
+      "los juegos sobre caucho",
+      "las mesas de ajedrez"
+    ],
+    "text": {
+      "en": {
+        "tip": "Head to the playground first with children. The tables offer a second place to pause within the park.",
+        "detail": "The project added paved paths, rubber-surfaced play equipment, chess and table tennis tables and ornamental planting.",
+        "experience": "The hard-surfaced walks and cushioned play area show how the renovation assigned space for passing through and stopping."
+      },
+      "es": {
+        "tip": "Ubica primero el área de juegos si vas con niños. Las mesas permiten una segunda pausa sin salir del parque.",
+        "detail": "La intervención incorporó adoquines, juegos sobre piso de caucho, mesas para ajedrez y ping-pong y jardineras con plantas ornamentales.",
+        "experience": "Las camineras pavimentadas y el nuevo suelo de juegos muestran cómo se reorganizaron las zonas de tránsito y de estancia."
+      },
+      "zh": {
+        "tip": "带孩子先找游乐区，玩过后还可以到桌椅区休息。",
+        "detail": "工程铺设了砖面步道和游乐区橡胶地面，增设国际象棋桌、乒乓球桌和观赏花木。",
+        "experience": "步行通道与游乐区的铺装不同，可看出改造怎样安排通行和停留空间。"
+      }
+    }
+  },
+  "parque-las-jirafas": {
+    "kind": "garden",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "el acceso de la cooperativa 12 de Octubre",
+      "la cancha multiusos",
+      "las mesas de ajedrez y picnic"
+    ],
+    "text": {
+      "en": {
+        "tip": "With children, leave time for the play area after walking around the court. Pause at the tables.",
+        "detail": "The work brought together a court, play equipment, paths, planters, benches and tables on the same site.",
+        "experience": "Look at how the walks separate court activities from the tables and planted spaces."
+      },
+      "es": {
+        "tip": "Si vas con niños, deja tiempo para los juegos después de bordear la cancha. Haz una pausa en las mesas.",
+        "detail": "La renovación reunió cancha, juegos y nuevas camineras con jardineras, bancas y mesas en el mismo predio.",
+        "experience": "Fíjate en cómo las camineras separan las actividades de cancha de las mesas y jardines."
+      },
+      "zh": {
+        "tip": "带孩子绕球场走一段后，可留时间玩游乐设施，再到桌椅区休息。",
+        "detail": "翻修把球场、儿童设施、步道、花坛、长椅及桌椅布置在同一地块内。",
+        "experience": "留意步道如何把球场活动与桌椅、花坛区分开。"
+      }
+    }
+  },
+  "parque-carlos-julio-arosemena": {
+    "kind": "sports",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la manzana 236 de Assad Bucaram",
+      "la cancha multiuso",
+      "los graderíos de vóley"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start with the courts and use the paths to reach the rest areas without crossing a game.",
+        "detail": "Both the volleyball court and the multipurpose court have stands, and quieter areas offer benches and planting.",
+        "experience": "The stands give spectators a dedicated place alongside each playing surface."
+      },
+      "es": {
+        "tip": "Empieza por las canchas y llega por las camineras a las zonas de descanso sin atravesar un partido.",
+        "detail": "La cancha de vóley y la multiuso tienen graderíos. Las zonas de descanso cuentan con bancas y vegetación.",
+        "experience": "Los graderíos dan a los espectadores un espacio propio junto a cada cancha."
+      },
+      "zh": {
+        "tip": "先看两座球场，再沿步道前往休息区，避开比赛场地。",
+        "detail": "排球场和多功能球场都有看台，休息区另有长椅和绿化。",
+        "experience": "两处看台各面对一座球场，观众都有独立的观赛空间。"
+      }
+    }
+  },
+  "parque-el-prado": {
+    "kind": "sports",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "el acceso desde Prosperina",
+      "la cancha sintética",
+      "las canchas multiuso"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start with the pitch if you are watching a game; the multipurpose courts offer a second stop on the same visit.",
+        "detail": "It has a synthetic pitch, two multipurpose courts, stands, changing rooms and restrooms.",
+        "experience": "The synthetic turf and the hard multipurpose courts illustrate the different sports accommodated on one site."
+      },
+      "es": {
+        "tip": "Comienza en la cancha sintética si vas a ver un partido y añade las canchas multiuso a la visita.",
+        "detail": "Tiene una cancha sintética, dos canchas multiuso, graderíos, vestidores y baños.",
+        "experience": "El césped sintético y las superficies duras permiten comparar los deportes previstos en el mismo recinto."
+      },
+      "zh": {
+        "tip": "看球可先到人造草球场，再到同一园区内的多功能场地。",
+        "detail": "园内有人造草球场、两座多功能球场、看台、更衣室和厕所。",
+        "experience": "对比人造草与硬地球场，可以看出同一园区如何容纳不同运动。"
+      }
+    }
+  },
+  "parque-guamote": {
+    "kind": "sports",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la manzana 314 de Pascuales",
+      "los graderíos cubiertos",
+      "la zona de ejercicio y juegos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the stands if watching a game, or continue on the paths to the exercise space and tables.",
+        "detail": "The renovation provided a multipurpose court with covered stands, children's and older adults’ equipment, and tables for chess and table tennis.",
+        "experience": "The covered stands offer an easy landmark and distinguish the playing area from the quieter recreation space."
+      },
+      "es": {
+        "tip": "Usa los graderíos para ver un partido o sigue por las camineras hacia las mesas y los equipos.",
+        "detail": "La intervención dejó una cancha multiusos con graderíos cubiertos, equipos infantiles y geriátricos y mesas de ajedrez y ping-pong.",
+        "experience": "La cubierta de los graderíos sirve de referencia para separar la cancha de las zonas más tranquilas."
+      },
+      "zh": {
+        "tip": "看球可以在看台坐下，也可沿步道继续到桌游和健身区。",
+        "detail": "工程增加有遮顶看台的多功能球场、儿童和长者健身设施，以及国际象棋桌和乒乓球桌。",
+        "experience": "看台顶棚很容易辨认，也把球场和较安静的休闲区分开。"
+      }
+    }
+  },
+  "parque-stella-maris": {
+    "kind": "sports",
+    "area": "south",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "el lado de la avenida Domingo Comín junto al santuario",
+      "las canchas renovadas",
+      "las mesas de picnic"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the shrine to orient yourself from the avenue, then look for the park and its outdoor courts.",
+        "detail": "The work covered three indoor-football-style courts, two basketball courts and one ecuavóley court. Picnic tables give spectators a rest stop.",
+        "experience": "Read the markings on the different courts for a quick introduction to the sports played here, from basketball to ecuavóley."
+      },
+      "es": {
+        "tip": "Usa el santuario como referencia desde la avenida y busca el parque y las canchas exteriores.",
+        "detail": "El trabajo abarcó tres canchas de índor, dos de básquet y una de ecuavóley. Las mesas de picnic permiten hacer una pausa.",
+        "experience": "Observa las marcas de las distintas canchas para reconocer los deportes que se practican, desde el básquet hasta el ecuavóley."
+      },
+      "zh": {
+        "tip": "从大道用圣所辨认方向，再找到公园和室外球场。",
+        "detail": "工程涉及三座小场足球场、两座篮球场和一座厄瓜多尔式排球场，园内还有野餐桌可休息。",
+        "experience": "看看不同球场的划线，辨认篮球和厄瓜多尔式排球等当地运动。"
+      }
+    }
+  },
+  "parque-esperanza-renovada": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la esquina de la calle 44 y la M",
+      "los juegos infantiles",
+      "las bancas bajo cubierta"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pick a short stop for play and exercise. The covered areas make a convenient place to regroup.",
+        "detail": "The city installed play and exercise equipment, planting, benches and covered areas.",
+        "experience": "Notice how the play and exercise equipment serves different age groups across the site."
+      },
+      "es": {
+        "tip": "Dedica una parada corta al juego y al ejercicio. Las zonas cubiertas facilitan volver a reunirse.",
+        "detail": "El Municipio instaló juegos, equipos de ejercicio, vegetación, bancas y áreas cubiertas.",
+        "experience": "Fíjate en cómo los juegos y máquinas sirven a distintas edades dentro del mismo parque."
+      },
+      "zh": {
+        "tip": "适合短暂停留、玩耍和运动，同行者可约在遮顶区会合。",
+        "detail": "市政府增设儿童设施、健身器械、绿化、长椅和带遮顶的休息区。",
+        "experience": "留意儿童游乐设施和健身器械如何照顾同一社区的不同年龄人群。"
+      }
+    }
+  },
+  "parque-amistad-suburbio": {
+    "kind": "garden",
+    "area": "west",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "la esquina de la calle 19 y la H",
+      "los juegos infantiles",
+      "los asientos junto a los árboles nativos"
+    ],
+    "text": {
+      "en": {
+        "tip": "Plan a playground stop with time to rest on the seats. Follow the park paths to see the trees and planting.",
+        "detail": "Its seating, native trees, children's equipment and exercise stations offer different activities within a compact green space.",
+        "experience": "Look for the native trees and the concrete seats that divide up the compact recreation area."
+      },
+      "es": {
+        "tip": "Reserva tiempo para los juegos y una pausa en los asientos. Recorre las camineras para ver los árboles y la vegetación.",
+        "detail": "Los asientos, árboles nativos, juegos y máquinas de ejercicio ofrecen varias actividades dentro de un espacio verde compacto.",
+        "experience": "Observa los árboles nativos y los asientos de hormigón que organizan el espacio recreativo."
+      },
+      "zh": {
+        "tip": "可留一段时间给孩子玩，再在座椅区休息。沿步道可以看本地树种和园内绿化。",
+        "detail": "面积不大的绿地内同时安排座椅、本地树种、儿童设施和健身器械。",
+        "experience": "留意本地树种和混凝土座椅如何组织这处紧凑的休闲空间。"
+      }
+    }
+  },
+  "parque-25-de-enero": {
+    "kind": "sports",
+    "area": "south",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Ingreso al parque de la cooperativa 25 de Enero",
+      "Graderíos de la cancha de fútbol",
+      "Zona de picnic junto a las canchas"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start with the pitch-side walk, then choose between the picnic area and the game tables. On match days, stay clear of the touchline and team benches.",
+        "detail": "The rebuilt field opened with a visit by former Barcelona captain Carles Puyol.",
+        "experience": "Look for the separate areas for football, volleyball and table games."
+      },
+      "es": {
+        "tip": "Comienza por el sendero junto a la cancha y elige después entre el área de picnic y las mesas de juego. Durante un partido, deja libres la línea lateral y las bancas de los equipos.",
+        "detail": "El campo renovado se inauguró con la visita de Carles Puyol, ex capitán del Barcelona.",
+        "experience": "Observa cómo se distribuyen el fútbol, el vóley y los juegos de mesa."
+      },
+      "zh": {
+        "tip": "先沿足球场边的步道走，再选择到野餐区或游戏桌停留。遇上比赛时，请给边线和球队座席留出通道。",
+        "detail": "翻修后的球场开幕时，前巴塞罗那队队长卡莱斯·普约尔到场。",
+        "experience": "留意足球、排球和桌面游戏各自使用的空间。"
+      }
+    }
+  },
+  "parque-los-esteros-447": {
+    "kind": "garden",
+    "area": "south",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Acceso al parque de la manzana 447",
+      "Máquinas de ejercicio al aire libre",
+      "Zona de ajedrez y ping-pong"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the paved paths to link the exercise machines with the game tables. Leave time for a round of chess or table tennis if the tables are free.",
+        "detail": "The rehabilitation added places to sit and play as well as exercise equipment.",
+        "experience": "Notice how the picnic tables and games work as meeting points along the paths."
+      },
+      "es": {
+        "tip": "Usa las camineras para enlazar las máquinas de ejercicio con las mesas de juego. Si hay una mesa libre, reserva unos minutos para el ajedrez o el ping-pong.",
+        "detail": "La rehabilitación añadió espacios de descanso y juegos, además de equipos de ejercicio.",
+        "experience": "Fíjate en cómo las mesas de juego y picnic sirven de puntos de reunión junto a las camineras."
+      },
+      "zh": {
+        "tip": "沿铺设的步道串联健身器材和游戏桌。如果有空桌，可以留几分钟下棋或打乒乓球。",
+        "detail": "公园翻修时同时加入休息空间、桌面游戏和健身设施。",
+        "experience": "走到棋桌和野餐桌旁，可以看到步道如何串起这些邻里聚会点。"
+      }
+    }
+  },
+  "parque-juan-montalvo-1571": {
+    "kind": "garden",
+    "area": "north",
+    "access": "public",
+    "duration": "20–35",
+    "route": [
+      "Ingreso de la manzana 1571 en Lotes con Servicio Alegría",
+      "Pérgola y mesas de juego",
+      "Zona infantil y de calistenia"
+    ],
+    "text": {
+      "en": {
+        "tip": "Use the pergola as a meeting point. From there, split the visit between the game tables and the calisthenics area, and regroup before heading back to Vía a Daule.",
+        "detail": "The July reopening included separate facilities at two different neighbourhood blocks.",
+        "experience": "Compare the quieter sitting area beside the pergola with the space for play and exercise."
+      },
+      "es": {
+        "tip": "Usa la pérgola como punto de encuentro. Desde allí, reparte la visita entre las mesas de juego y los equipos de calistenia antes de volver hacia la vía a Daule.",
+        "detail": "La reapertura de julio incluyó dos parques situados en manzanas distintas del barrio.",
+        "experience": "Compara el espacio de descanso junto a la pérgola con las zonas de juego y ejercicio."
+      },
+      "zh": {
+        "tip": "把凉棚当作会合点，从这里分别前往游戏桌和自重训练区，再集合返回道莱公路。",
+        "detail": "社区在 7 月重新开放的两座公园分别位于不同街区。",
+        "experience": "走过凉棚时，可比较供人休息的座位区和相邻的游乐、运动区。"
+      }
+    }
+  },
+  "malecon-tarifa": {
+    "kind": "riverfront",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "25–45",
+    "route": [
+      "Calle 9 de Octubre",
+      "Paseo del río Los Tintos",
+      "Acceso al puente peatonal"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start by watching the river and the birds. If you are with children, allow time for the recreation area.",
+        "detail": "The municipal recreation works included a playground, outdoor fitness equipment, a pool and a synthetic sports pitch in the area.",
+        "experience": "Look for changes in the bankside vegetation and for movement between the two banks."
+      },
+      "es": {
+        "tip": "Dedica la primera parte a mirar el río y las aves. Si vas con niños, reserva tiempo para el área recreativa.",
+        "detail": "La obra recreativa del municipio incorporó juegos, gimnasio al aire libre, piscina y cancha de césped sintético en el sector.",
+        "experience": "En el borde del agua, busca cambios en la vegetación de ribera y en el tránsito entre las dos orillas."
+      },
+      "zh": {
+        "tip": "先看河面和岸边鸟类；带孩子时可给游憩区多留一些时间。",
+        "detail": "市政改造在这一带纳入了儿童游乐、户外健身、游泳池和人造草运动场。",
+        "experience": "沿岸观察植被的变化，看看两岸之间的行人往来。"
+      }
+    }
+  },
+  "puente-peatonal-tarifa-boca-de-cana": {
+    "kind": "civic",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "15–25",
+    "route": [
+      "Acceso de Tarifa",
+      "Paso sobre Los Tintos",
+      "Salida hacia Boca de Caña"
+    ],
+    "text": {
+      "en": {
+        "tip": "Walk across and back if your main goal is the river view. Follow the cycle markings on the bridge.",
+        "detail": "The bridge connects the parish with a settlement on the opposite bank, so it doubles as an everyday route for residents.",
+        "experience": "Compare the view towards Tarifa’s recreation area with the view towards the Boca de Caña landing."
+      },
+      "es": {
+        "tip": "Haz la ida y la vuelta a pie si solo buscas una vista del río. Sigue la señalización de bicicletas.",
+        "detail": "El puente conecta una parroquia y un recinto al otro lado del río, de modo que también cumple una función cotidiana para sus residentes.",
+        "experience": "Al caminar, compara la vista hacia la ribera recreativa de Tarifa y la salida hacia Boca de Caña."
+      },
+      "zh": {
+        "tip": "只想看看河景，可以步行往返。上桥后留意自行车道标识。",
+        "detail": "桥将塔里法和对岸的聚落相连，也是当地居民的日常通道。",
+        "experience": "过桥时比较塔里法游憩岸线和博卡德卡尼亚桥头的景色。"
+      }
+    }
+  },
+  "malecon-siglo-xxi-samborondon": {
+    "kind": "riverfront",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "30–50",
+    "route": [
+      "Malecón y Calixto Romero",
+      "Paseo del Babahoyo",
+      "Entorno de la plaza cívica"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start at the pier or in town depending on where you arrive. Leave time to sit and watch the river.",
+        "detail": "The newer stretch added public recreation space and linked river visits with the civic centre.",
+        "experience": "Notice how the bank serves as a walking route, meeting place and approach to the riverside food venues."
+      },
+      "es": {
+        "tip": "Empieza en el muelle o en el casco urbano según tu punto de llegada. Deja margen para sentarte a mirar el río.",
+        "detail": "El nuevo tramo incorporó espacio para la recreación y dio continuidad a las visitas entre la ribera y el centro cívico.",
+        "experience": "Mira cómo la orilla funciona como paseo cotidiano, punto de encuentro y antesala de los espacios gastronómicos."
+      },
+      "zh": {
+        "tip": "可按到达位置选码头或镇中心起步，留一点时间坐下来看看河面。",
+        "detail": "扩建段增加了公共游憩空间，也把河边的游览路线与镇中心的公共建筑串起来。",
+        "experience": "边走边看这里怎么兼作社区步道、聚会场所和滨河餐饮的入口。"
+      }
+    }
+  },
+  "parque-de-la-madre-samborondon": {
+    "kind": "garden",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "10–20",
+    "route": [
+      "Palacio Municipal",
+      "Ingreso al Parque de la Madre",
+      "Regreso a calle Malecón"
+    ],
+    "text": {
+      "en": {
+        "tip": "Make this a short break before continuing along the waterfront.",
+        "detail": "The cantonal inventory lists Parque a la Madre among the capital’s green spaces.",
+        "experience": "The offices and river nearby make it easy to combine this garden and the promenade in one town walk."
+      },
+      "es": {
+        "tip": "Es una parada breve para descansar antes de continuar por el malecón.",
+        "detail": "El inventario cantonal enumera el Parque a la Madre como un área verde de la cabecera cantonal.",
+        "experience": "La cercanía a las oficinas municipales y al río facilita combinar el jardín y el paseo en un mismo recorrido urbano."
+      },
+      "zh": {
+        "tip": "可把这里安排成滨河步行途中短暂歇脚的一站。",
+        "detail": "桑博龙东市政绿地清单将母亲公园列为镇中心的一处独立绿地。",
+        "experience": "公园靠近市政厅和河岸，适合把花园和滨河步道串成一段市区步行路线。"
+      }
+    }
+  },
+  "playa-el-encanto-samborondon": {
+    "kind": "riverfront",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "30–60",
+    "route": [
+      "Acceso en el sector El Encanto",
+      "Mirador del Babahoyo",
+      "Playa de agua dulce"
+    ],
+    "text": {
+      "en": {
+        "tip": "For a shorter visit, use the lookout and the promenade without going down to the water.",
+        "detail": "Groynes and fill shaped the artificial beach. The name refers to the former property in this area.",
+        "experience": "Look for the decorated clay vessels and the transition from the elevated walk to the sandy shore."
+      },
+      "es": {
+        "tip": "También se puede hacer una visita corta al mirador y al paseo sin bajar al agua.",
+        "detail": "Los espigones y el relleno dieron forma a la playa artificial. El nombre alude al antiguo predio que ocupaba el sector.",
+        "experience": "Busca las vasijas decoradas y la transición del paseo elevado al borde arenoso."
+      },
+      "zh": {
+        "tip": "时间紧时，只逛步道和观景点也能看完整段河滩地形。",
+        "detail": "挡水构筑物和填砂塑造了沙滩；名字沿用了这一带原有地块的名称。",
+        "experience": "留意带装饰的陶罐，以及高处步道如何过渡到沙地。"
+      }
+    }
+  },
+  "terraza-gastronomica-samborondon": {
+    "kind": "civic",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "35–65",
+    "route": [
+      "Paseo del malecón",
+      "Locales de comida",
+      "Mesas junto al río"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow extra time for a full lunch. Check individual vendors’ menus and hours before choosing.",
+        "detail": "The municipal tourism department oversees leasing for the venue’s commercial units.",
+        "experience": "Pair the meal with a river walk and notice how the pergola opens the dining area towards the water."
+      },
+      "es": {
+        "tip": "Calcula más tiempo si vas a almorzar. Revisa los menús y horarios de los locales antes de elegir.",
+        "detail": "La Dirección de Turismo municipal gestiona el arrendamiento de los locales comerciales del recinto.",
+        "experience": "Combina la comida con un paseo ribereño y observa cómo la pérgola abre las mesas hacia el agua."
+      },
+      "zh": {
+        "tip": "打算坐下来吃一顿午饭时可多留时间，先比较各商家的营业时间和菜单。",
+        "detail": "露台商铺的租赁由市政旅游部门负责。",
+        "experience": "用餐后可沿河散步，也可以在露台留意棚架和座位如何朝河面展开。"
+      }
+    }
+  },
+  "monumento-jinete-montuvio-samborondon": {
+    "kind": "civic",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "15–25",
+    "route": [
+      "Llegada por la vía a La Victoria",
+      "Jardín del monumento",
+      "Vista lateral del jinete"
+    ],
+    "text": {
+      "en": {
+        "tip": "Compare the silhouette from the front and the side before continuing into town.",
+        "detail": "The monument gives a permanent setting to the local equestrian identity also expressed through parades and rodeos.",
+        "experience": "Look at how the horse’s gesture and the rider’s position make the sculpture appear to move."
+      },
+      "es": {
+        "tip": "Dedica la parada a comparar la silueta de frente y de lado antes de seguir al centro.",
+        "detail": "La obra es una referencia física de la identidad ecuestre que el cantón también expresa en cabalgatas y rodeos.",
+        "experience": "Mira cómo el gesto del caballo y la postura del jinete hacen que la escultura parezca moverse."
+      },
+      "zh": {
+        "tip": "从正面和侧面各看一次雕塑的轮廓，再继续去镇中心。",
+        "detail": "桑博龙东也通过骑马游行和竞技活动展现这种马术文化，纪念像让游客平日也有一处可看的地标。",
+        "experience": "留意马的动作与骑手的姿势如何让静止的雕塑看起来有动势。"
+      }
+    }
+  },
+  "plaza-rodeo-montubio-samborondon": {
+    "kind": "sports",
+    "area": "sambocenter",
+    "access": "match",
+    "duration": "45–90",
+    "route": [
+      "Entrada de público",
+      "Gradas de la plaza",
+      "Salida de espectadores"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow extra time on holidays and festival days. An opening parade and the arena event can have different arrival points.",
+        "detail": "The opening event showcased caracoleo horse manoeuvres and riding untamed horses.",
+        "experience": "Notice how the stands surround the sand, giving a view of the event without stepping into the ring."
+      },
+      "es": {
+        "tip": "Reserva más tiempo en feriados y fiestas locales. Los desfiles previos y el evento pueden tener puntos de llegada distintos.",
+        "detail": "Caracoleo y monta de caballo chúcaro fueron parte de la exhibición inaugural.",
+        "experience": "Observa cómo las gradas rodean el terreno de arena y permiten ver la pista sin entrar al ruedo."
+      },
+      "zh": {
+        "tip": "节庆和假日多留些时间。开场游行和竞技场活动可能使用不同的到达点。",
+        "detail": "开幕表演包括名为 caracoleo 的马术动作，以及骑乘未经驯服的马。",
+        "experience": "看台排布在沙地四周，观众留在看台即可看到场内活动。"
+      }
+    }
+  },
+  "plaza-civica-carlos-lopez-jimenez": {
+    "kind": "square",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "15–35",
+    "route": [
+      "Acceso de la plaza cívica",
+      "Explanada de eventos",
+      "Salida hacia el malecón"
+    ],
+    "text": {
+      "en": {
+        "tip": "The square is a short town stop on regular days and a destination in its own right during scheduled events.",
+        "detail": "Alongside Carnival, local calendars use the site for formal occasions such as the canton anniversary.",
+        "experience": "See how the open space changes from a walking route into an event area with a stage and audience."
+      },
+      "es": {
+        "tip": "La plaza funciona como parada breve de paseo urbano o como destino principal cuando hay programación.",
+        "detail": "Además de las celebraciones de Carnaval, el calendario local programa aquí actos solemnes como el aniversario de cantonización.",
+        "experience": "Mira cómo cambia la explanada entre un día de paseo y un montaje con escenario y asistentes."
+      },
+      "zh": {
+        "tip": "平时可以顺路短暂停留，有活动时则适合专程来参加。",
+        "detail": "除狂欢节外，镇上也在这里举办建县周年纪念等仪式。",
+        "experience": "比较日常步行空间和有舞台、观众时的广场布局。"
+      }
+    }
+  },
+  "monumento-leyenda-de-barro": {
+    "kind": "civic",
+    "area": "sambocenter",
+    "access": "public",
+    "duration": "10–20",
+    "route": [
+      "Acceso de la plaza cívica",
+      "Escultura Leyenda de Barro",
+      "Vista del conjunto"
+    ],
+    "text": {
+      "en": {
+        "tip": "Pair it with the square and riverwalk. Daylight makes the changes between the sculpture’s faces easier to see.",
+        "detail": "The monument gives a local craft tradition a visible place in the town’s public space.",
+        "experience": "Look for the contrast between the red planes and the open geometry of the square."
+      },
+      "es": {
+        "tip": "Combínalo con la plaza y el malecón. Visítalo con luz de día para distinguir mejor los cambios entre las caras de la pieza.",
+        "detail": "La obra convierte una práctica artesanal del cantón en un punto reconocible de su espacio público.",
+        "experience": "Busca el contraste entre sus planos rojos y la geometría abierta de la plaza."
+      },
+      "zh": {
+        "tip": "可以与市民广场和滨河步道一起逛。白天看，各切面在光线下的变化更明显。",
+        "detail": "雕塑为本地陶艺在城镇公共空间留下了一处可辨认的地标。",
+        "experience": "观察红色切面与开阔广场在形体上的对比。"
+      }
+    }
+  },
+  "malecon-alfredo-palacios": {
+    "kind": "riverfront",
+    "area": "duran",
+    "access": "public",
+    "duration": "20–40",
+    "route": [
+      "Quito y Malecón",
+      "Exterior del faro",
+      "Baranda del río Guayas"
+    ],
+    "text": {
+      "en": {
+        "tip": "Walk the riverside before heading inward for a meal or a separate stop at the railway station.",
+        "detail": "The central riverwalk was regenerated in 2007. Its name honours former president Alfredo Palacio González.",
+        "experience": "From the path, compare the low riverward profile of the pier and the taller lighthouse."
+      },
+      "es": {
+        "tip": "Recorre primero la orilla y luego entra al centro para comer o visitar la estación ferroviaria en una parada aparte.",
+        "detail": "El paseo central fue regenerado en 2007. Su nombre honra al expresidente Alfredo Palacio González.",
+        "experience": "Desde la senda, compara el muelle bajo sobre el agua con la vertical del faro."
+      },
+      "zh": {
+        "tip": "先走河岸，再进市区吃饭或另去铁路车站。",
+        "detail": "市中心长廊于 2007 年改造，名称纪念厄瓜多尔前总统阿尔弗雷多·帕拉西奥·冈萨雷斯。",
+        "experience": "站在步道上对照低矮的码头和立在岸边的灯塔。"
+      }
+    }
+  },
+  "mercado-las-manuelas": {
+    "kind": "foodmarket",
+    "area": "duran",
+    "access": "foodmarket",
+    "duration": "20–35",
+    "route": [
+      "Yaguachi y Cuenca",
+      "Entrada principal",
+      "Pasillos de venta"
+    ],
+    "text": {
+      "en": {
+        "tip": "Go in the morning for shopping, then continue to the central riverfront.",
+        "detail": "The purpose-built market accommodated vendors displaced by the closure of the old retail hall.",
+        "experience": "Look at the change from street frontage to rows of indoor retail stalls."
+      },
+      "es": {
+        "tip": "Ve por la mañana para hacer compras y después sigue al malecón central.",
+        "detail": "El mercado construido para el comercio minorista acogió a vendedores tras el cierre del antiguo centro de abastos.",
+        "experience": "Observa cómo la fachada hacia la calle da paso a las hileras de puestos interiores."
+      },
+      "zh": {
+        "tip": "早上先逛市场，再去市中心河岸散步。",
+        "detail": "老市场关闭后，这座零售市场接收了搬迁商户。",
+        "experience": "从沿街立面进门，可以看到室内成排布置的摊位。"
+      }
+    }
+  },
+  "aerovia-estacion-duran": {
+    "kind": "cable",
+    "area": "duran",
+    "access": "aerovia",
+    "duration": "15–30",
+    "route": [
+      "Entrada de la estación E05",
+      "Vestíbulo de pasajeros",
+      "Andén hacia Guayaquil"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow extra time for ticketing and the return trip before planning a separate walk along the waterfront.",
+        "detail": "The route uses five numbered stations, one of which is technical. The operator lists about seven minutes from E05 to E04 in the cabin.",
+        "experience": "Watch how the cabins descend toward the riverbank terminal; the view changes once the cabin clears the bank."
+      },
+      "es": {
+        "tip": "Prevé tiempo para el boleto y el regreso antes de añadir un paseo por la ribera.",
+        "detail": "La línea suma cinco estaciones numeradas, una de ellas técnica. El operador calcula unos siete minutos en cabina entre E05 y E04.",
+        "experience": "Mira cómo las cabinas descienden junto a la ribera y cómo cambia la vista cuando la cabina se aleja de la orilla."
+      },
+      "zh": {
+        "tip": "留出购票和回程时间，再安排河岸散步。",
+        "detail": "全线编号的五座车站中有一座技术站。运营方给出的 E05 至 E04 空中行程约七分钟。",
+        "experience": "留意缆车如何降向东岸终点，车厢驶离陆地后视野也会随之展开。"
+      }
+    }
+  },
+  "catedral-san-jacinto-yaguachi": {
+    "kind": "church",
+    "area": "yaguachi",
+    "access": "services",
+    "duration": "15–35",
+    "route": [
+      "Acera del parque central",
+      "Fachada de la Catedral de San Jacinto",
+      "Entrada pública por Bolívar"
+    ],
+    "text": {
+      "en": {
+        "tip": "Allow time for the exterior and check parish announcements if you want to join worship.",
+        "detail": "The cathedral’s dedication to San Jacinto links the building with the town’s patronal celebrations.",
+        "experience": "Look first at the symmetry from across the street, then step closer to the central door for the smaller architectural details."
+      },
+      "es": {
+        "tip": "Reserva tiempo para ver el exterior y consulta los anuncios de la parroquia si quieres asistir a una celebración.",
+        "detail": "La advocación a San Jacinto vincula el templo con las fiestas patronales de la ciudad.",
+        "experience": "Mira primero la simetría desde la otra acera y acércate luego al portal para apreciar sus detalles."
+      },
+      "zh": {
+        "tip": "给外观留一点时间，若想做礼拜，先浏览堂区公告。",
+        "detail": "座堂奉圣哈辛托为主保，与镇上的主保节庆渊源深厚。",
+        "experience": "先从对街看立面对称布局，再走近正门看细部。"
+      }
+    }
+  },
+  "parque-central-yaguachi": {
+    "kind": "square",
+    "area": "yaguachi",
+    "access": "public",
+    "duration": "10–25",
+    "route": [
+      "Lado de la calle Bolívar",
+      "Senderos interiores",
+      "Borde frente a la catedral"
+    ],
+    "text": {
+      "en": {
+        "tip": "Start here to get your bearings before the cathedral or railway station. Give festival crowds more time at crossings.",
+        "detail": "The paved public area and facing church make the relationship between the town’s civic and religious centre immediately visible.",
+        "experience": "Compare the view outward from the park with the close-up view of the cathedral across the street."
+      },
+      "es": {
+        "tip": "Empieza aquí para orientarte antes de ir a la catedral o a la estación. Durante las fiestas, deja más tiempo en los cruces.",
+        "detail": "La explanada pública y la iglesia enfrentada muestran cómo se relacionan el centro cívico y el religioso.",
+        "experience": "Compara la vista que enmarca el parque con los detalles que ves al acercarte a la catedral."
+      },
+      "zh": {
+        "tip": "先用公园辨认方向，再去座堂或铁路车站。节日人多，过街多留时间。",
+        "detail": "广场与教堂相对，站在园里就能看清市民活动中心与宗教建筑的关系。",
+        "experience": "比较园中带前景的视角，以及走到座堂旁看建筑细部的视角。"
+      }
+    }
+  },
+  "estacion-ferroviaria-yaguachi": {
+    "kind": "rail",
+    "area": "yaguachi",
+    "access": "exterior",
+    "duration": "15–30",
+    "route": [
+      "Acceso desde Mariscal Sucre",
+      "Exterior de la estación",
+      "Vista ferroviaria desde la calle"
+    ],
+    "text": {
+      "en": {
+        "tip": "After the station, head to the cathedral and central park. Keep time for each as a separate stop.",
+        "detail": "Railway history in Yaguachi predates the twentieth century. The national archive preserves an image of the station dated approximately 1885–1895.",
+        "experience": "Observe the building in relation to the long line of the tracks and the low-rise townscape."
+      },
+      "es": {
+        "tip": "Después de la estación, sigue a la catedral y al parque central. Deja tiempo para cada parada.",
+        "detail": "La historia ferroviaria de Yaguachi se remonta al siglo XIX. El archivo nacional guarda una imagen de la estación de aproximadamente 1885–1895.",
+        "experience": "Observa cómo el edificio se sitúa junto a la línea recta de los rieles y el perfil bajo del pueblo."
+      },
+      "zh": {
+        "tip": "看完车站可继续去主教座堂和中央公园，分别留一点时间。",
+        "detail": "亚瓜奇的铁路史可追溯至十九世纪。国家档案藏有一张约拍于 1885 至 1895 年的车站照片。",
+        "experience": "留意站房、笔直的铁路线和低矮镇区在同一视野中的关系。"
+      }
+    }
+  },
+  "malecon-acuatico-yaguachi": {
+    "kind": "sports",
+    "area": "yaguachi",
+    "access": "public",
+    "duration": "30–60",
+    "route": [
+      "Acceso de calle Malecón",
+      "Juegos acuáticos",
+      "Salida del parque"
+    ],
+    "text": {
+      "en": {
+        "tip": "Bring dry clothes for children and look for the day’s operating notice before making the trip for water play.",
+        "detail": "The family facility is at the arrival edge of the town beside the Guayaquil–Yaguachi road.",
+        "experience": "Look for the small-scale play features that make this a young-child stop rather than a lap-swimming session."
+      },
+      "es": {
+        "tip": "Lleva ropa seca para los niños y busca el aviso del día antes de salir expresamente para los juegos de agua.",
+        "detail": "El espacio familiar ocupa el acceso a la cabecera cantonal por la vía Guayaquil–Yaguachi.",
+        "experience": "Observa la escala infantil de los equipos, pensados para jugar en el agua."
+      },
+      "zh": {
+        "tip": "给孩子带一套干衣服。专程来玩水时，先看当天的场地运行公告。",
+        "detail": "这处家庭休闲场地设在从瓜亚基尔至亚瓜奇公路进入镇区的位置。",
+        "experience": "留意按儿童尺度布置的喷水和戏水设施。"
+      }
+    }
   }
 }
