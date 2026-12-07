@@ -1,0 +1,119 @@
+{
+  "groups": [
+    {
+      "slugs": [
+        "parque-lineal-jardines-del-salado",
+        "parque-renacer",
+        "parque-brisas-del-rio",
+        "parque-los-esteros-mz-445",
+        "parque-las-jirafas",
+        "parque-carlos-julio-arosemena",
+        "parque-guamote",
+        "parque-esperanza-renovada",
+        "parque-amistad-suburbio",
+        "parque-25-de-enero",
+        "parque-los-esteros-447",
+        "parque-juan-montalvo-1571"
+      ],
+      "roles": {
+        "en": "For park maintenance and visitor information, contact",
+        "es": "Para información de visita y mantenimiento, consulta a",
+        "zh": "这处公共空间的维护与到访信息可向以下机构查询："
+      }
+    },
+    {
+      "slugs": [
+        "parque-el-prado",
+        "parque-stella-maris"
+      ],
+      "roles": {
+        "en": "The municipal parks authority responsible for this site is",
+        "es": "La entidad municipal responsable de este parque es",
+        "zh": "这座公园由以下公园机构负责："
+      }
+    },
+    {
+      "slugs": [
+        "malecon-tarifa",
+        "puente-peatonal-tarifa-boca-de-cana",
+        "malecon-siglo-xxi-samborondon",
+        "parque-de-la-madre-samborondon",
+        "playa-el-encanto-samborondon",
+        "terraza-gastronomica-samborondon",
+        "monumento-jinete-montuvio-samborondon",
+        "plaza-rodeo-montubio-samborondon",
+        "plaza-civica-carlos-lopez-jimenez",
+        "monumento-leyenda-de-barro",
+        "malecon-alfredo-palacios",
+        "mercado-las-manuelas",
+        "parque-central-yaguachi",
+        "malecon-acuatico-yaguachi"
+      ],
+      "roles": {
+        "en": "This public space is managed by",
+        "es": "La gestión de este espacio público corresponde a",
+        "zh": "这处公共空间由以下机构负责管理："
+      }
+    },
+    {
+      "slugs": [
+        "aerovia-estacion-duran"
+      ],
+      "roles": {
+        "en": "For station access and service information, contact",
+        "es": "Para el acceso y la información del servicio, consulta a",
+        "zh": "车站出入口与运营信息由以下机构提供："
+      }
+    },
+    {
+      "slugs": [
+        "catedral-san-jacinto-yaguachi"
+      ],
+      "roles": {
+        "en": "The cathedral is part of the jurisdiction of",
+        "es": "La catedral pertenece a la jurisdicción de",
+        "zh": "这座主教座堂隶属于："
+      }
+    },
+    {
+      "slugs": [
+        "estacion-ferroviaria-yaguachi"
+      ],
+      "roles": {
+        "en": "For visitor information about this historic station, contact",
+        "es": "Para información de visita de esta estación histórica, consulta a",
+        "zh": "这座历史车站的到访信息可向以下机构查询："
+      }
+    }
+  ],
+  "faq": {
+    "malecon-tarifa": {
+      "en": {
+        "question": "Can I cross to Boca de Caña on the same visit?",
+        "answer": "Yes. Walk to the Tarifa end of the pedestrian bridge along the riverfront. The crossing is for pedestrians and cyclists."
+      },
+      "es": {
+        "question": "¿Puedo cruzar a Boca de Caña en la misma visita?",
+        "answer": "Sí. Sigue la ribera hasta el acceso de Tarifa al puente. El cruce es para peatones y ciclistas."
+      },
+      "zh": {
+        "question": "同一次游览可以走到博卡德卡尼亚吗？",
+        "answer": "可以。沿河走到人行桥的塔里法一侧入口，步行或骑自行车过桥。"
+      }
+    },
+    "malecon-alfredo-palacios": {
+      "en": {
+        "question": "Which riverwalk should I choose if I arrive by cable car?",
+        "answer": "Roberto Gilbert starts by the cable-car terminal. For Alfredo Palacios, continue separately to Calle Malecón and Quito, behind Gran Akí."
+      },
+      "es": {
+        "question": "¿Qué malecón queda junto a la estación de la Aerovía?",
+        "answer": "Roberto Gilbert comienza junto a la terminal. Para Alfredo Palacios, continúa por separado hasta Malecón y Quito, detrás del Gran Akí."
+      },
+      "zh": {
+        "question": "乘缆车到杜兰，出站就能到这条步道吗？",
+        "answer": "杜兰缆车终点站旁是罗伯托·希尔韦特长廊。去阿尔弗雷多·帕拉西奥斯长廊，要另行前往 Gran Akí 后方的滨河街与基多街交叉口。"
+      }
+    }
+  }
+}

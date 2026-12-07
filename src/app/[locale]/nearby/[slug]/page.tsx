@@ -2,6 +2,7 @@ import guidanceData from "@/content/nearby-guidance.json";
 import planningData from "@/content/nearby-planning.json";
 import transitData from "@/content/nearby-transit.json";
 import ratings from "@/content/nearby-ratings.json";
+import { nearbyAccessFaq, nearbyManagement } from "@/content/nearby-about";
 import { TravelFacts, TravelHero } from "@/components/TravelHero";
 import routeLabels from "@/content/route-labels.json";
 import type { Metadata } from "next";
@@ -108,6 +109,8 @@ export default async function NearbyAttraction({ params }: Props) {
   const faq = faqPrompts[lang];
   const operatorNote = operatorNotes[place.slug]?.[lang];
   const extra = guidance[place.slug]?.[lang];
+  const management = nearbyManagement[place.slug]?.[lang];
+  const accessFaq = nearbyAccessFaq[place.slug]?.[lang];
   const plan = planning[place.slug]?.[lang];
   const arrival = transit[place.slug]?.[lang];
   const rating = visitorRatings[place.slug];
@@ -176,7 +179,11 @@ export default async function NearbyAttraction({ params }: Props) {
         <section id="about-attraction" className="travel-panel">
           <h2>{sections.about(name)}</h2>
           {extra && <p>{extra.management}</p>}
-          <p>{labels.authority} · <a href={manager.url}><span lang="es">{manager.name}</span></a></p>
+          {management && <>
+            <p>{management} <a href={manager.url}><span lang="es">{manager.name}</span></a>{lang === "zh" ? "。" : "."}</p>
+            <p>{visitText.detail}</p>
+          </>}
+          {!management && <p>{labels.authority} · <a href={manager.url}><span lang="es">{manager.name}</span></a></p>}
           {operatorNote && <p>{operatorNote}</p>}
           <p><a href={accessSource}>{practical.source}</a></p>
         </section>
@@ -232,8 +239,7 @@ export default async function NearbyAttraction({ params }: Props) {
         </section>
         <section>
           <h2>{copy.discovery}</h2>
-          <h3>{sections.history}</h3>
-          <p>{visitText.detail}</p>
+          {!management && <><h3>{sections.history}</h3><p>{visitText.detail}</p></>}
           <h3>{sections.observe}</h3>
           <p>{visitText.experience}</p>
           <p><a href={source}>{labels.source}</a></p>
@@ -270,6 +276,7 @@ export default async function NearbyAttraction({ params }: Props) {
           <h3>{text.question}</h3><p>{text.answer}</p>
           {plan && <><h3>{sections.entrance}</h3><p>{plan}</p></>}
           {extra && <><h3>{extra.question}</h3><p>{extra.answer}</p></>}
+          {accessFaq && <><h3>{accessFaq.question}</h3><p>{accessFaq.answer}</p></>}
           <h3>{sections.admission}</h3><p>{price} <a href="#admission">{copy.ticket}</a></p>
           <h3>{faq.hours}</h3><p>{hours}</p>
           <h3>{faq.time}</h3><p>{visit.duration} {copy.minutes}. {copy.editorial}</p>
